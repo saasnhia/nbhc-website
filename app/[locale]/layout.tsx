@@ -67,7 +67,7 @@ export async function generateMetadata({
           url: "https://nbhc.fr/og-image.png",
           width: 1200,
           height: 630,
-          alt: "NBHC",
+          alt: isFr ? "NBHC — Logiciels métier et outils sur mesure" : "NBHC — Business software and custom tools",
         },
       ],
       type: "website",

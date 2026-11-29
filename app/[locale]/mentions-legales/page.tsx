@@ -13,8 +13,8 @@ export async function generateMetadata({
   return {
     title: isFr ? "Mentions légales — NBHC" : "Legal notice — NBHC",
     description: isFr
-      ? "Mentions légales du site nbhc.fr — SAS NBHC (SIREN 102 637 899), studio IA & automatisation basé en France."
-      : "Legal notice for nbhc.fr — SAS NBHC (SIREN 102 637 899), France-based AI & automation studio.",
+      ? "Mentions légales du site nbhc.fr — SAS NBHC (SIREN 102 637 899), logiciels métier et outils sur mesure."
+      : "Legal notice for nbhc.fr — SAS NBHC (SIREN 102 637 899), business software and custom tools.",
     alternates: localeCanonical(locale, "/mentions-legales"),
     robots: { index: true, follow: true },
   };
