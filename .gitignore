@@ -43,3 +43,6 @@ next-env.d.ts
 
 # SEO audit report (local only)
 SEO-AUDIT-REPORT.md
+
+# Fichiers de contexte prives : jamais dans ce depot public
+NBHC_CONTEXTE_*.md
