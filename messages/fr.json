@@ -300,10 +300,6 @@
         "Modèle de message validé par vous une fois",
         "Relances envoyées automatiquement (J+3, J+7, J+14)"
       ],
-      "relanceSceneAlt": "Un devis dont la zone de signature est vide, un tampon de validation, trois enveloppes de relance qui se suivent, et un trajet en pointillé doré qui aboutit à une boîte aux lettres",
-      "relanceLabelDevis": "devis envoyé, sans signature",
-      "relanceLabelSeules": "les relances partent seules — J+3 · J+7 · J+14",
-      "relanceLabelCadence": "modèle validé une fois",
       "w0103": [
         "Kilométrage et dernière intervention suivis",
         "Échéance prévisible calculée (révision, CT)",
@@ -319,10 +315,6 @@
         "Délais surveillés automatiquement",
         "Relance automatique si l'expert tarde"
       ],
-      "assuranceSceneAlt": "Un classeur entrouvert d'où dépasse un paquet de feuilles, un sablier dans sa monture, et un trajet en pointillé doré qui part du sablier et aboutit à une boîte d'envoi à fente allumée, une enveloppe dressée dessus",
-      "assuranceLabelDossier": "dossier assurance ouvert",
-      "assuranceLabelDelais": "délais surveillés automatiquement",
-      "assuranceLabelRelance": "l'expert tarde : la relance part seule",
       "rappelsSceneAlt": "Une petite voiture, une horloge dressée sur son pied, et un trajet en pointillé doré qui part de l'horloge et aboutit à une boîte d'envoi à fente allumée, une enveloppe dressée dessus",
       "rappelsLabelVehicule": "véhicule suivi : kilométrage et dates",
       "rappelsLabelEcheance": "l'échéance calculée d'avance",
