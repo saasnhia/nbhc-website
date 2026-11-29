@@ -402,18 +402,27 @@ a, button { touch-action: manipulation; }
 }
 .demo-panneau {
   padding: 24px 20px;
-  transition: opacity 450ms var(--ease-out);
 }
 .demo-panneau + .demo-panneau { border-top: 1px solid var(--border); }
 @media (min-width: 1000px) {
   .demo-panneau { padding: 28px 24px; }
   .demo-panneau + .demo-panneau { border-top: 0; border-left: 1px solid var(--border); }
 }
+/* Un panneau en attente change d'ENCRE, jamais d'opacite : tout son texte
+   passe a l'encre secondaire, lisible a tout instant (#8C8880 sur #111113 :
+   5,3:1). Les couleurs des enfants viennent de ces variables, elles suivent. */
+.demo { --encre-attente: #8C8880; }
+.demo-panneau,
+.demo-panneau * {
+  transition: color 400ms var(--ease-out) var(--d, 0ms), background-color 400ms var(--ease-out) var(--d, 0ms), border-color 400ms var(--ease-out) var(--d, 0ms);
+}
 .demo[data-etape="0"] .demo-panneau,
 .demo[data-etape="1"] [data-panneau="2"],
 .demo[data-etape="1"] [data-panneau="3"],
 .demo[data-etape="2"] [data-panneau="3"] {
-  opacity: 0.32;
+  --text: var(--encre-attente);
+  --gold-light: var(--encre-attente);
+  --gold: var(--encre-attente);
 }
 
 /* Etape 1 : les phrases utiles du message se soulignent, une a une. */
@@ -441,11 +450,10 @@ a, button { touch-action: manipulation; }
 
 /* Etape 2 : les regles s'appliquent l'une apres l'autre. */
 .demo-regle {
-  transition: opacity 400ms var(--ease-out) var(--d, 0ms), transform 400ms var(--ease-out) var(--d, 0ms);
+  transition: color 400ms var(--ease-out) var(--d, 0ms), transform 400ms var(--ease-out) var(--d, 0ms);
 }
 .demo[data-etape="0"] .demo-regle,
 .demo[data-etape="1"] .demo-regle {
-  opacity: 0.4;
   transform: translate3d(-6px, 0, 0);
 }
 
@@ -468,7 +476,7 @@ a, button { touch-action: manipulation; }
 }
 .demo-valeur {
   border-radius: 6px;
-  transition: opacity 400ms var(--ease-out) var(--d, 0ms), transform 400ms var(--ease-out) var(--d, 0ms), background-color 150ms ease;
+  transition: color 400ms var(--ease-out) var(--d, 0ms), transform 400ms var(--ease-out) var(--d, 0ms), background-color 150ms ease;
 }
 .demo-valeur:hover,
 .demo-valeur:focus-visible { background: rgba(255, 255, 255, 0.04); }
@@ -476,13 +484,10 @@ a, button { touch-action: manipulation; }
 .demo[data-etape="0"] .demo-valeur,
 .demo[data-etape="1"] .demo-valeur,
 .demo[data-etape="2"] .demo-valeur {
-  opacity: 0.4;
   transform: translate3d(0, 4px, 0);
 }
-.demo-valider { transition: opacity 400ms var(--ease-out) 700ms; }
-.demo[data-etape="0"] .demo-valider,
-.demo[data-etape="1"] .demo-valider,
-.demo[data-etape="2"] .demo-valider { opacity: 0.4; transition-delay: 0ms; }
+/* Le bouton « Valider » s'allume apres les lignes. */
+.demo-valider { --d: 700ms; }
 
 /* Mouvement reduit : les etats changent, rien ne glisse ni ne s'etire. */
 @media (prefers-reduced-motion: reduce) {
