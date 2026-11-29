@@ -86,7 +86,7 @@ const contentFr: SectorContent = {
         "Le nombre de séances consommées sur un forfait sera suivi, avec une relance avant la dernière séance pour proposer le renouvellement, au bon moment, ni trop tôt ni trop tard.",
     },
   ],
-  geoTitle: "Vernon et sa périphérie (Eure)",
+  geoTitle: "Partout en France",
   geoText:
     "L'offre s'adresse à toute salle ou institut indépendant en France.",
   faqTitle: "Questions fréquentes",
@@ -185,7 +185,7 @@ const contentEn: SectorContent = {
         "Sessions used within a package will be tracked, with a follow-up before the last session to offer renewal, at the right time, neither too early nor too late.",
     },
   ],
-  geoTitle: "Vernon and its surrounding area (Eure, France)",
+  geoTitle: "Anywhere in France",
   geoText:
     "This offer is open to any independent gym or wellness center in France.",
   faqTitle: "Frequently asked questions",

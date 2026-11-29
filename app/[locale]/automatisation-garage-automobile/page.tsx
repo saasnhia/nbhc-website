@@ -78,7 +78,7 @@ const contentFr: SectorContent = {
         "Pour une activité carrosserie, chaque dossier assurance sera suivi (expert assigné, franchise, délais), avec une relance automatique des experts qui tardent. Pour la clientèle flotte entreprise, les révisions seront suivies par véhicule, avec une facturation consolidée.",
     },
   ],
-  geoTitle: "Toulouse et sa métropole",
+  geoTitle: "Partout en France",
   geoText:
     "L'offre s'adresse à tout garage ou carrosserie indépendant en France, quel que soit le réseau d'affiliation.",
   faqTitle: "Questions fréquentes",
@@ -172,7 +172,7 @@ const contentEn: SectorContent = {
         "For body shop activity, each insurance claim will be tracked (assigned expert, deductible, timelines), with automatic follow-up on slow-moving experts. For fleet clients, services will be tracked per vehicle, with consolidated invoicing.",
     },
   ],
-  geoTitle: "Toulouse and its metro area",
+  geoTitle: "Anywhere in France",
   geoText:
     "This offer is open to any independent garage or body shop in France, whatever its affiliation network.",
   faqTitle: "Frequently asked questions",

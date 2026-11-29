@@ -66,7 +66,7 @@ const contentFr: SectorContent = {
         "Les convocations aux matchs, entraînements et événements partiront automatiquement, avec une communication groupée aux parents pour les catégories jeunes, sans qu'un bénévole ait à relancer un par un.",
     },
   ],
-  geoTitle: "Vernon et sa périphérie (Eure)",
+  geoTitle: "Partout en France",
   geoText:
     "L'offre s'adresse à tout club loi 1901, quelle que soit sa discipline ou sa localisation.",
   faqTitle: "Questions fréquentes",
@@ -153,7 +153,7 @@ const contentEn: SectorContent = {
         "Match, practice and event notices will go out automatically, with grouped communication to parents for youth categories, without a volunteer having to follow up one by one.",
     },
   ],
-  geoTitle: "Vernon and its surrounding area (Eure, France)",
+  geoTitle: "Anywhere in France",
   geoText:
     "This offer is open to any non-profit sports club, whatever its discipline or location.",
   faqTitle: "Frequently asked questions",

@@ -85,7 +85,7 @@ const contentFr: SectorContent = {
         "Les documents de traçabilité déjà produits (relevés de température, rondes qualité, registres) seront centralisés dans un classement consultable avant une inspection ARS ou Ordre. Cette automatisation aidera à documenter ; elle ne certifie rien : c'est vous qui jugez de la suffisance des preuves.",
     },
   ],
-  geoTitle: "Marseille et sa région, et au-delà",
+  geoTitle: "Partout en France",
   geoText:
     "L'offre s'adresse à toute officine en France, quel que soit son profil (titulaire seul, plusieurs pharmaciens, groupement).",
   faqTitle: "Questions fréquentes",
@@ -184,7 +184,7 @@ const contentEn: SectorContent = {
         "Already-produced traceability documents (temperature logs, quality rounds, registers) will be centralized into a filing system you can consult before an ARS or Order inspection. This automation will help document; it certifies nothing: you judge whether the evidence is sufficient.",
     },
   ],
-  geoTitle: "Marseille and its region, and beyond",
+  geoTitle: "Anywhere in France",
   geoText:
     "The offer is open to any pharmacy in France, whatever its profile (single pharmacist, several pharmacists, group).",
   faqTitle: "Frequently asked questions",
