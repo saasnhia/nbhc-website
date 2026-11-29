@@ -12,7 +12,7 @@ import SceneSecteur from "../../../components/SceneSecteur";
 // messages/*.json (automationFlows.sport.*) via getTranslations below.
 const FLOW_KINDS: Record<string, FlowStepKind[]> = {
   "W-SPORT-01": ["trigger", "process", "action", "action"],
-  "W-SPORT-05": ["trigger", "process", "action", "validation"],
+  "W-SPORT-05": ["trigger", "process", "validation"],
   "W-SPORT-08": ["trigger", "process", "action"],
 };
 const FLOW_MSG_KEY: Record<string, string> = {
@@ -51,39 +51,39 @@ const contentFr: SectorContent = {
         "Sans relance au bon moment — ni trop tôt, ni trop tard — un client en fin de forfait a toutes les chances de ne pas revenir de lui-même.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on met en place",
+  automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On ne construit jamais l'ensemble des automatisations en même temps. On choisit 2 à 3 automatisations selon vos signaux réels — volume de cours, taille d'équipe, type d'activité — et on les construit avec vous.",
+    "On ne construira jamais l'ensemble des automatisations en même temps. On choisira avec vous 2 à 3 automatisations selon vos signaux réels (volume de cours, taille d'équipe, type d'activité), et on les construira avec vous.",
   automations: [
     {
       code: "W-SPORT-01",
       title: "Rappels automatiques de cours + liste d'attente dynamique",
       description:
-        "SMS de rappel 24h avant chaque cours réservé. En cas d'annulation, la place libérée est proposée automatiquement aux inscrits en liste d'attente, dans l'ordre, jusqu'à ce qu'elle soit reprise — sans que personne n'ait à s'en occuper.",
+        "Un SMS de rappel partira 24 h avant chaque cours réservé. En cas d'annulation, la place libérée sera proposée automatiquement aux inscrits en liste d'attente, dans l'ordre, jusqu'à ce qu'elle soit reprise, sans que personne ait à s'en occuper.",
     },
     {
       code: "W-SPORT-02",
       title: "Prise de RDV intelligente qui décharge l'accueil",
       description:
-        "Quand personne ne peut décrocher (séance en cours, cabine occupée), la demande de RDV est prise en charge automatiquement : qualification, proposition de créneaux réels depuis votre planning, confirmation par SMS, validation finale par vous avant que le client ne soit confirmé.",
+        "Quand personne ne peut décrocher (séance en cours, cabine occupée), la demande de RDV sera prise en charge automatiquement : qualification, proposition de créneaux réels depuis votre planning, confirmation par SMS, et validation finale par vous avant que le client soit confirmé.",
     },
     {
       code: "W-SPORT-03",
       title: "Relance des abonnements à échéance + réactivation des inactifs",
       description:
-        "Détection automatique des adhérents à échéance ou inactifs depuis plusieurs semaines, relance personnalisée et progressive. Une séquence de relance automatisée (email + SMS) récupère une partie des paiements échoués sans intervention manuelle de l'équipe.",
+        "Les adhérents à échéance ou inactifs depuis plusieurs semaines seront repérés automatiquement, avec une relance personnalisée et progressive par e-mail et SMS, pour récupérer une partie des paiements échoués sans travail manuel de l'équipe.",
     },
     {
       code: "W-SPORT-05",
-      title: "Suivi satisfaction et avis Google post-séance",
+      title: "Suivi de satisfaction après la séance",
       description:
-        "SMS automatique après une séance ou un cours d'essai demandant une note rapide. Bonne note → lien direct vers votre fiche Google. Note basse → alerte immédiate pour un rappel personnel avant qu'un avis négatif ne soit publié.",
+        "Un SMS après une séance ou un cours d'essai demandera une note rapide. Une note basse déclenchera une alerte, pour que vous rappeliez l'adhérent vous-même.",
     },
     {
       code: "W-SPORT-08",
       title: "Relance des cures et forfaits non renouvelés",
       description:
-        "Suivi du nombre de séances consommées sur un forfait, relance proactive avant la dernière séance pour proposer le renouvellement — au bon moment, ni trop tôt ni trop tard.",
+        "Le nombre de séances consommées sur un forfait sera suivi, avec une relance avant la dernière séance pour proposer le renouvellement, au bon moment, ni trop tôt ni trop tard.",
     },
   ],
   geoTitle: "Vernon et sa périphérie (Eure)",
@@ -150,39 +150,39 @@ const contentEn: SectorContent = {
         "Without a well-timed follow-up — not too early, not too late — a client finishing a package has every chance of not coming back on their own.",
     },
   ],
-  automationsTitle: "The automations we set up",
+  automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We never build every automation at once. We pick 2-3 automations based on your real signals — class volume, team size, activity type — and build them with you.",
+    "We will never build every automation at once. We will pick 2-3 automations with you, based on your real signals (class volume, team size, activity type), and build them with you.",
   automations: [
     {
       code: "W-SPORT-01",
       title: "Automatic class reminders + dynamic waitlist",
       description:
-        "SMS reminder 24h before every booked class. If someone cancels, the freed-up spot is automatically offered to waitlisted members, in order, until it's taken — with nobody needing to manage it.",
+        "An SMS reminder will go out 24h before every booked class. If someone cancels, the freed-up spot will be offered automatically to waitlisted members, in order, until it's taken, with nobody needing to manage it.",
     },
     {
       code: "W-SPORT-02",
       title: "Smart booking that takes the load off your front desk",
       description:
-        "When nobody can pick up (a session in progress, a treatment room occupied), the booking request is handled automatically: qualification, real slot suggestions from your calendar, SMS confirmation, final validation by you before the client is confirmed.",
+        "When nobody can pick up (a session in progress, a treatment room occupied), the booking request will be handled automatically: qualification, real slot suggestions from your calendar, SMS confirmation, and final validation by you before the client is confirmed.",
     },
     {
       code: "W-SPORT-03",
       title: "Membership renewal follow-up + inactive member reactivation",
       description:
-        "Automatic detection of members nearing renewal or inactive for several weeks, personalized progressive follow-up. An automated follow-up sequence (email + SMS) recovers a portion of failed payments without manual work from the team.",
+        "Members nearing renewal or inactive for several weeks will be spotted automatically, with a personalized, progressive follow-up by email and SMS, to recover a portion of failed payments without manual work from the team.",
     },
     {
       code: "W-SPORT-05",
-      title: "Satisfaction tracking and Google reviews after each session",
+      title: "Satisfaction tracking after each session",
       description:
-        "Automatic SMS after a session or trial class asking for a quick rating. Good rating → direct link to your Google listing. Low rating → immediate alert for a personal follow-up before a negative review gets published.",
+        "An SMS after a session or trial class will ask for a quick rating. A low rating will trigger an alert, so you can call the member back yourself.",
     },
     {
       code: "W-SPORT-08",
       title: "Follow-up on unrenewed packages and treatment plans",
       description:
-        "Tracking of sessions used within a package, proactive follow-up before the last session to offer renewal — at the right time, neither too early nor too late.",
+        "Sessions used within a package will be tracked, with a follow-up before the last session to offer renewal, at the right time, neither too early nor too late.",
     },
   ],
   geoTitle: "Vernon and its surrounding area (Eure, France)",
@@ -234,30 +234,6 @@ export default async function Page({
   const content: SectorContent = {
     ...baseContent,
     automations: baseContent.automations.map((a) => {
-      if (a.code === "W-SPORT-05") {
-        /* La scene 3D remplace le diagramme AutomationFlow (N-qui-ENONCE,
-           gate en paires). Transposition MESUREE de la scene avis du garage
-           (gate 64 : premier choix final 6/6, fidelite OUI x2) — memes
-           constructions actees, l'HALTERE en ancre de metier a la place de
-           la voiture. Ancres re-emises (secteur-sport-avis.ancres.json) ;
-           traits mesures sur le rendu (mesurer_traits_ssa.py), boites 0
-           defaut, sceau fid-ssa01. */
-        return {
-          ...a,
-          customFlow: (
-            <SceneSecteur
-              fichier="secteur-sport-avis"
-              alt={t("avisSceneAlt")}
-              etiquettes={[
-                { texte: t("avisLabelSeance"), x: 0.02, y: 0.3, cx: 0.2396, cy: 0.6046, largeurMax: 0.26 },
-                { texte: t("avisLabelDemande"), x: 0.26, y: 0.85, cx: 0.4513, cy: 0.58, sousLeSocle: true, largeurMax: 0.34 },
-                { texte: t("avisLabelNote"), x: 0.96, y: 0.22, cx: 0.733, cy: 0.3396, largeurMax: 0.36 },
-                { texte: t("avisLabelAlerte"), x: 0.68, y: 0.8, cx: 0.6668, cy: 0.6173, sousLeSocle: true, largeurMax: 0.34 },
-              ]}
-            />
-          ),
-        };
-      }
       if (a.code === "W-SPORT-01") {
         /* GATE 66 : cet AutomationFlow DEMONTRE (cascade causale a boucle,
            mesuree 12/12 au gate 65) — il RESTE SERVI, et la scene reprend en

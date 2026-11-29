@@ -43,39 +43,39 @@ const contentFr: SectorContent = {
       description: "Sans outil dédié, les relances aux créateurs de contenu et les commandes des revendeurs s'accumulent en parallèle du e-commerce, au fil de l'eau.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on met en place",
+  automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisit 3 à 5 automatisations selon votre profil (marque mono-canal ou multi-canal, avec ou sans réseau de revendeurs) — jamais l'ensemble d'un coup. Cette page est générique : elle ne repose sur aucune référence client nominative.",
+    "On choisira avec vous 3 à 5 automatisations selon votre profil (marque mono-canal ou multi-canal, avec ou sans réseau de revendeurs), jamais l'ensemble d'un coup. Cette page est générique : elle ne repose sur aucune référence client nominative.",
   automations: [
     {
       code: "W-LUXE-01",
       title: "Dossier réglementaire cosmétique préparé (CPNP/DIP)",
       description:
-        "Pour chaque nouvelle référence, l'IA lit la formule INCI, identifie les allergènes à déclarer et vérifie les allégations par rapport au dossier existant, puis prépare un dossier PDF prêt. Le dossier est validé et déclaré par votre toxicologue ou responsable conformité — jamais par NBHC, qui n'est ni évaluateur de sécurité ni organisme déclarant.",
+        "Pour chaque nouvelle référence, l'IA lira la formule INCI, identifiera les allergènes à déclarer et vérifiera les allégations par rapport au dossier existant, puis préparera un dossier PDF. Le dossier sera validé et déclaré par votre toxicologue ou responsable conformité, jamais par NBHC, qui n'est ni évaluateur de sécurité ni organisme déclarant.",
     },
     {
       code: "W-LUXE-02",
       title: "Synchro stock boutiques/e-shop",
       description:
-        "Chaque vente, en boutique ou sur l'e-shop, met à jour un stock global partagé, avec un réassort déclenché automatiquement sous un seuil que vous définissez. Vous validez chaque commande de réassort ; l'automatisation ne passe jamais commande à votre place.",
+        "Chaque vente, en boutique ou sur l'e-shop, mettra à jour un stock global partagé, avec un réassort proposé automatiquement sous un seuil que vous définirez. Vous validerez chaque commande de réassort ; l'automatisation ne passera jamais commande à votre place.",
     },
     {
       code: "W-LUXE-03",
       title: "Synthèse des avis clients multi-plateformes",
       description:
-        "Centralise les avis publiés sur vos différents canaux (Google, revendeurs, site propre) et prépare une synthèse des points récurrents, positifs et négatifs. Vous décidez des actions à mener ; l'automatisation ne répond jamais à un avis à votre place.",
+        "Les avis publiés sur vos différents canaux (Google, revendeurs, site propre) seront centralisés, avec une synthèse des points récurrents, positifs et négatifs. Vous déciderez des actions à mener ; l'automatisation ne répondra jamais à un avis à votre place.",
     },
     {
       code: "W-LUXE-04",
       title: "Suivi des échantillons envoyés aux influenceurs",
       description:
-        "Suit chaque envoi d'échantillon à un créateur de contenu et prépare une relance si le retour attendu (post, story) n'arrive pas dans le délai convenu. Votre équipe valide et envoie chaque relance.",
+        "Chaque envoi d'échantillon à un créateur de contenu sera suivi, et une relance préparée si le retour attendu (post, story) n'arrive pas dans le délai convenu. Votre équipe validera et enverra chaque relance.",
     },
     {
       code: "W-LUXE-05",
       title: "Commandes B2B revendeurs",
       description:
-        "Centralise les commandes reçues de vos revendeurs, vérifie le stock disponible et prépare un bon de commande ou une facture proforma. Vous validez avant tout envoi au revendeur.",
+        "Les commandes reçues de vos revendeurs seront centralisées, le stock disponible vérifié, et un bon de commande ou une facture proforma préparé. Vous validerez avant tout envoi au revendeur.",
     },
   ],
   geoTitle: "Partout en France",
@@ -137,39 +137,39 @@ const contentEn: SectorContent = {
       description: "Without a dedicated tool, follow-ups with content creators and reseller orders pile up alongside e-commerce, handled as they come.",
     },
   ],
-  automationsTitle: "The automations we set up",
+  automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We pick 3-5 automations based on your profile (single-channel or multi-channel brand, with or without a reseller network) — never all at once. This page is generic: it relies on no named client reference.",
+    "We will pick 3-5 automations with you, based on your profile (single-channel or multi-channel brand, with or without a reseller network), never all at once. This page is generic: it relies on no named client reference.",
   automations: [
     {
       code: "W-LUXE-01",
       title: "Cosmetic regulatory file prepared (CPNP/PIF)",
       description:
-        "For every new reference, the AI reads the INCI formula, identifies allergens to declare and checks claims against the existing file, then prepares a ready PDF file. The file is validated and filed by your toxicologist or compliance lead — never by NBHC, which is neither a cosmetic safety assessor nor a filing body.",
+        "For every new reference, the AI will read the INCI formula, identify allergens to declare and check claims against the existing file, then prepare a PDF file. The file will be validated and filed by your toxicologist or compliance lead, never by NBHC, which is neither a cosmetic safety assessor nor a filing body.",
     },
     {
       code: "W-LUXE-02",
       title: "Multi-store/e-shop stock sync",
       description:
-        "Every sale, in-store or on the e-shop, updates a shared global stock, with restocking triggered automatically below a threshold you define. You approve every restock order; the automation never places an order on your behalf.",
+        "Every sale, in-store or on the e-shop, will update a shared global stock, with restocking proposed automatically below a threshold you define. You will approve every restock order; the automation will never place an order on your behalf.",
     },
     {
       code: "W-LUXE-03",
       title: "Multi-platform review summary",
       description:
-        "Centralizes reviews published across your channels (Google, resellers, own site) and prepares a summary of recurring points, positive and negative. You decide on the actions to take; the automation never replies to a review on your behalf.",
+        "Reviews published across your channels (Google, resellers, own site) will be centralized, with a summary of recurring points, positive and negative. You will decide on the actions to take; the automation will never reply to a review on your behalf.",
     },
     {
       code: "W-LUXE-04",
       title: "Influencer sample tracking",
       description:
-        "Tracks every sample sent to a content creator and prepares a follow-up if the expected return (post, story) doesn't arrive within the agreed timeframe. Your team approves and sends every follow-up.",
+        "Every sample sent to a content creator will be tracked, and a follow-up prepared if the expected return (post, story) doesn't arrive within the agreed timeframe. Your team will approve and send every follow-up.",
     },
     {
       code: "W-LUXE-05",
       title: "B2B reseller orders",
       description:
-        "Centralizes orders received from your resellers, checks available stock and prepares a purchase order or proforma invoice. You approve before anything is sent to the reseller.",
+        "Orders received from your resellers will be centralized, available stock checked, and a purchase order or proforma invoice prepared. You will approve before anything is sent to the reseller.",
     },
   ],
   geoTitle: "Anywhere in France",

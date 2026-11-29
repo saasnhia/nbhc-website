@@ -43,7 +43,7 @@ const contentFr: SectorContent = {
         "Les dirigeants d'association gèrent le club sur leur temps libre, en plus de leur activité professionnelle — le temps passé sur l'administratif est du temps qui ne va pas à l'encadrement sportif.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on met en place",
+  automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
     "Pensées pour un bureau bénévole, pas pour un service RH d'entreprise : simples à valider, sans jargon technique à apprendre.",
   automations: [
@@ -51,19 +51,19 @@ const contentFr: SectorContent = {
       code: "W-SPORT-06",
       title: "Gestion des inscriptions + certificats/licences",
       description:
-        "Formulaire d'inscription centralisé pour la rentrée, relance automatique des dossiers incomplets (questionnaire de santé, certificat médical, licence fédérale), tableau de bord pour le bureau avec une vue d'ensemble en temps réel.",
+        "Un formulaire d'inscription centralisé pour la rentrée, une relance automatique des dossiers incomplets (questionnaire de santé, certificat médical, licence fédérale), et un tableau de bord qui donnera au bureau une vue d'ensemble à jour.",
     },
     {
       code: "W-SPORT-09",
       title: "Relance des cotisations impayées",
       description:
-        "Séquence de relance automatique à J+15 puis J+30, avec un message pré-validé par le trésorier avant chaque envoi. Objectif : sortir de la relance manuelle gênante entre bénévoles qui connaissent personnellement les familles concernées.",
+        "Une séquence de relance automatique à J+15 puis J+30, avec un message validé par le trésorier avant chaque envoi. Le but : sortir de la relance manuelle gênante entre bénévoles qui connaissent personnellement les familles concernées.",
     },
     {
       code: "W-SPORT-07",
       title: "Convocations et communication membres/parents",
       description:
-        "Envoi automatique des convocations aux matchs, entraînements et événements, avec communication groupée aux parents pour les catégories jeunes — sans qu'un bénévole n'ait à relancer un par un.",
+        "Les convocations aux matchs, entraînements et événements partiront automatiquement, avec une communication groupée aux parents pour les catégories jeunes, sans qu'un bénévole ait à relancer un par un.",
     },
   ],
   geoTitle: "Vernon et sa périphérie (Eure)",
@@ -130,7 +130,7 @@ const contentEn: SectorContent = {
         "Association leaders run the club on their free time, on top of their day job — time spent on admin work is time not spent coaching.",
     },
   ],
-  automationsTitle: "The automations we set up",
+  automationsTitle: "The automations we can build for you",
   automationsIntro:
     "Designed for a volunteer board, not a corporate HR department: simple to validate, no technical jargon to learn.",
   automations: [
@@ -138,19 +138,19 @@ const contentEn: SectorContent = {
       code: "W-SPORT-06",
       title: "Sign-up management + certificates/licenses",
       description:
-        "Centralized sign-up form for the season, automatic follow-up on incomplete files (health questionnaire, medical certificate, federation license), real-time dashboard for the board.",
+        "A centralized sign-up form for the season, automatic follow-up on incomplete files (health questionnaire, medical certificate, federation license), and a dashboard that will give the board an up-to-date overview.",
     },
     {
       code: "W-SPORT-09",
       title: "Unpaid dues follow-up",
       description:
-        "Automatic follow-up sequence at day 15 and day 30, with a message pre-approved by the treasurer before each send. Goal: get out of the awkward manual follow-up between volunteers who know the families personally.",
+        "An automatic follow-up sequence at day 15 and day 30, with a message approved by the treasurer before each send. The aim: get out of the awkward manual follow-up between volunteers who know the families personally.",
     },
     {
       code: "W-SPORT-07",
       title: "Notices and member/parent communication",
       description:
-        "Automatic sending of match, practice and event notices, with grouped communication to parents for youth categories — without a volunteer having to follow up one by one.",
+        "Match, practice and event notices will go out automatically, with grouped communication to parents for youth categories, without a volunteer having to follow up one by one.",
     },
   ],
   geoTitle: "Vernon and its surrounding area (Eure, France)",

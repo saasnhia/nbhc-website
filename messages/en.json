@@ -157,15 +157,9 @@
       ],
       "w0105": [
         "SMS sent after the session, asking for a rating",
-        "Rating received and analyzed",
-        "Good rating: direct link to your Google listing",
+        "Rating received",
         "Low rating: alert for a personal follow-up"
       ],
-      "avisSceneAlt": "A dumbbell, an envelope standing on its plinth, and two dotted golden paths forking from the envelope: one rises to a panel bearing a glowing golden star, the other descends to an upright warning triangle in the foreground",
-      "avisLabelSeance": "session finished",
-      "avisLabelDemande": "the review request goes out on its own",
-      "avisLabelNote": "good rating: the Google review is published",
-      "avisLabelAlerte": "low rating: you call back before the review",
       "w0108": [
         "Sessions used automatically tracked",
         "Right timing detected (before the last session)",
@@ -316,9 +310,8 @@
         "Reminder SMS sent at the right time"
       ],
       "w0108": [
-        "SMS sent after the vehicle is returned",
-        "Rating received and analyzed",
-        "Good rating: direct link to your Google listing",
+        "SMS sent after the vehicle is returned, asking for a rating",
+        "Rating received",
         "Low rating: alert for a personal follow-up"
       ],
       "w0105": [
@@ -334,11 +327,6 @@
       "rappelsLabelVehicule": "vehicle tracked: mileage and dates",
       "rappelsLabelEcheance": "the due date is computed in advance",
       "rappelsLabelRappel": "the reminder goes out on its own — customers stop forgetting",
-      "avisSceneAlt": "A small car, an envelope standing on its plinth, and two dotted golden paths forking from the envelope: one rises to a panel bearing a glowing golden star, the other descends to a bell in the foreground",
-      "avisLabelVehicule": "vehicle returned",
-      "avisLabelDemande": "the review request goes out on its own",
-      "avisLabelNote": "good rating: the Google review is published",
-      "avisLabelAlerte": "low rating: you are alerted",
       "telephoneSceneAlt": "A twelve-key desk phone with its handset resting on the cradle, a dotted golden path rising to a schedule board on two feet with one glowing golden slot, and a three-line note standing on its plinth in the foreground",
       "telephoneLabelAppel": "nobody picks up: the assistant answers",
       "telephoneLabelCreneau": "a real slot from your schedule",

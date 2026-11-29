@@ -157,15 +157,9 @@
       ],
       "w0105": [
         "SMS envoyé après la séance, demande de note",
-        "Note reçue et analysée",
-        "Bonne note : lien direct vers l'avis Google",
+        "Note reçue",
         "Note basse : alerte pour un rappel personnel"
       ],
-      "avisSceneAlt": "Un haltère, une enveloppe dressée sur son plot, et deux trajets en pointillé doré qui bifurquent depuis l'enveloppe : l'un monte vers un panneau portant une étoile dorée lumineuse, l'autre descend vers un triangle d'avertissement dressé au premier plan",
-      "avisLabelSeance": "séance terminée",
-      "avisLabelDemande": "la demande d'avis part seule",
-      "avisLabelNote": "bonne note : l'avis Google publié",
-      "avisLabelAlerte": "note basse : vous rappelez avant l'avis",
       "w0108": [
         "Séances consommées suivies automatiquement",
         "Bon moment détecté (avant la dernière séance)",
@@ -316,9 +310,8 @@
         "SMS de rappel envoyé au bon moment"
       ],
       "w0108": [
-        "SMS envoyé après restitution du véhicule",
-        "Note reçue et analysée",
-        "Bonne note : lien direct vers l'avis Google",
+        "SMS envoyé après restitution du véhicule, demande de note",
+        "Note reçue",
         "Note basse : alerte pour un rappel personnel"
       ],
       "w0105": [
@@ -334,11 +327,6 @@
       "rappelsLabelVehicule": "véhicule suivi : kilométrage et dates",
       "rappelsLabelEcheance": "l'échéance calculée d'avance",
       "rappelsLabelRappel": "le rappel part seul — le client n'oublie plus",
-      "avisSceneAlt": "Une petite voiture, une enveloppe dressée sur son plot, et deux trajets en pointillé doré qui bifurquent depuis l'enveloppe : l'un monte vers un panneau portant une étoile dorée lumineuse, l'autre descend vers une cloche posée au premier plan",
-      "avisLabelVehicule": "véhicule restitué",
-      "avisLabelDemande": "la demande d'avis part seule",
-      "avisLabelNote": "bonne note : l'avis Google publié",
-      "avisLabelAlerte": "note basse : vous êtes alerté",
       "telephoneSceneAlt": "Un téléphone fixe à douze touches, combiné posé sur son berceau, un trajet en pointillé doré qui monte vers un planning dressé sur deux pieds dont un créneau est doré et lumineux, et une fiche à trois lignes dressée sur son plot au premier plan",
       "telephoneLabelAppel": "personne ne décroche : l'assistant répond",
       "telephoneLabelCreneau": "un créneau réel de votre planning",

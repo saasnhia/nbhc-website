@@ -50,39 +50,39 @@ const contentFr: SectorContent = {
         "Registre de température, traçabilité, rondes qualité : une charge de compilation documentaire récurrente, comparable à la préparation d'un audit Qualiopi pour un organisme de formation.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on met en place",
+  automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisit 3 à 5 automatisations selon votre profil (titulaire seul, plusieurs pharmaciens, groupement) — jamais l'ensemble d'un coup.",
+    "On choisira avec vous 3 à 5 automatisations selon votre profil (titulaire seul, plusieurs pharmaciens, groupement), jamais l'ensemble d'un coup.",
   automations: [
     {
       code: "W-PH-01",
       title: "Détection des patients potentiellement éligibles au BPM",
       description:
-        "Identifie dans la base patients les profils correspondant aux critères d'éligibilité du Bilan Partagé de Médication (65 ans et plus, au moins 5 molécules remboursées en cours), pour vous aider à cibler qui solliciter. Le patient doit donner son consentement écrit via le formulaire d'adhésion officiel avant tout entretien — l'automatisation ne peut ni présumer ni obtenir ce consentement à votre place. Vous menez l'entretien ; la facturation à l'Assurance Maladie se fait via votre propre logiciel agréé, sous votre carte de professionnel de santé.",
+        "L'automatisation repérera dans la base patients les profils correspondant aux critères d'éligibilité du Bilan Partagé de Médication (65 ans et plus, au moins 5 molécules remboursées en cours), pour vous aider à cibler qui solliciter. Le patient doit donner son consentement écrit via le formulaire d'adhésion officiel avant tout entretien : l'automatisation ne pourra ni présumer ni obtenir ce consentement à votre place. Vous menez l'entretien ; la facturation à l'Assurance Maladie se fait via votre propre logiciel agréé, sous votre carte de professionnel de santé.",
     },
     {
       code: "W-PH-04",
       title: "Suivi des entretiens pharmaceutiques (AVK, AOD, asthme)",
       description:
-        "Identifie les patients potentiellement concernés par un entretien pharmaceutique selon leur traitement en cours, et prépare les rappels d'échéance annuelle avec une fiche de préparation pré-remplie. Consentement écrit du patient requis avant tout entretien facturé ; vous menez l'entretien et facturez via votre propre système.",
+        "L'automatisation repérera les patients potentiellement concernés par un entretien pharmaceutique selon leur traitement en cours, et préparera les rappels d'échéance annuelle avec une fiche de préparation pré-remplie. Consentement écrit du patient requis avant tout entretien facturé ; vous menez l'entretien et facturez via votre propre système.",
     },
     {
       code: "W-PH-03",
       title: "Alerte sur les ruptures d'approvisionnement détectées",
       description:
-        "Croise le stock de l'officine avec les informations de rupture ou tension d'approvisionnement disponibles, pour alerter tôt et préparer une proposition d'alternative. Toute substitution reste une décision pharmaceutique : l'automatisation signale et propose, elle ne substitue et ne communique jamais au patient sans votre validation.",
+        "Le stock de l'officine sera croisé avec les informations de rupture ou de tension d'approvisionnement disponibles, pour alerter tôt et préparer une proposition d'alternative. Toute substitution reste une décision pharmaceutique : l'automatisation signalera et proposera, elle ne substituera et ne communiquera jamais au patient sans votre validation.",
     },
     {
       code: "W-PH-06",
       title: "Tri des rejets de tiers-payant et préparation des contestations",
       description:
-        "Classe automatiquement les retours de rejets (Noémie, mutuelles) par motif probable, et prépare un brouillon de courrier de contestation pour les cas récupérables. Vous validez et envoyez chaque contestation ; l'automatisation ne transmet rien directement aux organismes tiers.",
+        "Les retours de rejets (Noémie, mutuelles) seront classés par motif probable, et un brouillon de courrier de contestation préparé pour les cas récupérables. Vous validerez et enverrez chaque contestation ; l'automatisation ne transmettra rien directement aux organismes tiers.",
     },
     {
       code: "W-PH-05",
       title: "Centralisation des preuves qualité pour une inspection",
       description:
-        "Centralise en continu les documents de traçabilité déjà produits (relevés de température, rondes qualité, registres) dans un classement consultable avant une inspection ARS ou Ordre. Cette automatisation aide à documenter — elle ne certifie rien : c'est vous qui jugez de la suffisance des preuves.",
+        "Les documents de traçabilité déjà produits (relevés de température, rondes qualité, registres) seront centralisés dans un classement consultable avant une inspection ARS ou Ordre. Cette automatisation aidera à documenter ; elle ne certifie rien : c'est vous qui jugez de la suffisance des preuves.",
     },
   ],
   geoTitle: "Marseille et sa région, et au-delà",
@@ -149,39 +149,39 @@ const contentEn: SectorContent = {
         "Temperature logs, traceability, quality rounds: a recurring documentation burden, comparable to preparing a Qualiopi audit for a training organization.",
     },
   ],
-  automationsTitle: "The automations we set up",
+  automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We pick 3-5 automations based on your profile (single pharmacist, several pharmacists, group) — never all at once.",
+    "We will pick 3-5 automations with you, based on your profile (single pharmacist, several pharmacists, group), never all at once.",
   automations: [
     {
       code: "W-PH-01",
       title: "Detecting patients potentially eligible for a shared medication review",
       description:
-        "Identifies patient profiles matching eligibility criteria (65+, at least 5 reimbursed molecules) to help you decide who to reach out to. The patient must give written consent via the official enrollment form before any consultation — the automation cannot assume or obtain that consent on your behalf. You lead the consultation; billing to health insurance goes through your own approved software, under your professional health card.",
+        "The automation will spot patient profiles matching eligibility criteria (65+, at least 5 reimbursed molecules) to help you decide who to reach out to. The patient must give written consent via the official enrollment form before any consultation: the automation will not be able to assume or obtain that consent on your behalf. You lead the consultation; billing to health insurance goes through your own approved software, under your professional health card.",
     },
     {
       code: "W-PH-04",
       title: "Tracking pharmacist consultations (AVK, DOAC, asthma)",
       description:
-        "Identifies patients potentially eligible for a pharmacist consultation based on their current treatment, and prepares annual due-date reminders with a pre-filled preparation sheet. Written patient consent required before any billed consultation; you lead it and bill through your own system.",
+        "The automation will spot patients potentially eligible for a pharmacist consultation based on their current treatment, and prepare annual due-date reminders with a pre-filled preparation sheet. Written patient consent required before any billed consultation; you lead it and bill through your own system.",
     },
     {
       code: "W-PH-03",
       title: "Alerting on detected supply shortages",
       description:
-        "Cross-checks pharmacy stock against available shortage or tension information, to alert early and prepare an alternative proposal. Any substitution stays a pharmacist decision: the automation flags and proposes, it never substitutes or communicates to the patient without your approval.",
+        "Pharmacy stock will be cross-checked against available shortage or tension information, to alert early and prepare an alternative proposal. Any substitution stays a pharmacist decision: the automation will flag and propose, it will never substitute or communicate to the patient without your approval.",
     },
     {
       code: "W-PH-06",
       title: "Sorting third-party payer rejections and preparing contestations",
       description:
-        "Automatically classifies rejection returns by likely reason, and prepares a draft contestation letter for recoverable cases. You approve and send each contestation; the automation never transmits anything directly to third-party organizations.",
+        "Rejection returns will be classified by likely reason, and a draft contestation letter prepared for recoverable cases. You will approve and send each contestation; the automation will never transmit anything directly to third-party organizations.",
     },
     {
       code: "W-PH-05",
       title: "Centralizing quality evidence for an inspection",
       description:
-        "Continuously centralizes already-produced traceability documents (temperature logs, quality rounds, registers) into a filing system ready before an ARS or Order inspection. This automation helps document — it certifies nothing: you judge whether the evidence is sufficient.",
+        "Already-produced traceability documents (temperature logs, quality rounds, registers) will be centralized into a filing system you can consult before an ARS or Order inspection. This automation will help document; it certifies nothing: you judge whether the evidence is sufficient.",
     },
   ],
   geoTitle: "Marseille and its region, and beyond",

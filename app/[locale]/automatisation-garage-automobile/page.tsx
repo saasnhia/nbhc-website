@@ -9,7 +9,7 @@ import SceneSecteur from "../../../components/SceneSecteur";
 
 const FLOW_KINDS: Record<string, FlowStepKind[]> = {
   "W-AUTO-02": ["trigger", "validation", "action"],
-  "W-AUTO-08": ["trigger", "process", "action", "validation"],
+  "W-AUTO-08": ["trigger", "process", "validation"],
   "W-AUTO-05": ["trigger", "process", "action"],
 };
 const FLOW_MSG_KEY: Record<string, string> = {
@@ -42,45 +42,40 @@ const contentFr: SectorContent = {
       description:
         "Sans rappel systématique basé sur le kilométrage ou la date de la dernière intervention, une bonne partie de la base client ne revient tout simplement pas au bon moment.",
     },
-    {
-      title: "Les avis Google jamais sollicités",
-      description:
-        "Un client satisfait qui ne laisse pas d'avis, c'est de la visibilité locale perdue face aux garages concurrents mieux référencés.",
-    },
   ],
-  automationsTitle: "Les automatisations qu'on met en place",
+  automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisit 2 à 3 automatisations selon votre volume d'appels, votre activité (mécanique, carrosserie, ou les deux) et vos outils déjà en place — jamais l'ensemble d'un coup.",
+    "On choisira avec vous 2 à 3 automatisations selon votre volume d'appels, votre activité (mécanique, carrosserie, ou les deux) et vos outils déjà en place, jamais l'ensemble d'un coup.",
   automations: [
     {
       code: "W-AUTO-01",
       title: "IA téléphonique après 3 sonneries + adaptation de planning",
       description:
-        "Quand personne ne décroche, un assistant vocal prend le relais : il se présente au nom de votre garage, qualifie la demande (RDV, devis, urgence), propose un créneau réel depuis votre planning, et vous transmet une fiche de rappel priorisée. Chaque prise de RDV reste validée par vous avant confirmation au client.",
+        "Quand personne ne décroche, un assistant vocal prendra le relais : il se présentera au nom de votre garage en disant d'emblée qu'il est un assistant automatique, qualifiera la demande (RDV, devis, urgence), proposera un créneau réel depuis votre planning, et vous transmettra une fiche de rappel priorisée. Chaque prise de RDV restera validée par vous avant confirmation au client.",
     },
     {
       code: "W-AUTO-02",
       title: "Relance automatique des devis non signés",
       description:
-        "Séquence de relance à J+3, J+7 et J+14, avec un message adapté au type d'intervention (mécanique courante, carrosserie, gros travaux). Vous validez le modèle de message une fois, ensuite les relances partent seules.",
+        "Une séquence de relance à J+3, J+7 et J+14, avec un message adapté au type d'intervention (mécanique courante, carrosserie, gros travaux). Vous validerez le modèle de message une fois, ensuite les relances partiront seules.",
     },
     {
       code: "W-AUTO-03",
       title: "Rappels intelligents révision, contrôle technique et entretien",
       description:
-        "À partir du kilométrage et de la date de la dernière intervention de chaque véhicule, l'automatisation calcule les échéances prévisibles et envoie un rappel SMS au bon moment — sans que vous ayez à surveiller votre fichier client.",
+        "À partir du kilométrage et de la date de la dernière intervention de chaque véhicule, l'automatisation calculera les échéances prévisibles et enverra un rappel SMS au bon moment, sans que vous ayez à surveiller votre fichier client.",
     },
     {
       code: "W-AUTO-08",
-      title: "Suivi satisfaction et avis Google post-intervention",
+      title: "Suivi de satisfaction après intervention",
       description:
-        "SMS automatique après restitution du véhicule demandant une note rapide. Bonne note → lien direct vers votre fiche Google. Note basse → alerte immédiate pour un rappel personnel avant qu'un avis négatif ne soit publié.",
+        "Un SMS après la restitution du véhicule demandera une note rapide. Une note basse déclenchera une alerte, pour que vous rappeliez le client vous-même.",
     },
     {
       code: "W-AUTO-05",
       title: "Suivi des dossiers assurance et flottes B2B",
       description:
-        "Pour une activité carrosserie, suivi de chaque dossier assurance (expert assigné, franchise, délais) avec relance automatique des experts qui traînent. Pour la clientèle flotte entreprise, suivi des révisions par véhicule et facturation consolidée.",
+        "Pour une activité carrosserie, chaque dossier assurance sera suivi (expert assigné, franchise, délais), avec une relance automatique des experts qui tardent. Pour la clientèle flotte entreprise, les révisions seront suivies par véhicule, avec une facturation consolidée.",
     },
   ],
   geoTitle: "Toulouse et sa métropole",
@@ -141,45 +136,40 @@ const contentEn: SectorContent = {
       description:
         "Without a systematic reminder based on mileage or last service date, a good chunk of the customer base simply doesn't come back at the right time.",
     },
-    {
-      title: "Google reviews never requested",
-      description:
-        "A satisfied customer who doesn't leave a review is lost local visibility against better-reviewed competing garages.",
-    },
   ],
-  automationsTitle: "The automations we set up",
+  automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We pick 2-3 automations based on your call volume, your activity (mechanical, body work, or both) and the tools you already use — never all at once.",
+    "We will pick 2-3 automations with you, based on your call volume, your activity (mechanical, body work, or both) and the tools you already use, never all at once.",
   automations: [
     {
       code: "W-AUTO-01",
       title: "AI phone agent after 3 rings + real-time schedule adaptation",
       description:
-        "When nobody picks up, a voice assistant takes over: it introduces itself as your garage, qualifies the request (appointment, quote, emergency), proposes a real slot from your schedule, and sends you a prioritized callback note. Every booking stays validated by you before confirmation to the customer.",
+        "When nobody picks up, a voice assistant will take over: it will introduce itself on behalf of your garage, saying from the start that it is an automated assistant, qualify the request (appointment, quote, emergency), propose a real slot from your schedule, and send you a prioritized callback note. Every booking will stay validated by you before confirmation to the customer.",
     },
     {
       code: "W-AUTO-02",
       title: "Automatic follow-up on unsigned quotes",
       description:
-        "Follow-up sequence at day 3, 7 and 14, with a message adapted to the type of job (routine mechanical, body work, major repairs). You approve the message template once, then follow-ups go out on their own.",
+        "A follow-up sequence at day 3, 7 and 14, with a message adapted to the type of job (routine mechanical, body work, major repairs). You will approve the message template once, then follow-ups will go out on their own.",
     },
     {
       code: "W-AUTO-03",
       title: "Smart service, inspection and maintenance reminders",
       description:
-        "Based on each vehicle's mileage and last service date, the automation calculates predictable due dates and sends an SMS reminder at the right time — without you having to monitor your customer file.",
+        "Based on each vehicle's mileage and last service date, the automation will calculate predictable due dates and send an SMS reminder at the right time, without you having to monitor your customer file.",
     },
     {
       code: "W-AUTO-08",
-      title: "Satisfaction tracking and Google reviews after service",
+      title: "Satisfaction tracking after service",
       description:
-        "Automatic SMS after the vehicle is returned, asking for a quick rating. Good rating → direct link to your Google listing. Low rating → immediate alert for a personal follow-up before a negative review gets published.",
+        "An SMS after the vehicle is returned will ask for a quick rating. A low rating will trigger an alert, so you can call the customer back yourself.",
     },
     {
       code: "W-AUTO-05",
       title: "Insurance claim and B2B fleet tracking",
       description:
-        "For body shop activity, tracking of each insurance claim (assigned expert, deductible, timelines) with automatic follow-up on slow-moving experts. For fleet clients, per-vehicle service tracking and consolidated invoicing.",
+        "For body shop activity, each insurance claim will be tracked (assigned expert, deductible, timelines), with automatic follow-up on slow-moving experts. For fleet clients, services will be tracked per vehicle, with consolidated invoicing.",
     },
   ],
   geoTitle: "Toulouse and its metro area",
@@ -303,31 +293,6 @@ export default async function Page({
                 { texte: t("assuranceLabelDossier"), x: 0.02, y: 0.3, cx: 0.2313, cy: 0.5386, largeurMax: 0.26 },
                 { texte: t("assuranceLabelDelais"), x: 0.36, y: 0.85, cx: 0.4299, cy: 0.6, sousLeSocle: true, largeurMax: 0.52 },
                 { texte: t("assuranceLabelRelance"), x: 0.98, y: 0.26, cx: 0.7448, cy: 0.3501, largeurMax: 0.34 },
-              ]}
-            />
-          ),
-        };
-      }
-      if (a.code === "W-AUTO-08") {
-        /* La scene 3D remplace le diagramme AutomationFlow (N-qui-ENONCE,
-           gate en paires — classification du gate 64). Iteration 2 : la
-           BIFURCATION est dans l'image — l'iteration 1 sans la branche
-           « note basse » a echoue comprehension N 6/6 et choix N 5/6 sur ce
-           motif unique. Quatre etiquettes ; traits mesures sur le rendu
-           (mesurer_traits_sgv.py : 397,4 / 121,5 / 17,9 / 12,4 px de l'or,
-           plancher 5 px) ; l'or est au signe positif — l'etoile, vraie
-           etoile depuis le temoin de phase. Sceau fid-sgv02. */
-        return {
-          ...a,
-          customFlow: (
-            <SceneSecteur
-              fichier="secteur-garage-avis"
-              alt={t("avisSceneAlt")}
-              etiquettes={[
-                { texte: t("avisLabelVehicule"), x: 0.02, y: 0.3, cx: 0.2272, cy: 0.5753, largeurMax: 0.26 },
-                { texte: t("avisLabelDemande"), x: 0.26, y: 0.85, cx: 0.4513, cy: 0.58, sousLeSocle: true, largeurMax: 0.34 },
-                { texte: t("avisLabelNote"), x: 0.96, y: 0.22, cx: 0.733, cy: 0.3396, largeurMax: 0.36 },
-                { texte: t("avisLabelAlerte"), x: 0.68, y: 0.8, cx: 0.6668, cy: 0.6279, sousLeSocle: true, largeurMax: 0.34 },
               ]}
             />
           ),

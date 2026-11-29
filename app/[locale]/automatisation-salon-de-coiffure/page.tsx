@@ -44,39 +44,39 @@ const contentFr: SectorContent = {
       description: "Sans rappel automatique, un RDV auquel la cliente ne vient pas immobilise un créneau qui aurait pu être repris.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on met en place",
+  automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisit 3 à 5 automatisations selon votre profil (salon indépendant ou plusieurs coiffeuses, avec ou sans logiciel de prise de RDV) — jamais l'ensemble d'un coup.",
+    "On choisira avec vous 3 à 5 automatisations selon votre profil (salon indépendant ou plusieurs coiffeuses, avec ou sans logiciel de prise de RDV), jamais l'ensemble d'un coup.",
   automations: [
     {
       code: "W-COIF-01",
       title: "IA téléphonique de prise de RDV",
       description:
-        "Décroche quand personne au salon ne peut répondre — en pleine prestation ou en dehors des horaires — propose un créneau disponible, ou une alternative si l'agenda est complet, et confirme par SMS. L'agenda reste le vôtre : vous le consultez et le modifiez à tout moment, l'IA ne fait que remplir les créneaux que vous avez ouverts.",
+        "L'assistant décrochera quand personne au salon ne peut répondre, en pleine prestation ou en dehors des horaires, proposera un créneau disponible, ou une alternative si l'agenda est complet, et confirmera par SMS. L'agenda restera le vôtre : vous le consulterez et le modifierez à tout moment, l'IA ne fera que remplir les créneaux que vous avez ouverts.",
     },
     {
       code: "W-COIF-02",
       title: "Relance et rappel WhatsApp",
       description:
-        "Connecte votre base clientes à WhatsApp Business pour un rappel avant chaque RDV et une relance personnalisée à l'échéance du cycle (~6 semaines), avec une remise fidélité ciblée si pertinent. Les campagnes nécessitent l'accord préalable de la cliente (opt-in), conformément aux règles de l'API WhatsApp Business — on ne contourne jamais cette exigence. Vous validez chaque prise de RDV qui en découle.",
+        "Votre base clientes sera reliée à WhatsApp Business pour un rappel avant chaque RDV et une relance personnalisée à l'échéance du cycle (environ 6 semaines), avec une remise fidélité ciblée si c'est pertinent. Les campagnes nécessitent l'accord préalable de la cliente (opt-in), selon les règles de l'API WhatsApp Business ; on ne contourne jamais cette exigence. Vous validerez chaque prise de RDV qui en découle.",
     },
     {
       code: "W-COIF-03",
       title: "Fiche cliente et formule couleur",
       description:
-        "Centralise et rappelle la formule technique utilisée pour chaque cliente, disponible avant le RDV suivant. Vous validez et ajustez la formule à chaque prestation ; l'automatisation ne prend jamais de décision technique à votre place.",
+        "La formule technique utilisée pour chaque cliente sera centralisée et rappelée avant le RDV suivant. Vous validerez et ajusterez la formule à chaque prestation ; l'automatisation ne prendra jamais de décision technique à votre place.",
     },
     {
       code: "W-COIF-04",
       title: "Suivi des cartes cadeaux",
       description:
-        "Suit l'émission, l'utilisation et la date d'expiration de chaque carte cadeau, et prépare une relance si une carte approche de l'expiration sans avoir été utilisée. Vous gardez la main sur chaque relance envoyée.",
+        "L'émission, l'utilisation et la date d'expiration de chaque carte cadeau seront suivies, et une relance préparée si une carte approche de l'expiration sans avoir été utilisée. Vous garderez la main sur chaque relance envoyée.",
     },
     {
       code: "W-COIF-05",
       title: "Anti no-show",
       description:
-        "Demande une confirmation avant le RDV et alerte en l'absence de réponse, pour libérer le créneau à temps et le reproposer à une autre cliente plutôt que de le perdre au dernier moment.",
+        "Une confirmation sera demandée avant le RDV, avec une alerte en l'absence de réponse, pour libérer le créneau à temps et le reproposer à une autre cliente plutôt que de le perdre au dernier moment.",
     },
   ],
   geoTitle: "Partout en France",
@@ -139,39 +139,39 @@ const contentEn: SectorContent = {
       description: "Without an automatic reminder, an appointment the client doesn't show up for blocks a slot that could have been rebooked.",
     },
   ],
-  automationsTitle: "The automations we set up",
+  automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We pick 3-5 automations based on your profile (independent salon or several hairdressers, with or without booking software) — never all at once.",
+    "We will pick 3-5 automations with you, based on your profile (independent salon or several hairdressers, with or without booking software), never all at once.",
   automations: [
     {
       code: "W-COIF-01",
       title: "AI phone booking assistant",
       description:
-        "Answers when no one at the salon can pick up — mid-service or outside opening hours — proposes an available slot, or an alternative if the schedule is full, and confirms by SMS. The schedule stays yours: you check and edit it anytime, the AI only fills the slots you've opened.",
+        "The assistant will answer when no one at the salon can pick up, mid-service or outside opening hours, propose an available slot, or an alternative if the schedule is full, and confirm by SMS. The schedule will stay yours: you will check and edit it anytime, the AI will only fill the slots you have opened.",
     },
     {
       code: "W-COIF-02",
       title: "WhatsApp follow-up and reminders",
       description:
-        "Connects your client base to WhatsApp Business for a reminder before each appointment and a personalized follow-up at the cycle's due date (~6 weeks), with a targeted loyalty discount if relevant. Campaigns require the client's prior consent (opt-in), per WhatsApp Business API rules — we never bypass that requirement. You approve every booking that results from it.",
+        "Your client base will be connected to WhatsApp Business for a reminder before each appointment and a personalized follow-up at the cycle's due date (about 6 weeks), with a targeted loyalty discount if relevant. Campaigns require the client's prior consent (opt-in), per WhatsApp Business API rules; we never bypass that requirement. You will approve every booking that results from it.",
     },
     {
       code: "W-COIF-03",
       title: "Client file and color formula",
       description:
-        "Centralizes and recalls the technical formula used for each client, available before the next appointment. You approve and adjust the formula at every service; the automation never makes a technical decision on your behalf.",
+        "The technical formula used for each client will be centralized and recalled before the next appointment. You will approve and adjust the formula at every service; the automation will never make a technical decision on your behalf.",
     },
     {
       code: "W-COIF-04",
       title: "Gift card tracking",
       description:
-        "Tracks the issuance, use and expiry date of each gift card, and prepares a reminder if a card nears expiry without being used. You keep control of every reminder sent.",
+        "The issuance, use and expiry date of each gift card will be tracked, and a reminder prepared if a card nears expiry without being used. You will keep control of every reminder sent.",
     },
     {
       code: "W-COIF-05",
       title: "No-show prevention",
       description:
-        "Requests confirmation before the appointment and alerts if there's no reply, so the slot can be freed up in time and offered to another client instead of being lost at the last minute.",
+        "A confirmation will be requested before the appointment, with an alert if there's no reply, so the slot can be freed up in time and offered to another client instead of being lost at the last minute.",
     },
   ],
   geoTitle: "Anywhere in France",

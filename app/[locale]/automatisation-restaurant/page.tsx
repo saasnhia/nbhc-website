@@ -47,39 +47,39 @@ const contentFr: SectorContent = {
         "Sans suivi dédié, un avis négatif reste sans réponse plusieurs jours — et un avis positif aussi.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on met en place",
+  automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisit 3 à 5 automatisations selon votre profil (un seul point de vente ou plusieurs, avec ou sans service de réservation en ligne) — jamais l'ensemble d'un coup.",
+    "On choisira avec vous 3 à 5 automatisations selon votre profil (un seul point de vente ou plusieurs, avec ou sans service de réservation en ligne), jamais l'ensemble d'un coup.",
   automations: [
     {
       code: "W-REST-01",
       title: "IA téléphonique de réservation",
       description:
-        "Décroche quand personne en salle ne peut répondre — pendant le service ou en dehors des horaires d'ouverture — prend la réservation, et propose un autre créneau si le service est complet. Une confirmation est envoyée par SMS ou e-mail. Le planning reste le vôtre : vous le consultez et le modifiez à tout moment, l'IA ne fait que remplir les créneaux que vous avez ouverts.",
+        "L'assistant décrochera quand personne en salle ne peut répondre, pendant le service ou en dehors des horaires d'ouverture, prendra la réservation, et proposera un autre créneau si le service est complet. Une confirmation partira par SMS ou e-mail. Le planning restera le vôtre : vous le consulterez et le modifierez à tout moment, l'IA ne fera que remplir les créneaux que vous avez ouverts.",
     },
     {
       code: "W-REST-02",
       title: "WhatsApp commande + remise ciblée",
       description:
-        "Connecte votre base clients à WhatsApp Business pour des campagnes de contact et une prise de commande directement dans la conversation, avec une remise exclusive ciblée par segment. Les campagnes nécessitent l'accord préalable du client (opt-in), conformément aux règles de l'API WhatsApp Business — on ne contourne jamais cette exigence. Vous validez chaque commande avant préparation.",
+        "Votre base clients sera reliée à WhatsApp Business pour des campagnes de contact et une prise de commande directement dans la conversation, avec une remise réservée à un segment de clients. Les campagnes nécessitent l'accord préalable du client (opt-in), selon les règles de l'API WhatsApp Business ; on ne contourne jamais cette exigence. Vous validerez chaque commande avant préparation.",
     },
     {
       code: "W-REST-03",
       title: "Rappel de réservation anti no-show",
       description:
-        "Envoie un rappel SMS ou WhatsApp avant le service, avec confirmation ou annulation en un geste. Un client qui annule à temps libère la table pour quelqu'un d'autre, plutôt que de la bloquer jusqu'au service.",
+        "Un rappel SMS ou WhatsApp partira avant le service, avec confirmation ou annulation en un geste. Un client qui annule à temps libère la table pour quelqu'un d'autre, plutôt que de la bloquer jusqu'au service.",
     },
     {
       code: "W-REST-04",
       title: "Gestion des avis clients Google",
       description:
-        "Détecte les nouveaux avis, analyse leur ton et prépare un brouillon de réponse adapté, en priorisant les avis négatifs à traiter rapidement. Vous validez et publiez chaque réponse ; l'automatisation ne répond jamais à votre place.",
+        "Les nouveaux avis seront repérés, leur ton analysé, et un brouillon de réponse préparé, en commençant par les avis négatifs à traiter vite. Vous validerez et publierez chaque réponse ; l'automatisation ne répondra jamais à votre place.",
     },
     {
       code: "W-REST-05",
       title: "Diffusion du menu ou de la promo du jour",
       description:
-        "Vous renseignez le menu ou la promo du jour une fois ; la diffusion est programmée automatiquement sur les canaux choisis (site, réseaux, WhatsApp) à l'heure que vous définissez. Vous gardez la main sur le calendrier de diffusion à tout moment.",
+        "Vous renseignerez le menu ou la promo du jour une fois ; la diffusion sera programmée sur les canaux choisis (site, réseaux, WhatsApp) à l'heure que vous définirez. Vous garderez la main sur le calendrier de diffusion à tout moment.",
     },
   ],
   geoTitle: "Partout en France",
@@ -144,39 +144,39 @@ const contentEn: SectorContent = {
       description: "Without dedicated follow-up, a negative review goes unanswered for days — and so does a positive one.",
     },
   ],
-  automationsTitle: "The automations we set up",
+  automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We pick 3-5 automations based on your profile (a single location or several, with or without an online booking tool) — never all at once.",
+    "We will pick 3-5 automations with you, based on your profile (a single location or several, with or without an online booking tool), never all at once.",
   automations: [
     {
       code: "W-REST-01",
       title: "AI phone booking assistant",
       description:
-        "Answers when no one on the floor can pick up — during service or outside opening hours — takes the booking, and proposes another slot if service is full. A confirmation is sent by SMS or email. The schedule stays yours: you check and edit it anytime, the AI only fills the slots you've opened.",
+        "The assistant will answer when no one on the floor can pick up, during service or outside opening hours, take the booking, and propose another slot if service is full. A confirmation will go out by SMS or email. The schedule will stay yours: you will check and edit it anytime, the AI will only fill the slots you have opened.",
     },
     {
       code: "W-REST-02",
       title: "WhatsApp ordering + targeted discount",
       description:
-        "Connects your customer base to WhatsApp Business for outreach campaigns and orders taken directly in the conversation, with an exclusive discount targeted by segment. Campaigns require the customer's prior consent (opt-in), per WhatsApp Business API rules — we never bypass that requirement. You approve every order before preparation.",
+        "Your customer base will be connected to WhatsApp Business for outreach campaigns and orders taken directly in the conversation, with a discount reserved for a customer segment. Campaigns require the customer's prior consent (opt-in), per WhatsApp Business API rules; we never bypass that requirement. You will approve every order before preparation.",
     },
     {
       code: "W-REST-03",
       title: "No-show reminder",
       description:
-        "Sends an SMS or WhatsApp reminder before service, with one-tap confirm or cancel. A customer who cancels in time frees the table for someone else, instead of it staying blocked until service.",
+        "An SMS or WhatsApp reminder will go out before service, with one-tap confirm or cancel. A customer who cancels in time frees the table for someone else, instead of it staying blocked until service.",
     },
     {
       code: "W-REST-04",
       title: "Google review management",
       description:
-        "Detects new reviews, analyzes their tone and prepares a draft reply, prioritizing negative reviews for quick handling. You approve and publish every reply; the automation never answers on your behalf.",
+        "New reviews will be spotted, their tone analyzed, and a draft reply prepared, starting with negative reviews to handle quickly. You will approve and publish every reply; the automation will never answer on your behalf.",
     },
     {
       code: "W-REST-05",
       title: "Daily menu or promo distribution",
       description:
-        "You enter the daily menu or promo once; distribution is scheduled automatically across the channels you choose (website, social, WhatsApp) at the time you set. You keep control of the publishing calendar at any time.",
+        "You will enter the daily menu or promo once; distribution will be scheduled across the channels you choose (website, social, WhatsApp) at the time you set. You will keep control of the publishing calendar at any time.",
     },
   ],
   geoTitle: "Anywhere in France",

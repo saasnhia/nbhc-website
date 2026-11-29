@@ -45,33 +45,33 @@ const contentFr: SectorContent = {
         "Un envoi individuel avec des mentions précises est requis pour chaque participant — la simple confirmation d'inscription ne suffit pas légalement.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on met en place",
+  automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisit 3 à 4 automatisations selon votre volume et votre profil (indépendant, organisme généraliste, CFA) — jamais un système qui demande plus de gestion qu'il n'en économise.",
+    "On choisira avec vous 3 à 4 automatisations selon votre volume et votre profil (indépendant, organisme généraliste, CFA), jamais un système qui demanderait plus de gestion qu'il n'en économiserait.",
   automations: [
     {
       code: "W-FORMATION-07",
       title: "Centralisation des preuves pour l'audit Qualiopi",
       description:
-        "Chaque document déjà produit (émargement, questionnaire de satisfaction, attestation) est classé automatiquement dans le dossier correspondant à l'indicateur Qualiopi concerné, avec un tableau de bord des indicateurs incomplets. Cette automatisation aide à documenter — elle n'audite pas et ne garantit aucune conformité : c'est vous (ou votre référent qualité) qui jugez de la suffisance des preuves, l'auditeur tranche in fine.",
+        "Chaque document déjà produit (émargement, questionnaire de satisfaction, attestation) sera classé automatiquement dans le dossier de l'indicateur Qualiopi concerné, avec un tableau de bord des indicateurs incomplets. Cette automatisation aidera à documenter ; elle n'audite pas et ne garantit aucune conformité : c'est vous, ou votre référent qualité, qui jugez de la suffisance des preuves, et l'auditeur tranche.",
     },
     {
       code: "W-FORMATION-02",
       title: "Suivi et relance des dossiers de financement OPCO",
       description:
-        "Suivi de chaque dossier (programme, convention, devis, émargement) avec relance automatique en cas de pièce manquante ou de délai anormalement long. Vous validez le modèle de relance une fois ; la relation avec l'OPCO reste pilotée par vous.",
+        "Chaque dossier (programme, convention, devis, émargement) sera suivi, avec une relance automatique en cas de pièce manquante ou de délai anormalement long. Vous validerez le modèle de relance une fois ; la relation avec l'OPCO restera pilotée par vous.",
     },
     {
       code: "W-FORMATION-03",
       title: "Génération, envoi et archivage des feuilles d'émargement",
       description:
-        "La feuille d'émargement conforme est générée pour chaque session, mise à disposition pour signature, puis archivée automatiquement pendant la durée légale de 6 ans, classée par dossier stagiaire ou financeur.",
+        "La feuille d'émargement sera générée pour chaque session, mise à disposition pour signature, puis archivée pendant la durée légale de 6 ans, classée par dossier stagiaire ou financeur.",
     },
     {
       code: "W-FORMATION-04",
       title: "Envoi automatique des convocations stagiaires",
       description:
-        "Dès l'inscription confirmée, la convocation est générée avec toutes les mentions obligatoires et envoyée au moins 2 semaines avant la session. Le modèle est validé par vous une fois ; en cas de session modifiée en urgence, l'automatisation vous alerte plutôt que d'envoyer automatiquement.",
+        "Dès l'inscription confirmée, la convocation sera générée avec les mentions obligatoires et envoyée au moins 2 semaines avant la session. Vous validerez le modèle une fois ; si une session change en urgence, l'automatisation vous alertera plutôt que d'envoyer seule.",
     },
   ],
   geoTitle: "Une offre nationale, adaptée à votre profil",
@@ -138,33 +138,33 @@ const contentEn: SectorContent = {
         "An individual notice with precise mandatory mentions is required for every participant — a simple enrollment confirmation isn't legally enough.",
     },
   ],
-  automationsTitle: "The automations we set up",
+  automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We pick 3-4 automations based on your volume and profile (independent, general organization, CFA) — never a system that demands more management than it saves.",
+    "We will pick 3-4 automations with you, based on your volume and profile (independent, general organization, CFA), never a system that would demand more management than it saves.",
   automations: [
     {
       code: "W-FORMATION-07",
       title: "Centralizing evidence for the Qualiopi audit",
       description:
-        "Every document already produced (attendance sheet, satisfaction survey, certificate) is automatically filed under the relevant Qualiopi indicator, with a dashboard of incomplete indicators. This automation helps document — it doesn't audit and guarantees no compliance: you (or your quality officer) judge whether the evidence is sufficient, the auditor decides in the end.",
+        "Every document already produced (attendance sheet, satisfaction survey, certificate) will be filed automatically under the relevant Qualiopi indicator, with a dashboard of incomplete indicators. This automation will help document; it doesn't audit and guarantees no compliance: you, or your quality officer, judge whether the evidence is sufficient, and the auditor decides.",
     },
     {
       code: "W-FORMATION-02",
       title: "Tracking and following up OPCO funding files",
       description:
-        "Tracking of each file (program, agreement, quote, attendance sheet) with automatic follow-up if a document is missing or the delay is abnormally long. You approve the follow-up template once; the OPCO relationship stays in your hands.",
+        "Each file (program, agreement, quote, attendance sheet) will be tracked, with automatic follow-up if a document is missing or the delay is abnormally long. You will approve the follow-up template once; the OPCO relationship will stay in your hands.",
     },
     {
       code: "W-FORMATION-03",
       title: "Generating, sending and archiving attendance sheets",
       description:
-        "A compliant attendance sheet is generated for each session, made available for signature, then automatically archived for the legal 6-year duration, filed by trainee or funder record.",
+        "An attendance sheet will be generated for each session, made available for signature, then archived for the legal 6-year duration, filed by trainee or funder record.",
     },
     {
       code: "W-FORMATION-04",
       title: "Automatic sending of trainee notices",
       description:
-        "As soon as enrollment is confirmed, the notice is generated with all mandatory mentions and sent at least 2 weeks before the session. You approve the template once; if a session changes urgently, the automation alerts you rather than sending automatically.",
+        "As soon as enrollment is confirmed, the notice will be generated with the mandatory mentions and sent at least 2 weeks before the session. You will approve the template once; if a session changes urgently, the automation will alert you rather than send on its own.",
     },
   ],
   geoTitle: "A nationwide offer, adapted to your profile",

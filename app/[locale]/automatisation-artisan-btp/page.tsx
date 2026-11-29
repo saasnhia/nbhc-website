@@ -48,33 +48,33 @@ const contentFr: SectorContent = {
         "Un client qui contacte par mail, puis WhatsApp, puis SMS, puis rappelle pour ajouter un détail : sans un point central, on finit par perdre le fil de qui a dit quoi.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on met en place",
+  automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisit 2 à 3 automatisations selon votre activité et vos outils actuels — jamais un système complexe qui vous ferait perdre plus de temps qu'il n'en fait gagner.",
+    "On choisira avec vous 2 à 3 automatisations selon votre activité et vos outils actuels, jamais un système complexe qui vous ferait perdre plus de temps qu'il n'en ferait gagner.",
   automations: [
     {
       code: "W-BTP-01",
       title: "Génération de devis assistée par IA",
       description:
-        "Vous décrivez la prestation en langage naturel (type d'intervention, matériaux, contexte), l'automatisation prépare un devis structuré avec les mentions légales obligatoires (SIRET, TVA, conditions de paiement, pénalités de retard). Vous ajustez et validez avant envoi.",
+        "Vous décrirez la prestation en langage naturel (type d'intervention, matériaux, contexte), l'automatisation préparera un devis structuré avec les mentions légales obligatoires (SIRET, TVA, conditions de paiement, pénalités de retard). Vous ajusterez et validerez avant envoi.",
     },
     {
       code: "W-BTP-02",
       title: "Relance automatique des devis non signés",
       description:
-        "Séquence de relance à J+3, J+7 et J+14 avec un message adapté à la nature des travaux. Vous validez le modèle une fois, les relances partent ensuite sans intervention de votre part.",
+        "Une séquence de relance à J+3, J+7 et J+14 avec un message adapté à la nature des travaux. Vous validerez le modèle une fois, les relances partiront ensuite sans intervention de votre part.",
     },
     {
       code: "W-BTP-03",
       title: "Facturation et relance des impayés",
       description:
-        "Génération automatique des factures après validation de l'intervention, suivi des paiements, relance à J+15 et J+30 avec un brouillon que vous validez avant envoi — pour détecter un impayé tôt, pas une fois la trésorerie sous tension.",
+        "Les factures seront générées après validation de l'intervention, les paiements suivis, et une relance préparée à J+15 et J+30 sous forme de brouillon que vous validerez avant envoi, pour détecter un impayé tôt, pas une fois la trésorerie sous tension.",
     },
     {
       code: "W-BTP-04",
       title: "Centralisation de la communication client",
       description:
-        "Regroupement des échanges client (mail, SMS, WhatsApp) par dossier, pour ne plus avoir à chercher sur quel canal une information a été donnée.",
+        "Les échanges client (mail, SMS, WhatsApp) seront regroupés par dossier, pour ne plus avoir à chercher sur quel canal une information a été donnée.",
     },
   ],
   geoTitle: "Une offre nationale",
@@ -145,33 +145,33 @@ const contentEn: SectorContent = {
         "A client who contacts you by email, then WhatsApp, then text, then calls to add a detail: without a central point, you end up losing track of who said what.",
     },
   ],
-  automationsTitle: "The automations we set up",
+  automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We pick 2-3 automations based on your trade and current tools — never a complex system that would cost you more time than it saves.",
+    "We will pick 2-3 automations with you, based on your trade and current tools, never a complex system that would cost you more time than it would save.",
   automations: [
     {
       code: "W-BTP-01",
       title: "AI-assisted quote generation",
       description:
-        "You describe the job in plain language (type of work, materials, context), the automation drafts a structured quote with mandatory legal notices (business registration, VAT, payment terms, late penalties). You adjust and approve before sending.",
+        "You will describe the job in plain language (type of work, materials, context), the automation will draft a structured quote with mandatory legal notices (business registration, VAT, payment terms, late penalties). You will adjust and approve before sending.",
     },
     {
       code: "W-BTP-02",
       title: "Automatic follow-up on unsigned quotes",
       description:
-        "Follow-up sequence at day 3, 7 and 14 with a message adapted to the type of work. You approve the template once, follow-ups then go out without further action from you.",
+        "A follow-up sequence at day 3, 7 and 14 with a message adapted to the type of work. You will approve the template once, follow-ups will then go out without further action from you.",
     },
     {
       code: "W-BTP-03",
       title: "Invoicing and unpaid invoice follow-up",
       description:
-        "Automatic invoice generation after job validation, payment tracking, follow-up at day 15 and 30 with a draft you approve before sending — to catch an unpaid invoice early, not once cash flow is already tight.",
+        "Invoices will be generated after job validation, payments tracked, and a follow-up prepared at day 15 and 30 as a draft you will approve before sending, to catch an unpaid invoice early, not once cash flow is already tight.",
     },
     {
       code: "W-BTP-04",
       title: "Centralized client communication",
       description:
-        "Client exchanges (email, SMS, WhatsApp) grouped by job file, so you never have to search which channel a piece of information came through.",
+        "Client exchanges (email, SMS, WhatsApp) will be grouped by job file, so you no longer have to search which channel a piece of information came through.",
     },
   ],
   geoTitle: "A nationwide offer",

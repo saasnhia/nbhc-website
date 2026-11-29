@@ -48,33 +48,33 @@ const contentFr: SectorContent = {
         "Un dossier de prise en charge complémentaire bloqué sur une pièce manquante retarde le règlement — le tri manuel des motifs prend du temps à une équipe déjà au comptoir.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on met en place",
+  automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisit 2 à 4 automatisations selon votre profil (boutique indépendante ou réseau multi-sites) — jamais l'ensemble d'un coup.",
+    "On choisira avec vous 2 à 4 automatisations selon votre profil (boutique indépendante ou réseau multi-sites), jamais l'ensemble d'un coup.",
   automations: [
     {
       code: "W-OPT-01",
       title: "Détection et relance des clients à renouveler",
       description:
-        "Croise la base clients avec la date du dernier achat ou contrôle pour identifier qui arrive à échéance de renouvellement (lunettes, lentilles), et prépare un message personnalisé de relance. Vous ou votre équipe recevez le client en boutique pour l'examen et la vente — l'automatisation ne réalise jamais l'examen de vue et ne prescrit rien.",
+        "La base clients sera croisée avec la date du dernier achat ou contrôle pour identifier qui arrive à échéance de renouvellement (lunettes, lentilles), et un message de relance personnalisé sera préparé. Vous ou votre équipe recevrez le client en boutique pour l'examen et la vente : l'automatisation ne réalisera jamais l'examen de vue et ne prescrira rien.",
     },
     {
       code: "W-OPT-02",
       title: "Notification automatique \"commande prête\"",
       description:
-        "Suit le statut de fabrication chez le façonnier et envoie un SMS dès que la commande (monture, verres) est prête à récupérer — pour éliminer les appels \"c'est prêt ?\" et les déplacements inutiles.",
+        "Le statut de fabrication chez le façonnier sera suivi, et un SMS partira dès que la commande (monture, verres) sera prête à récupérer, pour éviter les appels « c'est prêt ? » et les déplacements inutiles.",
     },
     {
       code: "W-OPT-03",
       title: "Synchronisation du stock multi-boutiques",
       description:
-        "Chaque vente, dans n'importe quelle boutique du réseau, met à jour un stock partagé, avec une alerte de réassort dès qu'une référence passe sous un seuil que vous définissez. Vous validez chaque commande de réassort ; l'automatisation ne passe jamais commande à votre place.",
+        "Chaque vente, dans n'importe quelle boutique du réseau, mettra à jour un stock partagé, avec une alerte de réassort dès qu'une référence passera sous un seuil que vous définirez. Vous validerez chaque commande de réassort ; l'automatisation ne passera jamais commande à votre place.",
     },
     {
       code: "W-OPT-04",
       title: "Suivi et relance des dossiers mutuelle",
       description:
-        "Suit chaque dossier de prise en charge complémentaire (100% Santé ou hors panier) et prépare une relance en cas de pièce manquante ou de délai anormal. Vous validez et envoyez chaque relance ; l'automatisation ne transmet rien directement à la mutuelle.",
+        "Chaque dossier de prise en charge complémentaire (100 % Santé ou hors panier) sera suivi, et une relance préparée en cas de pièce manquante ou de délai anormal. Vous validerez et enverrez chaque relance ; l'automatisation ne transmettra rien directement à la mutuelle.",
     },
   ],
   geoTitle: "Une offre nationale, pensée pour les réseaux multi-boutiques",
@@ -141,33 +141,33 @@ const contentEn: SectorContent = {
         "A supplementary coverage file stuck on a missing document delays payment — manually sorting reasons takes time from an already busy front desk.",
     },
   ],
-  automationsTitle: "The automations we set up",
+  automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We pick 2-4 automations based on your profile (independent store or multi-site network) — never all at once.",
+    "We will pick 2-4 automations with you, based on your profile (independent store or multi-site network), never all at once.",
   automations: [
     {
       code: "W-OPT-01",
       title: "Detecting and following up clients due for renewal",
       description:
-        "Cross-checks the client base against the last purchase or exam date to identify who's due for renewal (glasses, contact lenses), and prepares a personalized follow-up message. You or your team welcome the client in-store for the exam and the sale — the automation never performs the eye exam or prescribes anything.",
+        "The client base will be cross-checked against the last purchase or exam date to identify who is due for renewal (glasses, contact lenses), and a personalized follow-up message will be prepared. You or your team will welcome the client in-store for the exam and the sale: the automation will never perform the eye exam or prescribe anything.",
     },
     {
       code: "W-OPT-02",
       title: "Automatic \"order ready\" notification",
       description:
-        "Tracks manufacturing status with the lab and sends an SMS as soon as the order (frame, lenses) is ready to pick up — eliminating \"is it ready?\" calls and pointless trips.",
+        "Manufacturing status with the lab will be tracked, and an SMS will go out as soon as the order (frame, lenses) is ready to pick up, to avoid \"is it ready?\" calls and pointless trips.",
     },
     {
       code: "W-OPT-03",
       title: "Multi-store stock synchronization",
       description:
-        "Every sale, in any store of the network, updates a shared stock, with a restock alert once a reference drops below a threshold you define. You approve each restock order; the automation never orders on your behalf.",
+        "Every sale, in any store of the network, will update a shared stock, with a restock alert once a reference drops below a threshold you define. You will approve each restock order; the automation will never order on your behalf.",
     },
     {
       code: "W-OPT-04",
       title: "Tracking and following up insurance files",
       description:
-        "Tracks each supplementary coverage file and prepares a follow-up when a document is missing or a delay is unusual. You approve and send each follow-up; the automation never transmits anything directly to the insurer.",
+        "Each supplementary coverage file will be tracked, and a follow-up prepared when a document is missing or a delay is unusual. You will approve and send each follow-up; the automation will never transmit anything directly to the insurer.",
     },
   ],
   geoTitle: "A national offer, built for multi-store networks",
