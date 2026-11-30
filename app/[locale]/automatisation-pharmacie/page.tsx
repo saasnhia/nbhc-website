@@ -332,7 +332,7 @@ export default async function Page({
           page ASP : elle a un trou la ou etait la video retiree au gate 81, et
           W-PH-06 y est deja livre et acte. Les six autres pages restent en
           `mise="classique"` par defaut — le client valide celle-ci avant. */}
-      <SectorPageContent locale={locale} content={content} />
+      <SectorPageContent locale={locale} content={content} mise="asp" />
       <JsonLd
         data={[
           serviceSchema(locale as "fr" | "en"),
