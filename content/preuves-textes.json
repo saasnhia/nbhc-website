@@ -2,14 +2,14 @@
   "W-PH-06": {
     "fr": {
       "declencheur": "Un déclencheur de fichier sur le dossier où votre logiciel officine dépose son export de rejets du jour — ou la pièce jointe d'un e-mail, si votre LGO l'envoie ainsi.",
-      "nExistePas": "Ce n'est pas un webhook d'organisme : les caisses ne poussent rien vers un tiers, et il n'a pas à en exister.",
+      "nExistePas": "Les caisses n'envoient rien d'elles-mêmes à un tiers : l'automatisation part de l'export de votre propre logiciel.",
       "artefact": "Trois rejets triés par motif probable, et pour chacun un courrier de contestation complet : en-tête officine, destinataire, objet reprenant le numéro de facture, corps rédigé, montant en jeu — 41,05 € sur l'un d'eux — et un bloc de signature laissé vide.",
       "validation": "Vous relisez et signez chaque courrier, et vous seul l'envoyez. Deux points sont explicitement soumis à votre contrôle : le motif de rejet proposé, qui est une hypothèse de classement et non un diagnostic, et le corps du courrier. L'automatisation ne transmet rien aux organismes tiers — techniquement, elle n'en a pas le moyen.",
       "defauts": "Sur un essai, le modèle a écrit « nous joignons une copie de l'ordonnance » alors qu'aucune ordonnance n'était jointe. Deux exécutions du même jeu d'essai ont désigné deux destinataires différents. C'est exactement pourquoi vous validez avant que quoi que ce soit parte."
     },
     "en": {
       "declencheur": "A file trigger on the folder where your pharmacy software drops its daily rejection export — or an email attachment, if your system sends it that way.",
-      "nExistePas": "It is not an insurer webhook: health funds push nothing to a third party, and no such connector needs to exist.",
+      "nExistePas": "Health funds send nothing to a third party on their own: the automation starts from your own software's export.",
       "artefact": "Three rejections sorted by likely reason, each with a complete contestation letter: pharmacy letterhead, recipient, subject carrying the invoice number, drafted body, amount at stake — €41.05 on one of them — and a signature block left empty.",
       "validation": "You read and sign every letter, and only you send it. Two points are explicitly left to your judgement: the proposed rejection reason, which is a classification hypothesis and not a diagnosis, and the body of the letter. The automation transmits nothing to third-party organizations — technically, it has no means to.",
       "defauts": "On one run, the model wrote “we enclose a copy of the prescription” when no prescription was attached. Two runs on the same test set named two different recipients. That is exactly why you approve before anything goes out."
@@ -34,15 +34,15 @@
       "declencheur": "Rien n'entre : c'est le temps qui passe. Un déclencheur programmé lit chaque jour votre suivi de devis émis et calcule les paliers J+3, J+7 et J+14.",
       "nExistePas": "Un devis signé sort de la séquence, et un palier déjà relancé ne se relance pas deux fois : ce sont des règles de code, pas des jugements du modèle.",
       "artefact": "Sur quatre devis suivis, trois relances — une par palier. Le numéro, le montant, le palier et le rang viennent du suivi ; le modèle ne rédige que le corps. Chaudière, toiture de 120 m², trois fenêtres PVC : aucun des trois messages ne pourrait servir pour un autre.",
-      "validation": "Vous validez le modèle de message une fois, au premier palier. Les relances suivantes partent ensuite sans intervention, et l'artefact le dit noir sur blanc. Aucun canal d'envoi n'est câblé à ce jour.",
-      "defauts": "Le modèle signe tantôt « [Votre artisan] », tantôt « [Votre entreprise] », tantôt rien : la signature doit venir de votre fiche entreprise, pas de la rédaction. Ce point n'est pas corrigé, et il est écrit au registre plutôt que caché."
+      "validation": "Vous validez le modèle de message une fois, au premier palier. Les relances suivantes partent ensuite sans intervention, et le document le dit clairement. Aucun canal d'envoi n'est branché à ce jour.",
+      "defauts": "Le modèle signe tantôt « [Votre artisan] », tantôt « [Votre entreprise] », tantôt rien : la signature doit venir de votre fiche entreprise, pas de la rédaction. Ce point n'est pas corrigé, et on l'écrit plutôt que de le cacher."
     },
     "en": {
       "declencheur": "Nothing comes in: time passing is the trigger. A scheduled job reads your quote tracker daily and computes the day-3, day-7 and day-14 steps.",
       "nExistePas": "A signed quote leaves the sequence, and a step already followed up is never followed up twice: these are code rules, not model judgement.",
       "artefact": "On four tracked quotes, three follow-ups — one per step. Number, amount, step and rank come from the tracker; the model writes only the body. Boiler, 120 m² roof, three PVC windows: none of the three messages could serve for another.",
-      "validation": "You approve the message template once, at the first step. Later follow-ups then go out without action, and the artefact says so plainly. No sending channel is wired to date.",
-      "defauts": "The model signs sometimes “[Your tradesperson]”, sometimes “[Your company]”, sometimes nothing: the signature must come from your company record, not from the drafting. This is not fixed, and it is written in the register rather than hidden."
+      "validation": "You approve the message template once, at the first step. Later follow-ups then go out without action, and the document says so plainly. No sending channel is connected to date.",
+      "defauts": "The model signs sometimes “[Your tradesperson]”, sometimes “[Your company]”, sometimes nothing: the signature must come from your company record, not from the drafting. This is not fixed, and we write it down rather than hide it."
     }
   },
   "W-BTP-03": {
@@ -50,13 +50,13 @@
       "declencheur": "Un déclencheur programmé quotidien, sur votre suivi de chantier. Le déclencheur n'est pas la fin des travaux : c'est leur validation par vous — une intervention non validée ne produit rien.",
       "artefact": "Sur six dossiers, une facture et deux rappels. La facture — 6 436,00 € HT, TVA 5,5 %, 6 789,98 € TTC, échéance à quinze jours — est calculée, pas rédigée : aucun modèle n'intervient sur un montant. Les deux rappels portent sur des impayés à J+15 et J+30 après échéance.",
       "validation": "Les trois documents sont des brouillons : « à valider par l'artisan avant envoi ». Contrairement à la relance de devis, aucun rappel ne part sans vous. Passé le second rappel, la séquence s'arrête et la main vous revient — une mise en demeure est un acte, pas un envoi automatique.",
-      "defauts": "À la première exécution, les deux rappels sont sortis illisibles : le modèle avait rendu du JSON invalide, et le workflow l'a détecté au lieu de publier un texte cassé. Le défaut est intermittent — le même modèle, la même consigne, un résultat correct la veille. On ne l'a pas corrigé en reformulant la consigne : on a fait en sorte de ne plus en dépendre."
+      "defauts": "À la première exécution, les deux rappels sont sortis illisibles : le modèle avait rendu un texte mal formé, et l'automatisation l'a détecté au lieu de publier un texte cassé. Le défaut est intermittent : le même modèle, la même consigne, un résultat correct la veille. On ne l'a pas corrigé en reformulant la consigne : on a fait en sorte de ne plus en dépendre."
     },
     "en": {
       "declencheur": "A daily scheduled job on your site tracker. The trigger is not the end of the work: it is your approval of it — an unapproved job produces nothing.",
       "artefact": "On six files, one invoice and two reminders. The invoice — €6,436.00 excl. VAT, VAT at 5.5%, €6,789.98 incl. VAT, due in fifteen days — is computed, not written: no model touches an amount. The two reminders cover unpaid invoices at day 15 and day 30 past due.",
       "validation": "All three documents are drafts: “to be approved by the tradesperson before sending”. Unlike quote follow-up, no reminder goes out without you. After the second reminder the sequence stops and the matter returns to you — a formal notice is an act, not an automatic send.",
-      "defauts": "On the first run, both reminders came out unreadable: the model returned invalid JSON, and the workflow caught it instead of publishing broken text. The defect is intermittent — same model, same instruction, a correct result the day before. We did not fix it by rewording the instruction: we made sure not to depend on it."
+      "defauts": "On the first run, both reminders came out unreadable: the model returned malformed text, and the automation caught it instead of publishing broken text. The defect is intermittent: same model, same instruction, a correct result the day before. We did not fix it by rewording the instruction: we made sure not to depend on it."
     }
   }
 }

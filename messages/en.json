@@ -19,7 +19,7 @@
     "tiles": {
       "devizly": {
         "name": "Devizly",
-        "what": "Quotes and invoices for freelancers",
+        "what": "Quotes and invoices for freelancers. On screen, a demonstration client.",
         "status": "Live",
         "alt": "Real Devizly screen: a quote as the client receives it"
       },
@@ -38,7 +38,7 @@
   },
   "howItWorks": {
     "title": "From the first call to delivery",
-    "subtitle": "Four steps. What will be built, and at what price, is written down before we start.",
+    "subtitle": "Four steps, each with what you have in hand at the end.",
     "step1Title": "We understand your day-to-day",
     "step1Desc": "You show what gets redone by hand. We tell you whether a tool can take it over.",
     "step1Badge": "first call",
@@ -65,7 +65,7 @@
     "devizlyBadge": "Live",
     "devizlyLink": "Open devizly.fr",
     "vlogyzName": "Vlogyz",
-    "vlogyzBadge": "Coming soon",
+    "vlogyzBadge": "Waiting list",
     "vlogyzLink": "Join the waiting list",
     "devizlyFor": "Quotes and invoices for freelancers and tradespeople",
     "vlogyzFor": "Video editing for content creators",
@@ -94,9 +94,9 @@
     "title": "The questions we get asked",
     "subtitle": "For the others, the first call is made for that.",
     "q1": "Is NBHC an agency or a software publisher?",
-    "a1": "Both. We develop our own products: Devizly, already live, and Vlogyz, not open yet. And we build custom tools for companies. What we learn on the former serves the latter.",
+    "a1": "Both. We develop our own products: Devizly, already live, and Vlogyz, not open yet. And we build custom tools for companies. What we learn on our products serves the custom tools.",
     "q2": "What is a custom tool, concretely?",
-    "a2": "Software built around your rules: your prices, your special cases, your way of preparing a quote or an invoice. It builds on your existing data and your advisors keep control of every decision.",
+    "a2": "Software built around your rules: your prices, your special cases, your way of preparing a quote or an invoice. It builds on your existing data and you and your team keep control of every decision.",
     "q3": "How much does it cost?",
     "a3": "The first call is free. After that, scope and price are written down before we start: you know what will be built and what you will pay.",
     "q4": "Who owns the tool once delivered?",
@@ -318,11 +318,11 @@
       "rappelsSceneAlt": "A small car, a clock standing on its foot, and a dotted golden path starting at the clock and ending at a mail-drop box with a lit slot, an envelope standing on top",
       "rappelsLabelVehicule": "vehicle tracked: mileage and dates",
       "rappelsLabelEcheance": "the due date is computed in advance",
-      "rappelsLabelRappel": "the reminder goes out on its own — customers stop forgetting",
+      "rappelsLabelRappel": "the reminder goes out at the right time",
       "telephoneSceneAlt": "A twelve-key desk phone with its handset resting on the cradle, a dotted golden path rising to a schedule board on two feet with one glowing golden slot, and a three-line note standing on its plinth in the foreground",
       "telephoneLabelAppel": "nobody picks up: the assistant answers",
       "telephoneLabelCreneau": "a real slot from your schedule",
-      "telephoneLabelFiche": "the callback note — you approve",
+      "telephoneLabelFiche": "the callback note: you approve",
       "callBooking": {
         "callerLabel": "Incoming call",
         "callerNumber": "06 XX XX XX XX",
@@ -907,13 +907,12 @@
   "custom": {
     "title": "A request comes in. The tool prepares the quote. You approve.",
     "subtitle": "We build software around your rules: your prices, your special cases, your way of quoting. The tool does the calculation someone redoes by hand today for every file.",
-    "terms": "Scope and price are written down before we start. What we build for you belongs to you.",
     "cta": "Describe your case",
     "demo": {
       "m1": "Hello, there will be ",
       "c1": "two of us, Marc and me, from 4 to 12 May 2027",
-      "m2": ": Hanoi, Ha Long Bay then Hoi An. My sister Claire ",
-      "c2": "joins us in Hoi An on 8 May, until the 12th",
+      "m2": ": a three-stop tour. My sister Claire ",
+      "c2": "joins us for the last stop, from 8 to 12 May",
       "m3": ", and she will take ",
       "c3": "a room of her own",
       "m4": ". Could you prepare a quote? Julie",
@@ -938,7 +937,7 @@
       "r3": {
         "who": "Claire",
         "nights": "4 nights",
-        "dates": "8 to 12 May, in Hoi An",
+        "dates": "8 to 12 May, last stop",
         "room": "Single",
         "source": "“a room of her own”"
       },

@@ -4,7 +4,6 @@ import JsonLd from "../../../components/JsonLd";
 import { serviceSchema, breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { zipFlowSteps, type FlowStepKind } from "../../../components/AutomationFlow";
 import ChatMockup, { type ChatBubbleData } from "../../../components/ChatMockup";
-import DemoVideo from "../../../components/DemoVideo";
 
 const FLOW_KINDS: Record<string, FlowStepKind[]> = {
   "W-REST-03": ["trigger", "process", "action", "validation"],
@@ -21,7 +20,7 @@ const contentFr: SectorContent = {
   eyebrow: "Restaurants",
   h1: "Le téléphone qui sonne pendant le coup de feu ne doit plus être un client perdu",
   intro:
-    "Décrocher pendant le service, relancer les no-show, répondre aux avis, recontacter la base clients par WhatsApp : ce sont des tâches qui se font quand la salle a le temps — c'est-à-dire rarement. On les automatise — vous restez le restaurateur qui décide, valide et sert. On détecte, on prépare, on propose — jamais on ne s'engage à votre place.",
+    "Décrocher pendant le service, relancer les no-show, répondre aux avis, recontacter la base clients par WhatsApp : ce sont des tâches qui se font quand la salle a le temps — c'est-à-dire rarement. On peut les automatiser — vous restez le restaurateur qui décide, valide et sert. On détectera, on préparera, on proposera ; c'est vous qui fixerez les règles et garderez la main.",
   painTitle: "Ce qui se perd entre deux services",
   painIntro:
     "Sur un restaurant qui tourne à plein régime, ces tâches ne se font pas systématiquement — pas par manque de volonté, par manque de mains disponibles au bon moment.",
@@ -55,7 +54,7 @@ const contentFr: SectorContent = {
       code: "W-REST-01",
       title: "IA téléphonique de réservation",
       description:
-        "L'assistant décrochera quand personne en salle ne peut répondre, pendant le service ou en dehors des horaires d'ouverture, prendra la réservation, et proposera un autre créneau si le service est complet. Une confirmation partira par SMS ou e-mail. Le planning restera le vôtre : vous le consulterez et le modifierez à tout moment, l'IA ne fera que remplir les créneaux que vous avez ouverts.",
+        "L'assistant décrochera quand personne en salle ne peut répondre, pendant le service ou en dehors des horaires d'ouverture, dira d'emblée qu'il est un assistant automatique, prendra la réservation, et proposera un autre créneau si le service est complet. Une confirmation partira par SMS ou e-mail. Le planning restera le vôtre : vous le consulterez et le modifierez à tout moment, l'IA ne fera que remplir les créneaux que vous avez ouverts.",
     },
     {
       code: "W-REST-02",
@@ -120,7 +119,7 @@ const contentEn: SectorContent = {
   eyebrow: "Restaurants",
   h1: "A phone ringing during the rush shouldn't mean a lost customer",
   intro:
-    "Answering during service, following up no-shows, replying to reviews, reaching out to your customer base on WhatsApp: these are tasks that get done when the floor has time — which is rarely. We automate them — you stay the restaurant owner who decides, approves and serves. We detect, prepare, propose — we never commit on your behalf.",
+    "Answering during service, following up no-shows, replying to reviews, reaching out to your customer base on WhatsApp: these are tasks that get done when the floor has time — which is rarely. We can automate them — you stay the restaurant owner who decides, approves and serves. We will detect, prepare and propose; you will set the rules and keep control.",
   painTitle: "What gets lost between two services",
   painIntro:
     "In a restaurant running at full capacity, these tasks don't happen systematically — not for lack of will, for lack of free hands at the right moment.",
@@ -152,7 +151,7 @@ const contentEn: SectorContent = {
       code: "W-REST-01",
       title: "AI phone booking assistant",
       description:
-        "The assistant will answer when no one on the floor can pick up, during service or outside opening hours, take the booking, and propose another slot if service is full. A confirmation will go out by SMS or email. The schedule will stay yours: you will check and edit it anytime, the AI will only fill the slots you have opened.",
+        "The assistant will answer when no one on the floor can pick up, during service or outside opening hours, say from the start that it is an automated assistant, take the booking, and propose another slot if service is full. A confirmation will go out by SMS or email. The schedule will stay yours: you will check and edit it anytime, the AI will only fill the slots you have opened.",
     },
     {
       code: "W-REST-02",
@@ -228,12 +227,6 @@ export default async function Page({
   const content: SectorContent = {
     ...baseContent,
     automations: baseContent.automations.map((a) => {
-      if (a.code === "W-REST-01") {
-        return {
-          ...a,
-          customFlow: <DemoVideo name="restaurant" ariaLabel={a.title} />,
-        };
-      }
       if (a.code === "W-REST-02") {
         const chat = t.raw("whatsappChat") as {
           contactName: string;

@@ -22,10 +22,10 @@ const contentFr: SectorContent = {
   eyebrow: "Artisans et TPE du bâtiment",
   h1: "Le soir, vous devriez être chez vous — pas sur vos devis",
   intro:
-    "Plombier, électricien, peintre, menuisier : le temps passé sur les devis, les relances et la facturation est du temps non facturé, souvent pris le soir ou le week-end. On automatise ces tâches précises pour que votre temps aille au chantier, pas à la paperasse.",
+    "Plombier, électricien, peintre, menuisier : le temps passé sur les devis, les relances et la facturation est du temps non facturé, souvent pris le soir ou le week-end. On peut automatiser ces tâches précises pour que votre temps aille au chantier, pas à la paperasse.",
   painTitle: "Ce qui grignote la rentabilité d'un artisan",
   painIntro:
-    "Ce n'est pas le métier qui prend du temps en trop — c'est tout ce qui l'entoure : rédiger un devis conforme, relancer un client qui ne répond pas, courir après une facture impayée.",
+    "Ce n'est pas le métier qui prend du temps en trop — c'est tout ce qui l'entoure : rédiger un devis complet, relancer un client qui ne répond pas, courir après une facture impayée.",
   painPoints: [
     {
       title: "Les devis rédigés à la main, le soir",
@@ -83,14 +83,14 @@ const contentFr: SectorContent = {
   faqTitle: "Questions fréquentes",
   faq: [
     {
-      question: "Les devis générés sont-ils vraiment conformes à la loi française ?",
+      question: "Les devis préparés portent-ils les mentions obligatoires ?",
       answer:
-        "Le modèle intègre les mentions obligatoires (identification de l'entreprise, détail des prestations, TVA, conditions de paiement, pénalités de retard). Vous restez responsable de la validation finale de chaque devis avant envoi.",
+        "Les mentions de l'entreprise (identification, TVA, conditions de paiement, pénalités de retard) viendraient de votre fiche entreprise, pas du modèle. Vous restez responsable de la validation finale de chaque devis avant envoi.",
     },
     {
       question: "Je suis tout seul dans mon entreprise, j'ai le temps de gérer ça en plus ?",
       answer:
-        "L'automatisation est justement pensée pour libérer du temps, pas en prendre. Une fois configurée, elle tourne seule — vous validez simplement les cas particuliers.",
+        "L'automatisation est justement pensée pour libérer du temps, pas en prendre. Une fois configurée, elle fera le travail répétitif ; vous validerez les cas particuliers.",
     },
     {
       question: "Ça remplace mon logiciel de facturation actuel ?",
@@ -119,10 +119,10 @@ const contentEn: SectorContent = {
   eyebrow: "Tradespeople and small construction firms",
   h1: "Your evenings should be yours — not spent on quotes",
   intro:
-    "Plumber, electrician, painter, carpenter: time spent on quotes, follow-ups and invoicing is unbilled time, often done in the evening or on weekends. We automate these specific tasks so your time goes to the job site, not the paperwork.",
+    "Plumber, electrician, painter, carpenter: time spent on quotes, follow-ups and invoicing is unbilled time, often done in the evening or on weekends. We can automate these specific tasks so your time goes to the job site, not the paperwork.",
   painTitle: "What eats into a tradesperson's profitability",
   painIntro:
-    "It's not the trade itself that takes too much time — it's everything around it: drafting a compliant quote, following up with an unresponsive client, chasing an unpaid invoice.",
+    "It's not the trade itself that takes too much time — it's everything around it: drafting a complete quote, following up with an unresponsive client, chasing an unpaid invoice.",
   painPoints: [
     {
       title: "Quotes handwritten in the evening",
@@ -180,14 +180,14 @@ const contentEn: SectorContent = {
   faqTitle: "Frequently asked questions",
   faq: [
     {
-      question: "Are the generated quotes really compliant with French law?",
+      question: "Do the prepared quotes carry the mandatory notices?",
       answer:
-        "The template includes mandatory notices (business identification, service details, VAT, payment terms, late penalties). You remain responsible for the final approval of each quote before sending.",
+        "The company notices (identification, VAT, payment terms, late penalties) would come from your company record, not from the model. You remain responsible for the final approval of each quote before sending.",
     },
     {
       question: "I run my business alone, do I have time to manage this too?",
       answer:
-        "Automation is designed precisely to free up time, not take more. Once configured, it runs on its own — you simply approve edge cases.",
+        "Automation is designed precisely to free up time, not take more. Once configured, it will do the repetitive work; you will approve edge cases.",
     },
     {
       question: "Does this replace my current invoicing software?",

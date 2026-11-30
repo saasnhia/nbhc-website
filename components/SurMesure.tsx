@@ -93,9 +93,6 @@ export default function SurMesure() {
           >
             {t("cta")}
           </a>
-          <p className="m-0" style={{ fontSize: 15, lineHeight: 1.6, color: "var(--text-muted)", maxWidth: 620 }}>
-            {t("terms")}
-          </p>
         </div>
       </div>
     </section>

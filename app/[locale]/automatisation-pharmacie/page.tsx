@@ -24,7 +24,7 @@ const contentFr: SectorContent = {
   eyebrow: "Officines de pharmacie",
   h1: "Le back-office qui vous fait perdre du temps, pas les patients",
   intro:
-    "Détecter les patients éligibles au Bilan Partagé de Médication, relancer un rejet de tiers-payant, préparer une inspection qualité : ce sont des tâches de fond, répétitives, qui n'ont rien à voir avec le conseil au comptoir. On les automatise — vous restez le pharmacien qui décide, mène l'entretien et facture. NBHC n'est ni professionnel de santé ni éditeur de logiciel agréé Assurance Maladie : on détecte, on prépare, on rappelle — jamais on ne soumet ou ne facture à votre place.",
+    "Détecter les patients éligibles au Bilan Partagé de Médication, relancer un rejet de tiers-payant, préparer une inspection qualité : ce sont des tâches de fond, répétitives, qui n'ont rien à voir avec le conseil au comptoir. On peut les automatiser — vous restez le pharmacien qui décide, mène l'entretien et facture. NBHC n'est ni professionnel de santé ni éditeur de logiciel agréé Assurance Maladie : on détecte, on prépare, on rappelle — jamais on ne soumet ou ne facture à votre place.",
   painTitle: "Ce qui pèse sur le back-office d'une officine",
   painIntro:
     "Sur une patientèle de plusieurs milliers de patients actifs, ces tâches ne se font pas systématiquement sans un outil dédié — pas par manque de compétence, par manque de temps.",
@@ -58,7 +58,7 @@ const contentFr: SectorContent = {
       code: "W-PH-01",
       title: "Détection des patients potentiellement éligibles au BPM",
       description:
-        "L'automatisation repérera dans la base patients les profils correspondant aux critères d'éligibilité du Bilan Partagé de Médication (65 ans et plus, au moins 5 molécules remboursées en cours), pour vous aider à cibler qui solliciter. Le patient doit donner son consentement écrit via le formulaire d'adhésion officiel avant tout entretien : l'automatisation ne pourra ni présumer ni obtenir ce consentement à votre place. Vous menez l'entretien ; la facturation à l'Assurance Maladie se fait via votre propre logiciel agréé, sous votre carte de professionnel de santé.",
+        "L'automatisation repérera dans la base patients les profils correspondant aux critères d'éligibilité du Bilan Partagé de Médication, pour vous aider à cibler qui solliciter. Le patient doit donner son consentement écrit via le formulaire d'adhésion officiel avant tout entretien : l'automatisation ne pourra ni présumer ni obtenir ce consentement à votre place. Vous menez l'entretien ; la facturation à l'Assurance Maladie se fait via votre propre logiciel agréé, sous votre carte de professionnel de santé.",
     },
     {
       code: "W-PH-04",
@@ -98,7 +98,7 @@ const contentFr: SectorContent = {
     {
       question: "Est-ce que vous accédez au dossier médical de mes patients ?",
       answer:
-        "Non. Nos automatisations travaillent sur les données déjà accessibles dans votre propre logiciel officine (LGO). L'accès à Mon Espace Santé ou au Dossier Pharmaceutique reste conditionné au consentement du patient et passe par vos propres outils certifiés — jamais par un accès tiers de notre part.",
+        "Non. Les automatisations travailleraient sur les données de votre propre logiciel officine (LGO), qui sont des données de santé : leur traitement se cadre avec vous avant de construire. L'accès à Mon Espace Santé ou au Dossier Pharmaceutique reste conditionné au consentement du patient et passe par vos propres outils certifiés — jamais par un accès tiers de notre part.",
     },
     {
       question: "Ça marche avec mon logiciel de gestion officinale actuel ?",
@@ -123,7 +123,7 @@ const contentEn: SectorContent = {
   eyebrow: "Pharmacies",
   h1: "The back-office work that wastes your time, not your patients",
   intro:
-    "Detecting patients eligible for a shared medication review, following up a third-party payer rejection, preparing a quality inspection: these are recurring background tasks with nothing to do with counter advice. We automate them — you stay the pharmacist who decides, leads the consultation and bills. NBHC is neither a healthcare professional nor an approved health-insurance software vendor: we detect, prepare, remind — we never submit or bill on your behalf.",
+    "Detecting patients eligible for a shared medication review, following up a third-party payer rejection, preparing a quality inspection: these are recurring background tasks with nothing to do with counter advice. We can automate them — you stay the pharmacist who decides, leads the consultation and bills. NBHC is neither a healthcare professional nor an approved health-insurance software vendor: we detect, prepare, remind — we never submit or bill on your behalf.",
   painTitle: "What weighs on a pharmacy's back office",
   painIntro:
     "On a patient base of several thousand active patients, these tasks don't happen systematically without a dedicated tool — not for lack of skill, for lack of time.",
@@ -157,7 +157,7 @@ const contentEn: SectorContent = {
       code: "W-PH-01",
       title: "Detecting patients potentially eligible for a shared medication review",
       description:
-        "The automation will spot patient profiles matching eligibility criteria (65+, at least 5 reimbursed molecules) to help you decide who to reach out to. The patient must give written consent via the official enrollment form before any consultation: the automation will not be able to assume or obtain that consent on your behalf. You lead the consultation; billing to health insurance goes through your own approved software, under your professional health card.",
+        "The automation will spot patient profiles matching the shared medication review eligibility criteria to help you decide who to reach out to. The patient must give written consent via the official enrollment form before any consultation: the automation will not be able to assume or obtain that consent on your behalf. You lead the consultation; billing to health insurance goes through your own approved software, under your professional health card.",
     },
     {
       code: "W-PH-04",
@@ -197,7 +197,7 @@ const contentEn: SectorContent = {
     {
       question: "Do you access my patients' medical records?",
       answer:
-        "No. Our automations work on data already accessible in your own pharmacy software (LGO). Access to the national health record or pharmaceutical file stays conditioned on patient consent and goes through your own certified tools — never a third-party access from us.",
+        "No. The automations would work on data from your own pharmacy software (LGO), which is health data: how it is processed is settled with you before we build. Access to the national health record or pharmaceutical file stays conditioned on patient consent and goes through your own certified tools — never a third-party access from us.",
     },
     {
       question: "Does this work with my current pharmacy management software?",
@@ -332,7 +332,7 @@ export default async function Page({
           page ASP : elle a un trou la ou etait la video retiree au gate 81, et
           W-PH-06 y est deja livre et acte. Les six autres pages restent en
           `mise="classique"` par defaut — le client valide celle-ci avant. */}
-      <SectorPageContent locale={locale} content={content} mise="asp" />
+      <SectorPageContent locale={locale} content={content} />
       <JsonLd
         data={[
           serviceSchema(locale as "fr" | "en"),

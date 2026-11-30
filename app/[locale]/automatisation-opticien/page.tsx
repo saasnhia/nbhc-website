@@ -22,7 +22,7 @@ const contentFr: SectorContent = {
   eyebrow: "Magasins d'optique et réseaux multi-boutiques",
   h1: "Le client qui ne revient jamais renouveler, ce n'est pas une fatalité",
   intro:
-    "Un client équipé il y a deux ans qu'on ne relance jamais, une commande prête que personne n'a prévenu, un stock qui ne dit pas la même chose d'une boutique à l'autre : ce sont des tâches de fond, répétitives, qui n'ont rien à voir avec l'examen de vue ou le conseil en magasin. On les automatise — vous restez l'opticien qui examine, conseille et vend. NBHC n'est ni opticien-optométriste ni professionnel de santé : on détecte, on prépare, on rappelle — jamais on ne réalise l'examen ni ne facture à votre place.",
+    "Un client équipé il y a deux ans qu'on ne relance jamais, une commande prête que personne n'a prévenu, un stock qui ne dit pas la même chose d'une boutique à l'autre : ce sont des tâches de fond, répétitives, qui n'ont rien à voir avec l'examen de vue ou le conseil en magasin. On peut les automatiser — vous restez l'opticien qui examine, conseille et vend. NBHC n'est ni opticien-optométriste ni professionnel de santé : on détecte, on prépare, on rappelle — jamais on ne réalise l'examen ni ne facture à votre place.",
   painTitle: "Ce qui fait fuir du chiffre d'affaires sans que personne ne le voie",
   painIntro:
     "Sur une base de plusieurs milliers de clients équipés, ces tâches ne se font pas systématiquement sans un outil dédié — pas par manque de sérieux, par manque de temps.",
@@ -115,7 +115,7 @@ const contentEn: SectorContent = {
   eyebrow: "Optical stores and multi-store networks",
   h1: "The client who never comes back to renew isn't inevitable",
   intro:
-    "A client fitted two years ago who's never followed up, a ready order nobody flagged, stock that doesn't match from one store to another: these are recurring background tasks with nothing to do with the eye exam or in-store advice. We automate them — you stay the optician who examines, advises and sells. NBHC is neither an optician-optometrist nor a healthcare professional: we detect, prepare, remind — we never perform the exam or bill on your behalf.",
+    "A client fitted two years ago who's never followed up, a ready order nobody flagged, stock that doesn't match from one store to another: these are recurring background tasks with nothing to do with the eye exam or in-store advice. We can automate them — you stay the optician who examines, advises and sells. NBHC is neither an optician-optometrist nor a healthcare professional: we detect, prepare, remind — we never perform the exam or bill on your behalf.",
   painTitle: "What quietly costs a store revenue",
   painIntro:
     "On a base of several thousand fitted clients, these tasks don't happen systematically without a dedicated tool — not for lack of care, for lack of time.",

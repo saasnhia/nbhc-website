@@ -19,7 +19,7 @@ const contentFr: SectorContent = {
   eyebrow: "Organismes de formation, formateurs indépendants et CFA",
   h1: "Moins de temps sur la paperasse Qualiopi, plus de temps sur la pédagogie",
   intro:
-    "Émargements à archiver, dossiers OPCO à relancer, convocations à envoyer, preuves à rassembler avant l'audit Qualiopi : la charge administrative d'un organisme de formation ne vient pas du métier, elle vient de tout ce qui l'entoure. On automatise ces tâches précises — vous restez la personne qui décide, qui valide et qui facture.",
+    "Émargements à archiver, dossiers OPCO à relancer, convocations à envoyer, preuves à rassembler avant l'audit Qualiopi : la charge administrative d'un organisme de formation ne vient pas du métier, elle vient de tout ce qui l'entoure. On peut automatiser ces tâches précises — vous restez la personne qui décide, qui valide et qui facture.",
   painTitle: "Ce qui pèse sur un organisme de formation",
   painIntro:
     "Que vous soyez formateur indépendant, organisme généraliste ou CFA, les obligations administratives sont les mêmes pour tous — seul le volume change.",
@@ -112,7 +112,7 @@ const contentEn: SectorContent = {
   eyebrow: "Training organisations, independent trainers and apprenticeship centres",
   h1: "Less time on Qualiopi paperwork, more time on teaching",
   intro:
-    "Attendance sheets to archive, OPCO funding files to follow up, notices to send, evidence to gather before a Qualiopi audit: the administrative load of a training organization doesn't come from the trade itself, it comes from everything around it. We automate these specific tasks — you stay the one who decides, approves and bills.",
+    "Attendance sheets to archive, OPCO funding files to follow up, notices to send, evidence to gather before a Qualiopi audit: the administrative load of a training organization doesn't come from the trade itself, it comes from everything around it. We can automate these specific tasks — you stay the one who decides, approves and bills.",
   painTitle: "What weighs on a training organization",
   painIntro:
     "Whether you're an independent trainer, a general training organization or an apprenticeship center (CFA), the administrative obligations are the same for everyone — only the volume changes.",

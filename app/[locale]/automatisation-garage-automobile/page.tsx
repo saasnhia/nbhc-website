@@ -4,7 +4,6 @@ import JsonLd from "../../../components/JsonLd";
 import { serviceSchema, breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { zipFlowSteps, type FlowStepKind } from "../../../components/AutomationFlow";
 import ChatMockup, { type ChatBubbleData } from "../../../components/ChatMockup";
-import DemoVideo from "../../../components/DemoVideo";
 import SceneSecteur from "../../../components/SceneSecteur";
 
 const FLOW_KINDS: Record<string, FlowStepKind[]> = {
@@ -20,9 +19,9 @@ const FLOW_MSG_KEY: Record<string, string> = {
 
 const contentFr: SectorContent = {
   eyebrow: "Garages et carrosseries indépendantes",
-  h1: "Ne perdez plus un client parce que vous étiez sous une voiture",
+  h1: "Moins de clients perdus parce que vous étiez sous une voiture",
   intro:
-    "Le patron d'un garage indépendant est à l'atelier, pas au téléphone. Chaque appel raté pendant une intervention est un client qui essaie le garage d'à côté. On automatise l'accueil téléphonique, les relances de devis et les rappels d'entretien pour que rien ne se perde entre deux interventions.",
+    "Le patron d'un garage indépendant est à l'atelier, pas au téléphone. Un appel raté pendant une intervention peut être un client qui essaie le garage d'à côté. On peut automatiser l'accueil téléphonique, les relances de devis et les rappels d'entretien pour que rien ne se perde entre deux interventions.",
   painTitle: "Ce qui fait fuir du chiffre d'affaires dans un garage indépendant",
   painIntro:
     "Un garage indépendant de quelques salariés n'a ni standard dédié, ni service commercial. Le gérant fait tout : l'atelier, l'accueil, les devis, la facturation. Ce sont les tâches répétitives entre deux interventions qui finissent par coûter le plus cher.",
@@ -30,7 +29,7 @@ const contentFr: SectorContent = {
     {
       title: "Les appels manqués pendant l'atelier",
       description:
-        "Impossible de décrocher les mains dans le moteur. Un client qui tombe sur un répondeur ou qui sonne dans le vide rappelle rarement — il essaie le garage suivant sur sa recherche.",
+        "Impossible de décrocher les mains dans le moteur. Un client qui tombe sur un répondeur ou qui sonne dans le vide ne rappelle pas toujours : il peut essayer le garage suivant sur sa recherche.",
     },
     {
       title: "Les devis envoyés puis jamais relancés",
@@ -40,7 +39,7 @@ const contentFr: SectorContent = {
     {
       title: "Les révisions et contrôles techniques jamais rappelés",
       description:
-        "Sans rappel systématique basé sur le kilométrage ou la date de la dernière intervention, une bonne partie de la base client ne revient tout simplement pas au bon moment.",
+        "Sans rappel systématique basé sur le kilométrage ou la date de la dernière intervention, une partie de la base client ne revient pas au bon moment.",
     },
   ],
   automationsTitle: "Les automatisations qu'on peut construire pour vous",
@@ -91,12 +90,12 @@ const contentFr: SectorContent = {
     {
       question: "Ça marche avec mon logiciel de gestion garage actuel ?",
       answer:
-        "On se connecte à l'outil que vous utilisez déjà pour le planning et le suivi client — l'objectif est de compléter votre organisation actuelle, pas de vous en faire changer.",
+        "On se connecte à l'outil que vous utilisez déjà pour le planning et le suivi client quand c'est possible : l'objectif est de compléter votre organisation actuelle, pas de vous en faire changer.",
     },
     {
       question: "Je suis seul dans mon garage, j'ai vraiment le temps de gérer ça en plus ?",
       answer:
-        "C'est l'inverse : une fois configurée, l'automatisation tourne sans vous. Vous validez simplement les rendez-vous proposés et les cas particuliers. Le diagnostic de 30 minutes sert justement à évaluer ce qui est réaliste pour votre rythme.",
+        "C'est l'inverse : une fois configurée, l'automatisation fera le travail répétitif. Vous validerez simplement les rendez-vous proposés et les cas particuliers. Le diagnostic de 30 minutes sert justement à évaluer ce qui est réaliste pour votre rythme.",
     },
   ],
   ctaText:
@@ -116,7 +115,7 @@ const contentEn: SectorContent = {
   eyebrow: "Independent garages and body shops",
   h1: "Stop losing customers because you were under a car",
   intro:
-    "An independent garage owner is in the shop, not on the phone. Every missed call during a repair is a customer trying the garage down the street. We automate phone reception, quote follow-ups and service reminders so nothing gets lost between two jobs.",
+    "An independent garage owner is in the shop, not on the phone. A missed call during a repair can be a customer trying the garage down the street. We can automate phone reception, quote follow-ups and service reminders so nothing gets lost between two jobs.",
   painTitle: "What drains revenue in an independent garage",
   painIntro:
     "A small independent garage has no dedicated front desk, no sales team. The owner does it all: the shop floor, reception, quotes, invoicing. It's the repetitive tasks between two jobs that end up costing the most.",
@@ -124,7 +123,7 @@ const contentEn: SectorContent = {
     {
       title: "Missed calls during shop work",
       description:
-        "Impossible to pick up with your hands in an engine. A customer who hits voicemail or lets it ring rarely calls back — they try the next garage on their search.",
+        "Impossible to pick up with your hands in an engine. A customer who hits voicemail or lets it ring doesn't always call back: they may try the next garage on their search.",
     },
     {
       title: "Quotes sent and never followed up",
@@ -134,7 +133,7 @@ const contentEn: SectorContent = {
     {
       title: "Service and inspection reminders never sent",
       description:
-        "Without a systematic reminder based on mileage or last service date, a good chunk of the customer base simply doesn't come back at the right time.",
+        "Without a systematic reminder based on mileage or last service date, part of the customer base doesn't come back at the right time.",
     },
   ],
   automationsTitle: "The automations we can build for you",
@@ -143,7 +142,7 @@ const contentEn: SectorContent = {
   automations: [
     {
       code: "W-AUTO-01",
-      title: "AI phone agent after 3 rings + real-time schedule adaptation",
+      title: "AI phone agent after 3 rings + schedule adaptation",
       description:
         "When nobody picks up, a voice assistant will take over: it will introduce itself on behalf of your garage, saying from the start that it is an automated assistant, qualify the request (appointment, quote, emergency), propose a real slot from your schedule, and send you a prioritized callback note. Every booking will stay validated by you before confirmation to the customer.",
     },
@@ -169,7 +168,7 @@ const contentEn: SectorContent = {
       code: "W-AUTO-05",
       title: "Insurance claim and B2B fleet tracking",
       description:
-        "For body shop activity, each insurance claim will be tracked (assigned expert, deductible, timelines), with automatic follow-up on slow-moving experts. For fleet clients, services will be tracked per vehicle, with consolidated invoicing.",
+        "For body shop activity, each insurance claim will be tracked (assigned expert, deductible, timelines), with automatic follow-up on slow-moving assessors. For fleet clients, services will be tracked per vehicle, with consolidated invoicing.",
     },
   ],
   geoTitle: "Anywhere in France",
@@ -185,12 +184,12 @@ const contentEn: SectorContent = {
     {
       question: "Does it work with my current garage management software?",
       answer:
-        "We connect to the tool you already use for scheduling and customer tracking — the goal is to complete your current setup, not make you switch.",
+        "We connect to the tool you already use for scheduling and customer tracking when possible: the goal is to complete your current setup, not make you switch.",
     },
     {
       question: "I run my garage alone, do I really have time to manage this too?",
       answer:
-        "It's the opposite: once configured, the automation runs without you. You simply approve proposed appointments and edge cases. The 30-minute diagnostic is exactly there to assess what's realistic for your pace.",
+        "It's the opposite: once configured, the automation will do the repetitive work. You will simply approve proposed appointments and edge cases. The 30-minute diagnostic is exactly there to assess what's realistic for your pace.",
     },
   ],
   ctaText:
@@ -230,8 +229,7 @@ export default async function Page({
            du planning. */
         return {
           ...a,
-          customFlow: <DemoVideo name="garage" ariaLabel={a.title} />,
-          complementFlow: (
+          customFlow: (
             <SceneSecteur
               fichier="secteur-garage-telephone"
               alt={t("telephoneSceneAlt")}

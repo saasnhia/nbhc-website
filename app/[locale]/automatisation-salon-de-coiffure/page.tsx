@@ -21,7 +21,7 @@ const contentFr: SectorContent = {
   eyebrow: "Salons de coiffure",
   h1: "Le salon qui ne décroche jamais, ce n'est plus une cliente qui raccroche",
   intro:
-    "Décrocher pendant une prestation, relancer une cliente au bon moment, retrouver la formule couleur, suivre les cartes cadeaux : ce sont des tâches qui se font entre deux clientes — c'est-à-dire rarement dans le bon timing. On les automatise — vous restez la coiffeuse ou le salon qui décide, valide et reçoit. On détecte, on prépare, on propose — jamais on ne s'engage à votre place.",
+    "Décrocher pendant une prestation, relancer une cliente au bon moment, retrouver la formule couleur, suivre les cartes cadeaux : ce sont des tâches qui se font entre deux clientes — c'est-à-dire rarement dans le bon timing. On peut les automatiser — vous restez la coiffeuse ou le salon qui décide, valide et reçoit. On détectera, on préparera, on proposera ; c'est vous qui fixerez les règles et garderez la main.",
   painTitle: "Ce qui échappe entre deux prestations",
   painIntro:
     "Sur un salon qui enchaîne les rendez-vous, ces tâches ne se font pas systématiquement — pas par manque de soin, par manque de temps entre deux clientes.",
@@ -52,7 +52,7 @@ const contentFr: SectorContent = {
       code: "W-COIF-01",
       title: "IA téléphonique de prise de RDV",
       description:
-        "L'assistant décrochera quand personne au salon ne peut répondre, en pleine prestation ou en dehors des horaires, proposera un créneau disponible, ou une alternative si l'agenda est complet, et confirmera par SMS. L'agenda restera le vôtre : vous le consulterez et le modifierez à tout moment, l'IA ne fera que remplir les créneaux que vous avez ouverts.",
+        "L'assistant décrochera quand personne au salon ne peut répondre, en pleine prestation ou en dehors des horaires, dira d'emblée qu'il est un assistant automatique, proposera un créneau disponible, ou une alternative si l'agenda est complet, et confirmera par SMS. L'agenda restera le vôtre : vous le consulterez et le modifierez à tout moment, l'IA ne fera que remplir les créneaux que vous avez ouverts.",
     },
     {
       code: "W-COIF-02",
@@ -116,7 +116,7 @@ const contentEn: SectorContent = {
   eyebrow: "Hair salons",
   h1: "A salon that never misses a call means clients who never hang up",
   intro:
-    "Answering during a service, following up a client at the right time, finding the color formula, tracking gift cards: these are tasks that happen between two clients — which is rarely the right timing. We automate them — you stay the hairdresser or salon that decides, approves and welcomes. We detect, prepare, propose — we never commit on your behalf.",
+    "Answering during a service, following up a client at the right time, finding the color formula, tracking gift cards: these are tasks that happen between two clients — which is rarely the right timing. We can automate them — you stay the hairdresser or salon that decides, approves and welcomes. We will detect, prepare and propose; you will set the rules and keep control.",
   painTitle: "What slips through between two services",
   painIntro:
     "In a salon booked back to back, these tasks don't happen systematically — not for lack of care, for lack of time between two clients.",
@@ -147,7 +147,7 @@ const contentEn: SectorContent = {
       code: "W-COIF-01",
       title: "AI phone booking assistant",
       description:
-        "The assistant will answer when no one at the salon can pick up, mid-service or outside opening hours, propose an available slot, or an alternative if the schedule is full, and confirm by SMS. The schedule will stay yours: you will check and edit it anytime, the AI will only fill the slots you have opened.",
+        "The assistant will answer when no one at the salon can pick up, mid-service or outside opening hours, say from the start that it is an automated assistant, propose an available slot, or an alternative if the schedule is full, and confirm by SMS. The schedule will stay yours: you will check and edit it anytime, the AI will only fill the slots you have opened.",
     },
     {
       code: "W-COIF-02",

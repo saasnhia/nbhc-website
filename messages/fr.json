@@ -19,7 +19,7 @@
     "tiles": {
       "devizly": {
         "name": "Devizly",
-        "what": "Devis et factures pour indépendants",
+        "what": "Devis et factures pour indépendants. À l’écran, un client de démonstration.",
         "status": "En production",
         "alt": "Écran réel de Devizly : un devis tel que le client le reçoit"
       },
@@ -38,7 +38,7 @@
   },
   "howItWorks": {
     "title": "Du premier échange à la livraison",
-    "subtitle": "Quatre étapes. Ce qui sera construit, et à quel prix, est écrit avant de commencer.",
+    "subtitle": "Quatre étapes, chacune avec ce que vous avez en main à la fin.",
     "step1Title": "On comprend votre quotidien",
     "step1Desc": "Vous montrez ce qui se refait à la main. On vous dit si un outil peut le prendre en charge.",
     "step1Badge": "premier échange",
@@ -65,7 +65,7 @@
     "devizlyBadge": "En production",
     "devizlyLink": "Ouvrir devizly.fr",
     "vlogyzName": "Vlogyz",
-    "vlogyzBadge": "Bientôt disponible",
+    "vlogyzBadge": "Liste d’attente",
     "vlogyzLink": "Rejoindre la liste d’attente",
     "devizlyFor": "Devis et factures pour indépendants et artisans",
     "vlogyzFor": "Montage vidéo pour créateurs de contenu",
@@ -94,9 +94,9 @@
     "title": "Les questions qu’on nous pose",
     "subtitle": "Pour les autres, le premier échange est fait pour ça.",
     "q1": "NBHC est une agence ou un éditeur de logiciels ?",
-    "a1": "Les deux. On développe nos propres produits : Devizly, déjà en production, et Vlogyz, pas encore ouvert. Et on construit des outils sur mesure pour des entreprises. Ce qu’on apprend sur les premiers sert aux seconds.",
+    "a1": "Les deux. On développe nos propres produits : Devizly, déjà en production, et Vlogyz, pas encore ouvert. Et on construit des outils sur mesure pour des entreprises. Ce qu’on apprend sur nos produits sert aux outils sur mesure.",
     "q2": "Qu’est-ce qu’un outil sur mesure, concrètement ?",
-    "a2": "Un logiciel construit autour de vos règles : vos tarifs, vos cas particuliers, votre façon de préparer un devis ou une facture. Il s’appuie sur vos données existantes et vos conseillers gardent la main sur chaque décision.",
+    "a2": "Un logiciel construit autour de vos règles : vos tarifs, vos cas particuliers, votre façon de préparer un devis ou une facture. Il s’appuie sur vos données existantes et vous et votre équipe gardez la main sur chaque décision.",
     "q3": "Combien ça coûte ?",
     "a3": "Le premier échange est gratuit. Ensuite, le périmètre et le prix sont écrits avant de commencer : vous savez ce qui sera construit et ce que vous paierez.",
     "q4": "À qui appartient l’outil une fois livré ?",
@@ -318,11 +318,11 @@
       "rappelsSceneAlt": "Une petite voiture, une horloge dressée sur son pied, et un trajet en pointillé doré qui part de l'horloge et aboutit à une boîte d'envoi à fente allumée, une enveloppe dressée dessus",
       "rappelsLabelVehicule": "véhicule suivi : kilométrage et dates",
       "rappelsLabelEcheance": "l'échéance calculée d'avance",
-      "rappelsLabelRappel": "le rappel part seul — le client n'oublie plus",
+      "rappelsLabelRappel": "le rappel part au bon moment",
       "telephoneSceneAlt": "Un téléphone fixe à douze touches, combiné posé sur son berceau, un trajet en pointillé doré qui monte vers un planning dressé sur deux pieds dont un créneau est doré et lumineux, et une fiche à trois lignes dressée sur son plot au premier plan",
       "telephoneLabelAppel": "personne ne décroche : l'assistant répond",
       "telephoneLabelCreneau": "un créneau réel de votre planning",
-      "telephoneLabelFiche": "la fiche de rappel — vous validez",
+      "telephoneLabelFiche": "la fiche de rappel : vous validez",
       "callBooking": {
         "callerLabel": "Appel entrant",
         "callerNumber": "06 XX XX XX XX",
@@ -907,13 +907,12 @@
   "custom": {
     "title": "Une demande arrive. L’outil prépare le devis. Vous validez.",
     "subtitle": "On construit un logiciel autour de vos règles : vos tarifs, vos cas particuliers, votre façon de chiffrer. L’outil fait le calcul que quelqu’un refait aujourd’hui à la main à chaque dossier.",
-    "terms": "Le périmètre et le prix sont écrits avant de commencer. Ce qu’on construit pour vous vous appartient.",
     "cta": "Décrire votre cas",
     "demo": {
       "m1": "Bonjour, nous partons ",
       "c1": "à deux, Marc et moi, du 4 au 12 mai 2027",
-      "m2": " : Hanoï, la baie d’Halong puis Hoi An. Ma sœur Claire ",
-      "c2": "nous rejoint à Hoi An le 8 mai, jusqu’au 12",
+      "m2": " : un circuit en trois étapes. Ma sœur Claire ",
+      "c2": "nous rejoint pour la dernière étape, du 8 au 12 mai",
       "m3": ", et elle prendra ",
       "c3": "une chambre seule",
       "m4": ". Pouvez-vous nous préparer un devis ? Julie",
@@ -938,7 +937,7 @@
       "r3": {
         "who": "Claire",
         "nights": "4 nuits",
-        "dates": "du 8 au 12 mai, à Hoi An",
+        "dates": "du 8 au 12 mai, dernière étape",
         "room": "Individuelle",
         "source": "« une chambre seule »"
       },

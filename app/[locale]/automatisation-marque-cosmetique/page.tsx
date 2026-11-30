@@ -21,7 +21,7 @@ const contentFr: SectorContent = {
   eyebrow: "Marques de cosmétique et de parfumerie",
   h1: "Le dossier réglementaire qui traîne, ce n'est plus un lancement qui attend",
   intro:
-    "Préparer un dossier CPNP à chaque nouvelle référence, garder le stock synchronisé entre boutiques et e-shop, suivre les avis sur plusieurs plateformes, gérer les échantillons envoyés aux créateurs de contenu : ce sont des tâches opérationnelles répétitives, qui n'ont rien à voir avec la création ou la stratégie de marque. On les automatise — vous restez la marque qui décide, valide et déclare. On détecte, on prépare, on propose — jamais on ne déclare ou ne facture à votre place.",
+    "Préparer un dossier CPNP à chaque nouvelle référence, garder le stock synchronisé entre boutiques et e-shop, suivre les avis sur plusieurs plateformes, gérer les échantillons envoyés aux créateurs de contenu : ce sont des tâches opérationnelles répétitives, qui n'ont rien à voir avec la création ou la stratégie de marque. On peut les automatiser — vous restez la marque qui décide, valide et déclare. On détectera, on préparera, on proposera ; on ne déclarera ni ne facturera jamais à votre place.",
   painTitle: "Ce qui ralentit une marque entre deux lancements",
   painIntro:
     "Sur une marque qui gère plusieurs canaux (boutiques, e-shop, revendeurs), ces tâches ne se font pas systématiquement sans un outil dédié — pas par manque de rigueur, par manque de temps.",
@@ -115,7 +115,7 @@ const contentEn: SectorContent = {
   eyebrow: "Cosmetics and fragrance brands",
   h1: "A lagging regulatory file shouldn't mean a launch left waiting",
   intro:
-    "Preparing a CPNP file for every new reference, keeping stock in sync between stores and your e-shop, tracking reviews across platforms, managing samples sent to content creators: these are repetitive operational tasks that have nothing to do with creating or steering the brand. We automate them — you stay the brand that decides, validates and files. We detect, prepare, propose — we never file or bill on your behalf.",
+    "Preparing a CPNP file for every new reference, keeping stock in sync between stores and your e-shop, tracking reviews across platforms, managing samples sent to content creators: these are repetitive operational tasks that have nothing to do with creating or steering the brand. We can automate them — you stay the brand that decides, validates and files. We will detect, prepare and propose; we will never file or bill on your behalf.",
   painTitle: "What slows a brand down between two launches",
   painIntro:
     "For a brand running several channels (stores, e-shop, resellers), these tasks don't happen systematically without a dedicated tool — not for lack of rigor, for lack of time.",

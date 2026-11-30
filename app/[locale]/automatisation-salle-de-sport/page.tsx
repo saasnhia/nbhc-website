@@ -25,7 +25,7 @@ const contentFr: SectorContent = {
   eyebrow: "Salles de sport, studios et instituts bien-être",
   h1: "Automatisez les tâches qui vous font perdre des adhérents",
   intro:
-    "Entre les cours à donner, l'accueil et les soins, personne n'a le temps de relancer un abonnement à échéance ou de reprendre une place libérée par un no-show. On automatise ces tâches précises pour que rien ne se perde.",
+    "Entre les cours à donner, l'accueil et les soins, personne n'a le temps de relancer un abonnement à échéance ou de reprendre une place libérée par un no-show. On peut automatiser ces tâches précises pour que rien ne se perde.",
   painTitle: "Ce qui coûte réellement de l'argent dans une salle ou un institut",
   painIntro:
     "Ce ne sont pas les grandes décisions stratégiques qui plombent le chiffre d'affaires d'une salle de sport ou d'un institut indépendant — ce sont les petites tâches répétitives qu'on n'a jamais le temps de faire systématiquement.",
@@ -94,7 +94,7 @@ const contentFr: SectorContent = {
     {
       question: "Vous remplacez mon logiciel de gestion (Resamania, Deciplus, Planity) ?",
       answer:
-        "Non. On se connecte à l'outil que vous utilisez déjà pour les rappels, les relances et le suivi. Vous ne changez rien à vos habitudes de planning.",
+        "Non. On se connecte à l'outil que vous utilisez déjà pour les rappels, les relances et le suivi, quand c'est possible. Vous ne changez rien à vos habitudes de planning.",
     },
     {
       question: "Mes adhérents vont trouver ça froid, une relance automatique ?",
@@ -124,7 +124,7 @@ const contentEn: SectorContent = {
   eyebrow: "Gyms, studios and wellness centres",
   h1: "Automate the tasks that are quietly costing you members",
   intro:
-    "Between classes, front-desk duty and treatments, nobody has time to chase an expiring membership or refill a spot freed up by a no-show. We automate these specific tasks so nothing falls through the cracks.",
+    "Between classes, front-desk duty and treatments, nobody has time to chase an expiring membership or refill a spot freed up by a no-show. We can automate these specific tasks so nothing falls through the cracks.",
   painTitle: "What actually costs money in an independent gym or wellness center",
   painIntro:
     "It's rarely the big strategic calls that hurt an independent gym or wellness center's revenue — it's the small repetitive tasks nobody ever has time to do consistently.",
@@ -193,7 +193,7 @@ const contentEn: SectorContent = {
     {
       question: "Do you replace my booking software (Resamania, Deciplus, Planity)?",
       answer:
-        "No. We connect to the tool you already use for reminders, follow-ups and tracking. You don't change your scheduling habits.",
+        "No. We connect to the tool you already use for reminders, follow-ups and tracking, when possible. You don't change your scheduling habits.",
     },
     {
       question: "Won't automated follow-ups feel cold to my members?",

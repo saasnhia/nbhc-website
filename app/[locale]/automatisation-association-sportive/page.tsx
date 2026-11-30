@@ -17,7 +17,7 @@ const contentFr: SectorContent = {
   eyebrow: "Associations sportives loi 1901",
   h1: "Libérez du temps à vos bénévoles, pas votre budget",
   intro:
-    "Un club sportif tourne sur des bénévoles qui gèrent l'administratif en plus de leur travail. On automatise les tâches répétitives de rentrée et de suivi — sans jamais remplacer le lien humain qui fait vivre le club.",
+    "Un club sportif tourne sur des bénévoles qui gèrent l'administratif en plus de leur travail. On peut automatiser les tâches répétitives de rentrée et de suivi — sans jamais remplacer le lien humain qui fait vivre le club.",
   painTitle: "Ce qui épuise un bureau associatif",
   painIntro:
     "La plupart des clubs sportifs gèrent encore leurs licences et leurs cotisations avec un mélange de fichiers Excel, d'e-mails manuels et de feuilles de papier lors des entraînements — une approche qui montre vite ses limites dès que le club dépasse une cinquantaine de licenciés.",
@@ -79,7 +79,7 @@ const contentFr: SectorContent = {
     {
       question: "Notre trésorier n'est pas du tout technique, il va s'y retrouver ?",
       answer:
-        "Les automatisations tournent seules une fois configurées. Le bureau valide simplement les messages type au démarrage et reçoit un tableau de bord simple — pas besoin de compétences techniques pour l'utiliser au quotidien.",
+        "Une fois configurées, les automatisations feront le travail répétitif. Le bureau validera les messages type au démarrage et reçoit un tableau de bord simple — pas besoin de compétences techniques pour l'utiliser au quotidien.",
     },
     {
       question: "Ça remplace le rôle du bureau ou des bénévoles ?",
@@ -104,7 +104,7 @@ const contentEn: SectorContent = {
   eyebrow: "Non-profit sports associations",
   h1: "Free up your volunteers' time, not your budget",
   intro:
-    "A sports club runs on volunteers who handle admin work on top of their day job. We automate the repetitive sign-up-season and follow-up tasks — without ever replacing the human connection that keeps the club alive.",
+    "A sports club runs on volunteers who handle admin work on top of their day job. We can automate the repetitive sign-up-season and follow-up tasks — without ever replacing the human connection that keeps the club alive.",
   painTitle: "What wears out a volunteer board",
   painIntro:
     "Most sports clubs still manage licenses and dues with a mix of spreadsheets, manual emails and paper sheets at practice — an approach that quickly shows its limits once a club passes about fifty registered members.",
@@ -166,7 +166,7 @@ const contentEn: SectorContent = {
     {
       question: "Our treasurer isn't technical at all, will they manage?",
       answer:
-        "Automations run on their own once configured. The board simply approves template messages at launch and receives a simple dashboard — no technical skills needed for day-to-day use.",
+        "Once configured, automations will do the repetitive work. The board will approve template messages at launch and receives a simple dashboard — no technical skills needed for day-to-day use.",
     },
     {
       question: "Does this replace the board or volunteers?",

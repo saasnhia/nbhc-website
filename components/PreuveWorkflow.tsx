@@ -39,7 +39,7 @@ type Faits = Record<string, { executeLe: string; noeuds: number; artefacts: numb
 
 const LIBELLES = {
   fr: {
-    titre: "Cette automatisation existe.",
+    titre: "Un essai, pas encore chez un client.",
     tourne: (d: string, n: number) =>
       `Elle a tourné le ${d} sur un jeu d'essai, et elle a produit ${n} document${n > 1 ? "s" : ""}.`,
     t1: "Ce qui la déclenche",
@@ -48,7 +48,7 @@ const LIBELLES = {
     t4: "Ce qui a raté, et pourquoi on vous le dit",
   },
   en: {
-    titre: "This automation exists.",
+    titre: "A trial run, not yet with a client.",
     tourne: (d: string, n: number) =>
       `It ran on ${d} on a test set, and produced ${n} document${n > 1 ? "s" : ""}.`,
     t1: "What triggers it",
