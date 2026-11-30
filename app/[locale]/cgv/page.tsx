@@ -13,8 +13,8 @@ export async function generateMetadata({
   return {
     title: isFr ? "Conditions Générales de Vente — NBHC" : "Terms of Sale — NBHC",
     description: isFr
-      ? "CGV des services SaaS et prestations édités par NBHC — Devizly, Vlogyz et workflows IA sur mesure."
-      : "Terms of Sale for SaaS services and custom engagements by NBHC — Devizly, Vlogyz and custom AI workflows.",
+      ? "Conditions générales de vente des services édités par NBHC, dont Devizly."
+      : "Terms of sale for the services published by NBHC, including Devizly.",
     alternates: localeCanonical(locale, "/cgv"),
     robots: { index: true, follow: true },
   };
@@ -81,7 +81,7 @@ export default async function CGV({
         <p>
           Les présentes Conditions Générales de Vente (CGV) régissent la vente
           de licences d&apos;accès aux plateformes SaaS éditées par la SAS NBHC,
-          notamment Devizly et Vlogyz. Toute souscription à un
+          notamment Devizly (Vlogyz n&apos;est pas encore ouvert au public). Toute souscription à un
           service implique l&apos;acceptation sans réserve des présentes CGV.
         </p>
       </section>
@@ -99,7 +99,7 @@ export default async function CGV({
           Prix et paiement
         </h2>
         <ul style={{ paddingLeft: 20, listStyleType: "disc" }}>
-          <li>Les prix sont affichés toutes taxes comprises (TTC).</li>
+          <li>Les prix sont ceux affichés sur la page de chaque service (par exemple devizly.fr), toutes taxes comprises (TTC). Le site nbhc.fr n&apos;affiche aucun prix.</li>
           <li>
             Le paiement s&apos;effectue par carte bancaire via Stripe.
           </li>

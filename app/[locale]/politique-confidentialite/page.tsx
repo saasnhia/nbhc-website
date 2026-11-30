@@ -237,6 +237,34 @@ export default async function PolitiqueConfidentialite({
             marginBottom: 16,
           }}
         >
+          Services appelés par ce site
+        </h2>
+        <ul style={{ paddingLeft: 20, listStyleType: "disc" }}>
+          <li>
+            <strong style={{ color: "var(--text)" }}>Vercel Inc.</strong> : hébergement et diffusion du site.{" "}
+            <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "none" }}>Politique de confidentialité de Vercel</a>
+          </li>
+          <li>
+            <strong style={{ color: "var(--text)" }}>Calendly</strong> : prise de rendez-vous, par le lien « Réserver un créneau ».{" "}
+            <a href="https://calendly.com/legal/privacy-notice" target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "none" }}>Politique de confidentialité de Calendly</a>
+          </li>
+          <li>
+            <strong style={{ color: "var(--text)" }}>Resend</strong> : envoi des e-mails de la route de contact du site.{" "}
+            <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "none" }}>Politique de confidentialité de Resend</a>
+          </li>
+        </ul>
+      </section>
+
+      <section style={{ marginBottom: 40 }}>
+        <h2
+          style={{
+            fontFamily: "var(--font-syne)",
+            fontSize: 22,
+            fontWeight: 600,
+            color: "var(--gold)",
+            marginBottom: 16,
+          }}
+        >
           Vos droits (RGPD)
         </h2>
         <p>
