@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import Link from "next/link";
-import Logo from "../../../../components/Logo";
+import { notFound } from "next/navigation";
+import Nav from "../../../../components/Nav";
+import Footer from "../../../../components/Footer";
 import JsonLd from "../../../../components/JsonLd";
 import {
   blogPostingSchema,
@@ -22,6 +23,7 @@ function getAllSlugs(): string[] {
 
 function getPost(slug: string) {
   const filePath = path.join(contentDir, `${slug}.mdx`);
+  if (!/^[a-z0-9-]+$/.test(slug) || !fs.existsSync(filePath)) notFound();
   const raw = fs.readFileSync(filePath, "utf-8");
   const { data, content } = matter(raw);
   return {
@@ -35,8 +37,8 @@ function getPost(slug: string) {
 
 function formatDateFR(dateStr: string): string {
   const months = [
-    "janvier", "fevrier", "mars", "avril", "mai", "juin",
-    "juillet", "aout", "septembre", "octobre", "novembre", "decembre",
+    "janvier", "février", "mars", "avril", "mai", "juin",
+    "juillet", "août", "septembre", "octobre", "novembre", "décembre",
   ];
   const d = new Date(dateStr);
   const day = d.getUTCDate().toString().padStart(2, "0");
@@ -214,11 +216,14 @@ export default async function BlogPostPage({
   const homeUrl = `https://nbhc.fr/${locale}`;
 
   return (
+    <>
+    <Nav />
     <main
+      lang={locale === "en" ? "fr" : undefined}
       style={{
         maxWidth: 800,
         margin: "0 auto",
-        padding: "80px 40px",
+        padding: "140px 40px 96px",
         background: "var(--bg)",
         color: "var(--text-muted)",
         lineHeight: 1.8,
@@ -226,7 +231,7 @@ export default async function BlogPostPage({
     >
       <style>{`
         @media (max-width: 600px) {
-          main { padding: 60px 20px !important; }
+          main { padding: 112px 20px 64px !important; }
         }
         .blog-tag {
           display: inline-block;
@@ -239,22 +244,7 @@ export default async function BlogPostPage({
         }
       `}</style>
 
-      <Link
-        href="/blog"
-        style={{
-          color: "var(--gold)",
-          textDecoration: "none",
-          fontSize: 14,
-          display: "inline-block",
-          marginBottom: 32,
-        }}
-      >
-        &larr; Retour au blog
-      </Link>
 
-      <div style={{ marginBottom: 48 }}>
-        <Logo variant="footer" />
-      </div>
 
       <div
         style={{
@@ -271,13 +261,18 @@ export default async function BlogPostPage({
           fontFamily: "var(--font-syne)",
           fontSize: "clamp(28px, 4vw, 40px)",
           fontWeight: 700,
-          color: "var(--gold)",
+          color: "var(--text)",
+          lineHeight: 1.15,
           marginBottom: 16,
-          lineHeight: 1.2,
         }}
       >
         {post.title}
       </h1>
+      {locale === "en" && (
+        <p lang="en" style={{ fontSize: 14, color: "var(--text-muted)", marginBottom: 24 }}>
+          {"This article is in French."}
+        </p>
+      )}
 
       <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 48 }}>
         {post.tags.map((tag) => (
@@ -307,5 +302,7 @@ export default async function BlogPostPage({
         ]}
       />
     </main>
+    <Footer />
+    </>
   );
 }

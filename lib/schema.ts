@@ -23,8 +23,6 @@ export function organizationSchema() {
     description:
       "NBHC conçoit et développe des logiciels, Devizly et Vlogyz, et des outils sur mesure pour les entreprises.",
     foundingDate: "2025",
-    taxID: "102637899",
-    vatID: "FR102637899",
     identifier: [
       { "@type": "PropertyValue", propertyID: "SIREN", value: "102637899" },
     ],
@@ -102,16 +100,14 @@ export function serviceSchema(locale: "fr" | "en") {
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": `${SITE_URL}/${locale}/agentic-ai#service`,
-    serviceType: "Agentic AI as a Service",
-    name: isFr
-      ? "Agentic AI as a Service — agents IA sur mesure"
-      : "Agentic AI as a Service — custom AI agents",
+    serviceType: isFr ? "Outils sur mesure" : "Custom tools",
+    name: isFr ? "Outils sur mesure — NBHC" : "Custom tools — NBHC",
     description: isFr
-      ? "Conception, déploiement et opération d'équipes d'agents IA pour automatiser vos flux métier : comptabilité, devis, contenu, support client."
-      : "Design, deployment and operation of AI agent teams to automate your business workflows: accounting, quoting, content, customer support.",
+      ? "Un logiciel construit autour des règles d'une entreprise : ses tarifs, ses cas particuliers, sa façon de chiffrer."
+      : "Software built around a company's rules: its prices, its special cases, its way of quoting.",
     provider: { "@id": `${SITE_URL}/#organization` },
     areaServed: { "@type": "Country", name: "France" },
-    url: `${SITE_URL}/${locale}/agentic-ai`,
+    url: `${SITE_URL}/${locale}#sur-mesure`,
   };
 }
 

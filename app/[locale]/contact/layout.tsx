@@ -13,8 +13,8 @@ export async function generateMetadata({
     ? "Contact — Diagnostic gratuit 30 min · NBHC"
     : "Contact — Free 30-min diagnostic · NBHC";
   const description = isFr
-    ? "Diagnostic gratuit de 30 minutes. Nous analysons vos flux de travail et identifions les tâches que des agents IA peuvent automatiser. Sans engagement."
-    : "Free 30-minute diagnostic. We map your workflows and identify tasks AI agents can automate. No commitment.";
+    ? "Premier échange de 30 minutes, gratuit. Vous montrez ce qui se refait à la main chez vous ; on vous dit si un outil peut le prendre en charge."
+    : "First 30-minute call, free. You show what gets redone by hand; we tell you whether a tool can take it on.";
 
   return {
     title,
