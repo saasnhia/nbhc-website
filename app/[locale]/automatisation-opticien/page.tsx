@@ -16,7 +16,7 @@ const FLOW_MSG_KEY: Record<string, string> = {
 
 const contentFr: SectorContent = {
   eyebrow: "Magasins d'optique et réseaux multi-boutiques",
-  h1: "Le client qui ne revient jamais renouveler, ce n'est pas une fatalité",
+  h1: "Des commandes et un stock suivis, sans y passer vos journées",
   intro:
     "Une commande prête dont le client n'a pas été prévenu, un stock qui ne dit pas la même chose d'une boutique à l'autre : ce sont des tâches de fond, répétitives, qui n'ont rien à voir avec l'examen de vue ou le conseil en magasin. On peut les automatiser : vous restez l'opticien qui examine, conseille et vend. NBHC n'est ni opticien-optométriste ni professionnel de santé : jamais on ne réalise l'examen ni ne facture à votre place.",
   painTitle: "Ce qui fait fuir du chiffre d'affaires sans que personne ne le voie",
@@ -42,7 +42,7 @@ const contentFr: SectorContent = {
       code: "W-OPT-02",
       title: "Notification automatique \"commande prête\"",
       description:
-        "Le statut de fabrication chez le façonnier sera suivi, et un SMS partira dès que la commande (monture, verres) sera prête à récupérer, pour éviter les appels « c'est prêt ? » et les déplacements inutiles.",
+        "Le statut de fabrication chez le façonnier sera suivi (le seul statut de la commande, rien d'autre), et un SMS partira dès que la commande (monture, verres) sera prête à récupérer, pour éviter les appels « c'est prêt ? » et les déplacements inutiles.",
     },
     {
       code: "W-OPT-03",
@@ -53,7 +53,7 @@ const contentFr: SectorContent = {
   ],
   geoTitle: "Une offre nationale, pensée pour les réseaux multi-boutiques",
   geoText:
-    "L'offre s'adresse à tout magasin d'optique en France, qu'il soit indépendant ou intégré à un réseau de plusieurs boutiques : la synchronisation de stock et la relance client prennent tout leur sens à partir de 2 points de vente. Le diagnostic de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps.",
+    "L'offre s'adresse à tout magasin d'optique en France, qu'il soit indépendant ou intégré à un réseau de plusieurs boutiques : la synchronisation de stock prend tout son sens à partir de 2 points de vente. Le diagnostic de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps.",
   faqTitle: "Questions fréquentes",
   faq: [
     {
@@ -64,7 +64,7 @@ const contentFr: SectorContent = {
     {
       question: "Ça marche avec mon logiciel de caisse ou de gestion actuel ?",
       answer:
-        "On se connecte au logiciel métier que vous utilisez déjà quand c'est possible  : votre logiciel reste au centre, l'automatisation travaille à côté.",
+        "On se connecte au logiciel métier que vous utilisez déjà quand c'est possible : votre logiciel reste au centre, l'automatisation travaille à côté.",
     },
     {
       question: "Comment ça se passe pour un réseau de plusieurs boutiques ?",
@@ -87,7 +87,7 @@ const contentFr: SectorContent = {
 
 const contentEn: SectorContent = {
   eyebrow: "Optical stores and multi-store networks",
-  h1: "The client who never comes back to renew isn't inevitable",
+  h1: "Orders and stock tracked, without spending your days on it",
   intro:
     "An order ready that the client was never told about, stock that doesn't match from one store to another: these are recurring background tasks with nothing to do with the eye exam or in-store advice. We can automate them: you stay the optician who examines, advises and sells. NBHC is neither an optician-optometrist nor a healthcare professional: we never perform the exam or bill on your behalf.",
   painTitle: "What quietly costs a store revenue",
@@ -113,7 +113,7 @@ const contentEn: SectorContent = {
       code: "W-OPT-02",
       title: "Automatic \"order ready\" notification",
       description:
-        "Manufacturing status with the lab will be tracked, and an SMS will go out as soon as the order (frame, lenses) is ready to pick up, to avoid \"is it ready?\" calls and pointless trips.",
+        "Manufacturing status with the lab will be tracked (the order status only, nothing else), and an SMS will go out as soon as the order (frame, lenses) is ready to pick up, to avoid \"is it ready?\" calls and pointless trips.",
     },
     {
       code: "W-OPT-03",
@@ -124,7 +124,7 @@ const contentEn: SectorContent = {
   ],
   geoTitle: "A national offer, built for multi-store networks",
   geoText:
-    "The offer is open to any optical store in France, independent or part of a multi-store network: stock sync and client follow-up matter most from 2 locations on. The 30-minute diagnostic identifies the specific tasks costing you the most time.",
+    "The offer is open to any optical store in France, independent or part of a multi-store network: stock sync matters most from 2 locations on. The 30-minute diagnostic identifies the specific tasks costing you the most time.",
   faqTitle: "Frequently asked questions",
   faq: [
     {

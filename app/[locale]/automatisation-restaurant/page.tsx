@@ -99,7 +99,7 @@ const contentFr: SectorContent = {
     {
       question: "Ça marche avec mon système de réservation actuel ?",
       answer:
-        "On se connecte à l'outil que vous utilisez déjà quand c'est possible  : votre outil de réservation reste le vôtre, on s'y branche.",
+        "On se connecte à l'outil que vous utilisez déjà quand c'est possible : votre outil de réservation reste le vôtre, on s'y branche.",
     },
   ],
   ctaText:

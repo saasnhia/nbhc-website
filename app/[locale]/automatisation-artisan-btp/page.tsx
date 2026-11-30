@@ -19,13 +19,13 @@ const FLOW_MSG_KEY: Record<string, string> = {
 };
 
 const contentFr: SectorContent = {
-  eyebrow: "Artisans et TPE du bâtiment",
+  eyebrow: "Artisans et très petites entreprises (TPE) du bâtiment",
   h1: "Le soir, vous devriez être chez vous : pas sur vos devis",
   intro:
     "Plombier, électricien, peintre, menuisier : le temps passé sur les devis, les relances et la facturation est du temps non facturé, souvent pris le soir ou le week-end. On peut automatiser ces tâches précises pour que votre temps aille au chantier, pas à la paperasse.",
   painTitle: "Ce qui grignote la rentabilité d'un artisan",
   painIntro:
-    "Ce n'est pas le métier qui prend du temps en trop : c'est tout ce qui l'entoure : rédiger un devis complet, relancer un client qui ne répond pas, courir après une facture impayée.",
+    "Ce n'est pas le métier qui prend du temps en trop, c'est tout ce qui l'entoure : rédiger un devis complet, relancer un client qui ne répond pas, courir après une facture impayée.",
   painPoints: [
     {
       title: "Les devis rédigés à la main, le soir",
@@ -122,7 +122,7 @@ const contentEn: SectorContent = {
     "Plumber, electrician, painter, carpenter: time spent on quotes, follow-ups and invoicing is unbilled time, often done in the evening or on weekends. We can automate these specific tasks so your time goes to the job site, not the paperwork.",
   painTitle: "What eats into a tradesperson's profitability",
   painIntro:
-    "It's not the trade itself that takes too much time: it's everything around it: drafting a complete quote, following up with an unresponsive client, chasing an unpaid invoice.",
+    "It's not the trade itself that takes too much time, it's everything around it: drafting a complete quote, following up with an unresponsive client, chasing an unpaid invoice.",
   painPoints: [
     {
       title: "Quotes handwritten in the evening",
@@ -316,7 +316,7 @@ export default async function Page({
   content.automations = content.automations.map((a) =>
     AVEC_PREUVE.has(a.code)
       ? { ...a, preuve: <PreuveWorkflow code={a.code} locale={locale} /> }
-      : a
+     : a
   );
 
   return (

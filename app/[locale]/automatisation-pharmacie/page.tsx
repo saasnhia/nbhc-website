@@ -25,7 +25,7 @@ const contentFr: SectorContent = {
     {
       title: "Une rupture découverte au comptoir, c'est un patient qui hésite à revenir",
       description:
-        "Sans anticipation, le patient découvre l'absence de son traitement sur place : une occasion de proposer une alternative en amont qui se perd.",
+        "Sans anticipation, une rupture se découvre au moment de délivrer, quand il est trop tard pour se réapprovisionner autrement.",
     },
     {
       title: "La préparation d'une inspection qualité se fait dans l'urgence",
@@ -41,13 +41,13 @@ const contentFr: SectorContent = {
       code: "W-PH-03",
       title: "Alerte sur les ruptures d'approvisionnement détectées",
       description:
-        "Le stock de l'officine sera croisé avec les informations de rupture ou de tension d'approvisionnement disponibles, pour alerter tôt et préparer une proposition d'alternative. Toute substitution reste une décision pharmaceutique : l'automatisation signalera et proposera, elle ne substituera et ne communiquera jamais au patient sans votre validation.",
+        "Le stock de l'officine sera croisé avec les informations de rupture ou de tension d'approvisionnement disponibles, pour alerter tôt sur les références concernées. Toute substitution reste une décision pharmaceutique : l'automatisation signalera, elle ne substituera jamais rien à votre place.",
     },
     {
       code: "W-PH-05",
       title: "Centralisation des preuves qualité pour une inspection",
       description:
-        "Les documents de traçabilité déjà produits (relevés de température, rondes qualité, registres) seront centralisés dans un classement consultable avant une inspection de l'agence régionale de santé (ARS) ou de l'Ordre. Cette automatisation aidera à documenter ; elle ne certifie rien : c'est vous qui jugez de la suffisance des preuves.",
+        "Les documents qualité déjà produits (relevés de température, rondes qualité) seront centralisés dans un classement consultable avant une inspection de l'agence régionale de santé (ARS) ou de l'Ordre. Cette automatisation aidera à documenter ; elle ne certifie rien : c'est vous qui jugez de la suffisance des preuves.",
     },
   ],
   geoTitle: "Partout en France",
@@ -58,7 +58,7 @@ const contentFr: SectorContent = {
     {
       question: "Ça marche avec mon logiciel de gestion officinale actuel ?",
       answer:
-        "On se connecte au LGO (logiciel de gestion officinale) que vous utilisez déjà quand c'est possible (Winpharma, LGPI, Alliance+, Périphar, Everys...), pour le stock et les commandes : l'objectif est de compléter votre organisation, pas de vous en faire changer.",
+        "On se connecte au LGO (logiciel de gestion officinale) que vous utilisez déjà quand c'est possible (Winpharma, LGPI, Alliance+, Périphar, Everys...), pour le stock : l'objectif est de compléter votre organisation, pas de vous en faire changer.",
     },
   ],
   ctaText:
@@ -86,7 +86,7 @@ const contentEn: SectorContent = {
     {
       title: "A shortage discovered at the counter is a patient who hesitates to come back",
       description:
-        "Without anticipation, the patient discovers their treatment is unavailable on the spot: a missed opportunity to propose an alternative in advance.",
+        "Without anticipation, a shortage is discovered at dispensing time, when it is too late to restock another way.",
     },
     {
       title: "Quality inspection prep happens under pressure",
@@ -102,13 +102,13 @@ const contentEn: SectorContent = {
       code: "W-PH-03",
       title: "Alerting on detected supply shortages",
       description:
-        "Pharmacy stock will be cross-checked against available shortage or tension information, to alert early and prepare an alternative proposal. Any substitution stays a pharmacist decision: the automation will flag and propose, it will never substitute or communicate to the patient without your approval.",
+        "Pharmacy stock will be cross-checked against available shortage or tension information, to alert early on the references concerned. Any substitution stays a pharmacist decision: the automation will flag, it will never substitute anything on your behalf.",
     },
     {
       code: "W-PH-05",
       title: "Centralizing quality evidence for an inspection",
       description:
-        "Already-produced traceability documents (temperature logs, quality rounds, registers) will be centralized into a filing system you can consult before an inspection by the regional health agency (ARS) or the Order. This automation will help document; it certifies nothing: you judge whether the evidence is sufficient.",
+        "Already-produced quality documents (temperature logs, quality rounds) will be centralized into a filing system you can consult before an inspection by the regional health agency (ARS) or the Order. This automation will help document; it certifies nothing: you judge whether the evidence is sufficient.",
     },
   ],
   geoTitle: "Anywhere in France",
@@ -119,7 +119,7 @@ const contentEn: SectorContent = {
     {
       question: "Does this work with my current pharmacy management software?",
       answer:
-        "We connect to the pharmacy management software (LGO) you already use when possible (Winpharma, LGPI, Alliance+, Périphar, Everys...), for stock and orders: the goal is to complete your setup, not make you switch.",
+        "We connect to the pharmacy management software (LGO) you already use when possible (Winpharma, LGPI, Alliance+, Périphar, Everys...), for stock: the goal is to complete your setup, not make you switch.",
     },
   ],
   ctaText:

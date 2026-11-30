@@ -13,8 +13,8 @@ export async function generateMetadata({
   return {
     title: isFr ? "Politique de confidentialité — NBHC" : "Privacy policy — NBHC",
     description: isFr
-      ? "Protection des données personnelles, RGPD, cookies — NBHC. Traitement IA via Mistral AI (France)."
-      : "Personal data protection, GDPR, cookies — NBHC. AI processing via Mistral AI (France).",
+      ? "Protection des données personnelles, RGPD, cookies — NBHC."
+      : "Personal data protection, GDPR, cookies — NBHC.",
     alternates: localeCanonical(locale, "/politique-confidentialite"),
     robots: { index: true, follow: true },
   };
@@ -221,8 +221,7 @@ export default async function PolitiqueConfidentialite({
             (infrastructure serveur).
           </li>
           <li>
-            <strong style={{ color: "var(--text)" }}>Vercel Inc.</strong> —
-            États-Unis (hébergement front-end, CDN).
+            <strong style={{ color: "var(--text)" }}>Vercel Inc.</strong> (États-Unis) : hébergement front-end, CDN.
           </li>
         </ul>
       </section>
@@ -245,12 +244,8 @@ export default async function PolitiqueConfidentialite({
             <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "none" }}>Politique de confidentialité de Vercel</a>
           </li>
           <li>
-            <strong style={{ color: "var(--text)" }}>Calendly</strong> : prise de rendez-vous, par le lien « Réserver un créneau ».{" "}
+            <strong style={{ color: "var(--text)" }}>Calendly</strong> : prise de rendez-vous, par les liens « Prendre rendez-vous » et « Réserver un créneau » du site.{" "}
             <a href="https://calendly.com/legal/privacy-notice" target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "none" }}>Politique de confidentialité de Calendly</a>
-          </li>
-          <li>
-            <strong style={{ color: "var(--text)" }}>Resend</strong> : envoi des e-mails de la route de contact du site.{" "}
-            <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "none" }}>Politique de confidentialité de Resend</a>
           </li>
         </ul>
       </section>
@@ -307,10 +302,6 @@ export default async function PolitiqueConfidentialite({
           Ce site utilise uniquement des cookies fonctionnels strictement
           nécessaires au bon fonctionnement du service. Aucun cookie de tracking
           tiers n&apos;est utilise.
-        </p>
-        <p style={{ marginTop: 12 }}>
-          Si Plausible Analytics est active, il fonctionne sans cookies et ne
-          collecte aucune donnée personnelle identifiable.
         </p>
       </section>
     </main>

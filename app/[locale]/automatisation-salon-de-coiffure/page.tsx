@@ -96,7 +96,7 @@ const contentFr: SectorContent = {
     },
     {
       question: "Ça marche avec mon logiciel de prise de rendez-vous actuel ?",
-      answer: "On se connecte à l'outil que vous utilisez déjà quand c'est possible  : votre agenda reste le vôtre, on s'y branche.",
+      answer: "On se connecte à l'outil que vous utilisez déjà quand c'est possible : votre agenda reste le vôtre, on s'y branche.",
     },
   ],
   ctaText:

@@ -85,14 +85,14 @@ const contentFr: SectorContent = {
         "Non. NBHC n'est ni organisme certificateur ni cabinet de conseil Qualiopi. Nos automatisations aident à documenter, tracer et relancer : la conformité relève de l'audit et de la décision de l'auditeur, pas d'un outil.",
     },
     {
-      question: "Est-ce que vous soumettez des dossiers à ma place sur EDOF, la plateforme des formations éligibles au compte personnel de formation ?",
+      question: "Est-ce que vous soumettez des dossiers à ma place sur EDOF (En Direct Organismes de Formation), l'espace où les organismes publient leur offre sur Mon Compte Formation ?",
       answer:
         "Non. EDOF est un portail sensible (anti-fraude CPF). Notre rôle se limite au suivi interne du statut des dossiers et à la génération de rappels : la saisie sur les portails officiels reste un geste humain, le vôtre.",
     },
     {
       question: "Ça marche avec mon logiciel de gestion formation actuel ?",
       answer:
-        "On se connecte à l'outil que vous utilisez déjà (Digiforma, Dendreo, Ypareo ou autre) quand une intégration est possible  : votre outil reste celui de référence.",
+        "On se connecte à l'outil que vous utilisez déjà (Digiforma, Dendreo, Ypareo ou autre) quand une intégration est possible : votre outil reste celui de référence.",
     },
   ],
   ctaText:
@@ -178,7 +178,7 @@ const contentEn: SectorContent = {
         "No. NBHC is neither a certification body nor a Qualiopi consultancy. Our automations help document, track and follow up: compliance is a matter for the audit and the auditor's decision, not a tool.",
     },
     {
-      question: "Do you submit files on my behalf on EDOF, the platform for training eligible to the personal training account?",
+      question: "Do you submit files on my behalf on EDOF (En Direct Organismes de Formation), the space where training organizations publish their offer on Mon Compte Formation?",
       answer:
         "No. EDOF is a sensitive platform (anti-CPF-fraud). Our role is limited to internal tracking of file status and generating reminders: entering data on official portals remains a human action, yours.",
     },

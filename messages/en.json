@@ -447,7 +447,7 @@
         "validateButtonLabel": "Approve follow-up template",
         "validateCaption": "You approve the template once, then follow-ups go out on their own."
       },
-      "devisSceneAlt": "A quote standing on its plinth, reproduced in relief: company letterhead, job description, a framed block of caveats placed BEFORE the table, six priced lines and their totals with the gross total in gold, a legal notices panel, and an empty signature frame with two rules to fill in: with a hard hat set beside it",
+      "devisSceneAlt": "A quote standing on its plinth, reproduced in relief: company letterhead, job description, a framed block of caveats placed BEFORE the table, six priced lines and their totals with the gross total in gold, a legal notices panel, and an empty signature frame with two rules to fill in, with a hard hat set beside it",
       "devisLabelHypotheses": "the automation drafts, caveats included",
       "devisLabelTotal": "a proposed total, not a price",
       "devisLabelSignature": "you adjust, then you sign",
@@ -538,14 +538,14 @@
     },
     "pharmacie": {
       "wph03": [
-        "Stock and pending orders tracked",
-        "Cross-checked against available shortage information",
-        "Alert generated with alternative proposal",
+        "Pharmacy stock tracking",
+        "Cross-check with available shortage information",
+        "Alert on the references concerned",
         "Any substitution stays a pharmacist decision you approve"
       ],
       "wph05": [
-        "Quality document produced (temperature, round, register)",
-        "Automatic filing by relevant register",
+        "Quality document produced (temperature, round)",
+        "Automatic filing by document type",
         "Dashboard of missing documents",
         "You judge whether evidence is sufficient before inspection"
       ]

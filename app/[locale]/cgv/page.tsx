@@ -99,7 +99,7 @@ export default async function CGV({
           Prix et paiement
         </h2>
         <ul style={{ paddingLeft: 20, listStyleType: "disc" }}>
-          <li>Les prix sont ceux affichés sur la page de chaque service (par exemple devizly.fr), toutes taxes comprises (TTC). Le site nbhc.fr n&apos;affiche aucun prix.</li>
+          <li>Les prix sont ceux affichés sur la page de chaque service (par exemple devizly.fr). Le site nbhc.fr n&apos;affiche aucun prix.</li>
           <li>
             Le paiement s&apos;effectue par carte bancaire via Stripe.
           </li>
@@ -232,7 +232,7 @@ export default async function CGV({
           fontStyle: "italic",
         }}
       >
-        Dernière mise à jour : 30 mars 2026
+        Dernière mise à jour : 30 novembre 2026
       </p>
     </main>
     <Footer />

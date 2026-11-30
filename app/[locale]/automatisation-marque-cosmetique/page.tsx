@@ -95,7 +95,7 @@ const contentFr: SectorContent = {
     },
     {
       question: "Ça marche avec mon outil de gestion de stock ou mon outil de gestion de site e-commerce (CMS) actuel ?",
-      answer: "On se connecte aux outils que vous utilisez déjà quand c'est possible  : vos outils restent les vôtres, l'automatisation s'y ajoute.",
+      answer: "On se connecte aux outils que vous utilisez déjà quand c'est possible : vos outils restent les vôtres, l'automatisation s'y ajoute.",
     },
   ],
   ctaText:
