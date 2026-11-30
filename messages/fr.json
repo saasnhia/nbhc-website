@@ -896,8 +896,8 @@
       "text": "L’agence prépare des voyages à la carte : dans une même réservation, chacun ne paie pas la même chose. L’outil lira la demande du voyageur, établira qui paie quoi sur chaque étape du parcours, et laissera les prix à l’agence. L’exemple ci-dessus en montre le principe, avec des données fictives.",
       "note": "L’outil n’est pas livré et l’agence n’est pas nommée : le projet est en cours. On dit ici où il en est, pas plus.",
       "e1": {
-        "title": "Démonstration présentée à la direction",
-        "when": "Octobre 2026",
+        "title": "Démonstration",
+        "when": "Présentée",
         "text": "Construite sur des demandes fictives, pour montrer le principe avant tout engagement."
       },
       "e2": {
