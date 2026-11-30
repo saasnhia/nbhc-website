@@ -66,7 +66,7 @@ export default function Methode() {
                   marginBottom: 8,
                 }}
               >
-                <span className="sr-only">{t("stepLabel", { n })} : </span>
+                <span className="sr-only">{t("stepLabel", { n })}. </span>
                 {t(`step${n}Title`)}
               </h3>
               <p className="m-0" style={{ fontSize: 15, lineHeight: 1.65, color: "var(--text-muted)" }}>

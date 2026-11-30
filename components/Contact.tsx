@@ -4,7 +4,8 @@ const CALENDLY_URL = "https://calendly.com/saasnhia/30min";
 
 /* La prise de contact dite comme une phrase : le titre, le créneau, l'adresse.
    Servie visible, sans carte autour. */
-export default function Contact() {
+export default function Contact({ titrePage = false }: { titrePage?: boolean }) {
+  const Titre = titrePage ? "h1" : "h2";
   const t = useTranslations("contact");
 
   const meta: { label: string; value: React.ReactNode; large?: boolean }[] = [
@@ -21,7 +22,7 @@ export default function Contact() {
         className="py-28 max-[900px]:py-16 px-10 max-[900px]:px-5"
         style={{ maxWidth: 1200, margin: "0 auto" }}
       >
-        <h2
+        <Titre
           style={{
             fontFamily: "var(--font-syne)",
             fontWeight: 600,
@@ -33,7 +34,7 @@ export default function Contact() {
           }}
         >
           {t("title")} {t("titleGold")}
-        </h2>
+        </Titre>
         <p
           style={{
             color: "var(--text-muted)",

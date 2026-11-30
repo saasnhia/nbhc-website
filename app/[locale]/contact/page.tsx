@@ -14,8 +14,7 @@ export default async function ContactPage({
   return (
     <main style={{ background: "var(--bg)", minHeight: "100vh" }}>
       <Nav />
-      <div style={{ paddingTop: 64 }} />
-      <Contact />
+      <Contact titrePage />
       <Footer />
     </main>
   );

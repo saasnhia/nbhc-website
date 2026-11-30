@@ -104,7 +104,7 @@ export default function SceneSecteur({
         <span
           key={e.texte}
           data-secteur-etiquette
-          className="pointer-events-none absolute text-[11px] font-medium uppercase text-center
+          className="pointer-events-none absolute text-[12px] font-medium text-center
                      max-[560px]:hidden"
           style={{
             ...(e.x > 0.7 ? { right: `${(1 - e.x) * 100}%` } : { left: `${e.x * 100}%` }),
@@ -113,7 +113,7 @@ export default function SceneSecteur({
               ? "translate(-50%, 0)"
               : e.x < 0.3 || e.x > 0.7 ? "translate(0, -100%)" : "translate(-50%, -100%)",
             color: "var(--text)",
-            letterSpacing: 2,
+            letterSpacing: 0,
             lineHeight: 1.35,
             maxWidth: e.largeurMax ? `${e.largeurMax * 100}%` : "35%",
             background: "rgba(9, 9, 11, 0.82)",

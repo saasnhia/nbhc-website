@@ -151,11 +151,20 @@ export default function SectorPageContent({
             color: "var(--text-muted)",
             lineHeight: 1.7,
             maxWidth: 680,
-            marginBottom: 56,
+            marginBottom: 28,
           }}
         >
           {content.intro}
         </p>
+        <a
+          href={CALENDLY_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="bouton-or inline-flex items-center no-underline text-[15px] font-medium"
+          style={{ height: 48, padding: "0 24px", borderRadius: 10, marginBottom: 56 }}
+        >
+          {content.ctaButton}
+        </a>
 
         {/* Pain points */}
         <section style={{ marginBottom: 64 }}>
@@ -163,6 +172,7 @@ export default function SectorPageContent({
             style={{
               fontFamily: "var(--font-syne)",
               fontSize: "clamp(22px, 3vw, 32px)",
+              lineHeight: 1.15,
               fontWeight: 700,
               color: "var(--text)",
               marginBottom: 16,
@@ -211,6 +221,7 @@ export default function SectorPageContent({
             style={{
               fontFamily: "var(--font-syne)",
               fontSize: "clamp(22px, 3vw, 32px)",
+              lineHeight: 1.15,
               fontWeight: 700,
               color: "var(--text)",
               marginBottom: 16,
@@ -412,7 +423,7 @@ export default function SectorPageContent({
                   )}
                   <p
                     style={{ color: "var(--text-muted)", fontSize: 14, lineHeight: 1.7, margin: 0 }}
-                    className={`${wide ? "mt-4" : `${textCol} lg:row-start-2`} lg:text-[14.5px]`}
+                    className={`${wide ? "mt-4" : `${textCol} lg:row-start-2 mt-5 lg:mt-0`} lg:text-[14.5px]`}
                   >
                     {a.description}
                   </p>
@@ -465,6 +476,7 @@ export default function SectorPageContent({
               style={{
                 fontFamily: "var(--font-syne)",
                 fontSize: "clamp(22px, 3vw, 32px)",
+              lineHeight: 1.15,
                 fontWeight: 700,
                 color: "var(--text)",
                 marginBottom: 24,
