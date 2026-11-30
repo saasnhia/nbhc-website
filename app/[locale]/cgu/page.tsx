@@ -136,7 +136,7 @@ export default async function CGU({
         <p>
           Le traitement des données personnelles est décrit dans notre{" "}
           <Link
-            href="/politique-confidentialite"
+            href={`/${locale}/politique-confidentialite`}
             style={{ color: "var(--gold)", textDecoration: "none" }}
           >
             Politique de confidentialité

@@ -160,7 +160,7 @@ export default async function BlogPage({
         {posts.map((post) => (
           <Link
             key={post.slug}
-            href={`/blog/${post.slug}`}
+            href={`/${locale}/blog/${post.slug}`}
             style={{ textDecoration: "none" }}
           >
             <div className="blog-card">

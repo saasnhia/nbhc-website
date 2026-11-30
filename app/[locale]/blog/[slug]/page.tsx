@@ -210,7 +210,11 @@ export default async function BlogPostPage({
 }) {
   const { locale, slug } = await params;
   const post = getPost(slug);
-  const htmlContent = renderMarkdown(post.content);
+  // Liens internes de l'article : prefixe de langue (plus de redirection) et meme onglet.
+  const htmlContent = renderMarkdown(post.content).replace(
+    /<a href="\/(?!fr\/|en\/)([^"]*)"([^>]*?) target="_blank" rel="noopener noreferrer">/g,
+    `<a href="/${locale}/$1"$2>`
+  );
   const postUrl = `https://nbhc.fr/${locale}/blog/${slug}`;
   const blogIndexUrl = `https://nbhc.fr/${locale}/blog`;
   const homeUrl = `https://nbhc.fr/${locale}`;
