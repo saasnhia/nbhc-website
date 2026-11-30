@@ -81,7 +81,9 @@ export default async function MentionsLegales({
         <p>
           <strong style={{ color: "var(--text)" }}>SAS NBHC</strong>
           <br />
-          SIREN : 102 637 899
+          SAS au capital de 500,00 €
+          <br />
+          SIREN : 102 637 899 · RCS Chalon-sur-Saône 102 637 899
           <br />
           Siège social : 55 Rue Henri Clément, 71100 Saint-Rémy
           <br />
@@ -109,7 +111,7 @@ export default async function MentionsLegales({
         >
           Directeur de la publication
         </h2>
-        <p>Haroun CHIKH, en qualité de représentant legal de la SAS NBHC.</p>
+        <p>Haroun CHIKH, en qualité de représentant légal de la SAS NBHC.</p>
       </section>
 
       <section style={{ marginBottom: 40 }}>
@@ -127,12 +129,9 @@ export default async function MentionsLegales({
         <p>
           <strong style={{ color: "var(--text)" }}>Vercel Inc.</strong>
           <br />
-          440 N Barranca Ave #4133, Covina, CA 91723, États-Unis
-        </p>
-        <p style={{ marginTop: 12 }}>
-          <strong style={{ color: "var(--text)" }}>Hetzner Online GmbH</strong>
+          440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis
           <br />
-          Industriestr. 25, 91710 Gunzenhausen, Allemagne
+          Contact publié par Vercel : privacy@vercel.com
         </p>
       </section>
 
