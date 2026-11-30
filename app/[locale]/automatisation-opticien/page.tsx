@@ -6,32 +6,23 @@ import { serviceSchema, breadcrumbSchema, faqPageSchema } from "../../../lib/sch
 import { zipFlowSteps, type FlowStepKind } from "../../../components/AutomationFlow";
 
 const FLOW_KINDS: Record<string, FlowStepKind[]> = {
-  "W-OPT-01": ["trigger", "process", "action", "validation"],
   "W-OPT-02": ["trigger", "process", "action", "validation"],
   "W-OPT-03": ["trigger", "process", "action", "validation"],
-  "W-OPT-04": ["trigger", "process", "action", "validation"],
 };
 const FLOW_MSG_KEY: Record<string, string> = {
-  "W-OPT-01": "wopt01",
   "W-OPT-02": "wopt02",
   "W-OPT-03": "wopt03",
-  "W-OPT-04": "wopt04",
 };
 
 const contentFr: SectorContent = {
   eyebrow: "Magasins d'optique et réseaux multi-boutiques",
   h1: "Le client qui ne revient jamais renouveler, ce n'est pas une fatalité",
   intro:
-    "Un client équipé il y a deux ans qu'on ne relance jamais, une commande prête que personne n'a prévenu, un stock qui ne dit pas la même chose d'une boutique à l'autre : ce sont des tâches de fond, répétitives, qui n'ont rien à voir avec l'examen de vue ou le conseil en magasin. On peut les automatiser — vous restez l'opticien qui examine, conseille et vend. NBHC n'est ni opticien-optométriste ni professionnel de santé : on détecte, on prépare, on rappelle — jamais on ne réalise l'examen ni ne facture à votre place.",
+    "Une commande prête dont le client n'a pas été prévenu, un stock qui ne dit pas la même chose d'une boutique à l'autre : ce sont des tâches de fond, répétitives, qui n'ont rien à voir avec l'examen de vue ou le conseil en magasin. On peut les automatiser : vous restez l'opticien qui examine, conseille et vend. NBHC n'est ni opticien-optométriste ni professionnel de santé : jamais on ne réalise l'examen ni ne facture à votre place.",
   painTitle: "Ce qui fait fuir du chiffre d'affaires sans que personne ne le voie",
   painIntro:
-    "Sur une base de plusieurs milliers de clients équipés, ces tâches ne se font pas systématiquement sans un outil dédié — pas par manque de sérieux, par manque de temps.",
+    "Sur un réseau de boutiques, ces tâches ne se font pas toujours sans un outil dédié : pas par manque de sérieux, par manque de temps.",
   painPoints: [
-    {
-      title: "Le renouvellement se fait au hasard, pas à échéance",
-      description:
-        "93 % des achats de lunettes sont des renouvellements, mais 10 % des porteurs n'ont pas renouvelé depuis 2020 ou avant, et 13 % réutilisent la même ordonnance qu'à leur achat précédent (étude ROF/Galliléo Business Consulting, déc. 2025, 3 001 porteurs). Sans détection automatique, cette base dort — jusqu'à ce qu'un concurrent la relance le premier.",
-    },
     {
       title: "Le \"c'est prêt ?\" sature l'accueil",
       description:
@@ -42,22 +33,11 @@ const contentFr: SectorContent = {
       description:
         "Sans synchronisation continue, une monture vendue en boutique A reste affichée disponible en boutique B — le client se déplace pour rien, ou le réassort part trop tard.",
     },
-    {
-      title: "Les dossiers mutuelle s'accumulent en attente",
-      description:
-        "Un dossier de prise en charge complémentaire bloqué sur une pièce manquante retarde le règlement — le tri manuel des motifs prend du temps à une équipe déjà au comptoir.",
-    },
   ],
   automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisira avec vous 2 à 4 automatisations selon votre profil (boutique indépendante ou réseau multi-sites), jamais l'ensemble d'un coup.",
+    "On choisira avec vous les automatisations utiles selon votre profil (boutique indépendante ou réseau multi-sites), jamais l'ensemble d'un coup.",
   automations: [
-    {
-      code: "W-OPT-01",
-      title: "Détection et relance des clients à renouveler",
-      description:
-        "La base clients sera croisée avec la date du dernier achat ou contrôle pour identifier qui arrive à échéance de renouvellement (lunettes, lentilles), et un message de relance personnalisé sera préparé. Vous ou votre équipe recevrez le client en boutique pour l'examen et la vente : l'automatisation ne réalisera jamais l'examen de vue et ne prescrira rien.",
-    },
     {
       code: "W-OPT-02",
       title: "Notification automatique \"commande prête\"",
@@ -70,12 +50,6 @@ const contentFr: SectorContent = {
       description:
         "Chaque vente, dans n'importe quelle boutique du réseau, mettra à jour un stock partagé, avec une alerte de réassort dès qu'une référence passera sous un seuil que vous définirez. Vous validerez chaque commande de réassort ; l'automatisation ne passera jamais commande à votre place.",
     },
-    {
-      code: "W-OPT-04",
-      title: "Suivi et relance des dossiers mutuelle",
-      description:
-        "Chaque dossier de prise en charge complémentaire (100 % Santé ou hors panier) sera suivi, et une relance préparée en cas de pièce manquante ou de délai anormal. Vous validerez et enverrez chaque relance ; l'automatisation ne transmettra rien directement à la mutuelle.",
-    },
   ],
   geoTitle: "Une offre nationale, pensée pour les réseaux multi-boutiques",
   geoText:
@@ -85,7 +59,7 @@ const contentFr: SectorContent = {
     {
       question: "Est-ce que l'IA fait l'examen de vue ou prescrit des lunettes ?",
       answer:
-        "Non, jamais. L'automatisation détecte qui arrive à échéance et prépare la relance ; l'examen de vue et toute prescription restent la responsabilité de l'opticien-optométriste ou de l'ophtalmologiste, exactement comme aujourd'hui.",
+        "Non, jamais. L'examen de vue et toute prescription restent la responsabilité de l'opticien-optométriste ou de l'ophtalmologiste, exactement comme aujourd'hui.",
     },
     {
       question: "Ça marche avec mon logiciel de caisse ou de gestion actuel ?",
@@ -95,11 +69,11 @@ const contentFr: SectorContent = {
     {
       question: "Comment ça se passe pour un réseau de plusieurs boutiques ?",
       answer:
-        "Le stock et les données clients sont centralisés au niveau du réseau, mais chaque boutique garde son autonomie de vente et de conseil. Le réassort et les relances sont simplement coordonnés pour que l'information soit la même partout.",
+        "Le stock est centralisé au niveau du réseau, mais chaque boutique garde son autonomie de vente et de conseil. Le réassort est simplement coordonné pour que l'information soit la même partout.",
     },
   ],
   ctaText:
-    "30 minutes pour identifier ce qui vous prend le plus de temps entre le renouvellement client, le suivi fabrication et le stock multi-boutiques, et voir si une automatisation vaut le coup pour votre enseigne.",
+    "30 minutes pour identifier ce qui vous prend le plus de temps entre le suivi des commandes et le stock multi-boutiques, et voir si une automatisation vaut le coup pour votre enseigne.",
   ctaButton: "Réserver mon diagnostic gratuit",
   diagnosticNote: "30 minutes, gratuit, sans engagement.",
   relatedSectorsTitle: "Les autres métiers",
@@ -115,16 +89,11 @@ const contentEn: SectorContent = {
   eyebrow: "Optical stores and multi-store networks",
   h1: "The client who never comes back to renew isn't inevitable",
   intro:
-    "A client fitted two years ago who's never followed up, a ready order nobody flagged, stock that doesn't match from one store to another: these are recurring background tasks with nothing to do with the eye exam or in-store advice. We can automate them — you stay the optician who examines, advises and sells. NBHC is neither an optician-optometrist nor a healthcare professional: we detect, prepare, remind — we never perform the exam or bill on your behalf.",
+    "An order ready that the client was never told about, stock that doesn't match from one store to another: these are recurring background tasks with nothing to do with the eye exam or in-store advice. We can automate them: you stay the optician who examines, advises and sells. NBHC is neither an optician-optometrist nor a healthcare professional: we never perform the exam or bill on your behalf.",
   painTitle: "What quietly costs a store revenue",
   painIntro:
-    "On a base of several thousand fitted clients, these tasks don't happen systematically without a dedicated tool — not for lack of care, for lack of time.",
+    "Across a network of stores, these tasks don't always happen without a dedicated tool: not for lack of care, for lack of time.",
   painPoints: [
-    {
-      title: "Renewal happens by chance, not on schedule",
-      description:
-        "93% of glasses purchases are renewals, but 10% of wearers haven't renewed since 2020 or earlier, and 13% reuse the same prescription as their last purchase (ROF/Galliléo Business Consulting study, Dec. 2025, 3,001 wearers, France). Without automatic detection, that base stays dormant — until a competitor follows up first.",
-    },
     {
       title: "\"Is it ready?\" floods the front desk",
       description:
@@ -135,22 +104,11 @@ const contentEn: SectorContent = {
       description:
         "Without continuous sync, a frame sold in store A still shows available in store B — the client travels for nothing, or restocking happens too late.",
     },
-    {
-      title: "Insurance files pile up in limbo",
-      description:
-        "A supplementary coverage file stuck on a missing document delays payment — manually sorting reasons takes time from an already busy front desk.",
-    },
   ],
   automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We will pick 2-4 automations with you, based on your profile (independent store or multi-site network), never all at once.",
+    "We will pick the useful automations with you, based on your profile (independent store or multi-site network), never all at once.",
   automations: [
-    {
-      code: "W-OPT-01",
-      title: "Detecting and following up clients due for renewal",
-      description:
-        "The client base will be cross-checked against the last purchase or exam date to identify who is due for renewal (glasses, contact lenses), and a personalized follow-up message will be prepared. You or your team will welcome the client in-store for the exam and the sale: the automation will never perform the eye exam or prescribe anything.",
-    },
     {
       code: "W-OPT-02",
       title: "Automatic \"order ready\" notification",
@@ -163,12 +121,6 @@ const contentEn: SectorContent = {
       description:
         "Every sale, in any store of the network, will update a shared stock, with a restock alert once a reference drops below a threshold you define. You will approve each restock order; the automation will never order on your behalf.",
     },
-    {
-      code: "W-OPT-04",
-      title: "Tracking and following up insurance files",
-      description:
-        "Each supplementary coverage file will be tracked, and a follow-up prepared when a document is missing or a delay is unusual. You will approve and send each follow-up; the automation will never transmit anything directly to the insurer.",
-    },
   ],
   geoTitle: "A national offer, built for multi-store networks",
   geoText:
@@ -178,7 +130,7 @@ const contentEn: SectorContent = {
     {
       question: "Does the AI perform the eye exam or prescribe glasses?",
       answer:
-        "No, never. The automation detects who's due for renewal and prepares the follow-up; the eye exam and any prescription stay the responsibility of the optician-optometrist or ophthalmologist, exactly as today.",
+        "No, never. The eye exam and any prescription stay the responsibility of the optician-optometrist or ophthalmologist, exactly as today.",
     },
     {
       question: "Does this work with my current point-of-sale or management software?",
@@ -188,11 +140,11 @@ const contentEn: SectorContent = {
     {
       question: "How does this work for a multi-store network?",
       answer:
-        "Stock and client data are centralized at the network level, but each store keeps its own autonomy for sales and advice. Restocking and follow-ups are simply coordinated so the information matches everywhere.",
+        "Stock is centralized at the network level, but each store keeps its own autonomy for sales and advice. Restocking is simply coordinated so the information matches everywhere.",
     },
   ],
   ctaText:
-    "30 minutes to identify what's taking up the most of your time between client renewal, order tracking and multi-store stock, and see whether automation is worth it for your stores.",
+    "30 minutes to identify what's taking up the most of your time between order tracking and multi-store stock, and see whether automation is worth it for your stores.",
   ctaButton: "Book my free diagnostic",
   diagnosticNote: "30 minutes, free, no commitment.",
   relatedSectorsTitle: "Other trades",
@@ -260,29 +212,6 @@ export default async function Page({
          scene est conservee dans nbhc-broll (scene_secteur_opt_relance.py,
          sceaux fid-sor01 / fid-sor02) avec son depouillement complet dans
          verbatims_sor_gate70.md. Ne pas la re-integrer sans un nouveau gate. */
-      if (a.code === "W-OPT-04") {
-        /* La scene 3D remplace le diagramme AutomationFlow (N-qui-ENONCE,
-           carte du gate 66 — le jumeau le plus fort : mutuelle ≡ assurance,
-           scene 2 du garage ACTEE, transposee avec les LUNETTES en ancre de
-           metier muette). Ancres re-emises (secteur-opt-mutuelle.ancres.
-           json) ; l'etiquette des delais est a x 0,48 pour que son trait ne
-           croise pas les lunettes (bord droit mesure a 0,443 ecran). */
-        return {
-          ...a,
-          customFlow: (
-            <SceneSecteur
-              fichier="secteur-opt-mutuelle"
-              alt={t("mutuelleSceneAlt")}
-              etiquettes={[
-                { texte: t("mutuelleLabelDossier"), x: 0.02, y: 0.3, cx: 0.2313, cy: 0.5386, largeurMax: 0.26 },
-                { texte: t("mutuelleLabelDelais"), x: 0.5, y: 0.2, cx: 0.4299, cy: 0.4576, largeurMax: 0.26 },
-                { texte: t("mutuelleLabelDetecte"), x: 0.48, y: 0.85, cx: 0.5415, cy: 0.6539, sousLeSocle: true, largeurMax: 0.36 },
-                { texte: t("mutuelleLabelRelance"), x: 0.98, y: 0.26, cx: 0.7448, cy: 0.3501, largeurMax: 0.34 },
-              ]}
-            />
-          ),
-        };
-      }
       const kinds = FLOW_KINDS[a.code];
       const msgKey = FLOW_MSG_KEY[a.code];
       if (!kinds || !msgKey) return a;

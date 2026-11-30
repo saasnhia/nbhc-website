@@ -13,8 +13,8 @@ export async function generateMetadata({
     ? "Automatisation IA pour officines de pharmacie | NBHC"
     : "AI automation for pharmacies | NBHC";
   const description = isFr
-    ? "Détection BPM, entretiens pharmaceutiques, ruptures, rejets tiers-payant, préparation qualité : NBHC prépare, vous restez l'acteur qui décide et facture. Diagnostic gratuit 30 min."
-    : "BPM detection, pharmacist consultations, shortage alerts, third-party payer rejections, quality prep: NBHC prepares, you stay the one who decides and bills. Free 30-min diagnostic.";
+    ? "Alertes de rupture d'approvisionnement et préparation d'une inspection qualité : NBHC prépare, vous restez le pharmacien qui décide. Premier échange de 30 minutes, gratuit."
+    : "Supply shortage alerts and quality inspection prep: NBHC prepares, you stay the pharmacist who decides. First 30-minute call, free.";
 
   return {
     title,
@@ -22,12 +22,9 @@ export async function generateMetadata({
     keywords: isFr
       ? [
           "automatisation pharmacie IA",
-          "détection patients éligibles bilan partagé de médication",
-          "automatisation entretien pharmaceutique",
           "alerte rupture stock pharmacie",
-          "automatisation tiers-payant pharmacie",
         ]
-      : ["AI automation pharmacy", "pharmacist medication review automation"],
+      : ["AI automation pharmacy",],
     alternates: localeCanonical(locale, "/automatisation-pharmacie"),
     openGraph: {
       title,

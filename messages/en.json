@@ -519,12 +519,6 @@
       }
     },
     "opticien": {
-      "wopt01": [
-        "Client base cross-checked against last purchase or exam date",
-        "Clients due for renewal identified",
-        "Personalized SMS or email reminder sent",
-        "You welcome the client in-store for the exam and the sale"
-      ],
       "wopt02": [
         "Manufacturing status tracked with the lab",
         "Order detected as ready",
@@ -537,71 +531,24 @@
         "Restock alert generated for the reference in question",
         "You approve each restock order"
       ],
-      "wopt04": [
-        "Supplementary coverage file tracked",
-        "Missing document or unusual delay detected",
-        "Follow-up prepared for the insurer or the client",
-        "You approve and send each follow-up"
-      ],
-      "mutuelleSceneAlt": "A pair of glasses on their stand, a half-open binder, an hourglass, an upright warning triangle in the foreground, and a dotted golden path from the hourglass to a mail box with a glowing golden slot carrying an envelope",
-      "mutuelleLabelDossier": "insurance file tracked",
-      "mutuelleLabelDelais": "documents and deadlines watched",
-      "mutuelleLabelRelance": "the follow-up ready: you approve",
-      "mutuelleLabelDetecte": "missing document or delay detected",
       "commandeSceneAlt": "A parcel with an overhanging lid marked with a golden check, a pair of glasses on their stand, a dotted golden path from the parcel to a mail box with a glowing golden slot carrying an envelope, and a handled bag beside it",
       "commandeLabelPrete": "order ready, detected at the lab",
       "commandeLabelSms": "the SMS goes out at once",
       "commandeLabelRetrait": "the client comes to pick it up"
     },
     "pharmacie": {
-      "wph01": [
-        "Periodic cross-check of patient data against BPM criteria",
-        "List of potentially eligible patients generated",
-        "Invitation draft prepared for chosen patients",
-        "Written patient consent required, you lead the interview and bill"
-      ],
-      "wph04": [
-        "Detection of patients on eligible chronic treatment",
-        "Annual interview due-date reminder prepared",
-        "Pre-filled preparation sheet",
-        "Patient consent required, you lead the interview and bill"
-      ],
       "wph03": [
         "Stock and pending orders tracked",
         "Cross-checked against available shortage information",
         "Alert generated with alternative proposal",
         "Any substitution stays a pharmacist decision you approve"
       ],
-      "wph06": [
-        "Third-party payer rejection returns imported daily",
-        "Automatic classification by likely reason",
-        "Draft contestation letter prepared",
-        "You approve and send each contestation"
-      ],
       "wph05": [
         "Quality document produced (temperature, round, register)",
         "Automatic filing by relevant register",
         "Dashboard of missing documents",
         "You judge whether evidence is sufficient before inspection"
-      ],
-      "docMockup": {
-        "title": "Preparation sheet — pharmacist consultation",
-        "reference": "CONS-2024-0158",
-        "inciTitle": "Treatment concerned",
-        "inciTags": [
-          "Oral anticoagulant (VKA)"
-        ],
-        "allergensTitle": "Due date",
-        "allergensValue": "Annual consultation due within 30 days",
-        "claimsTitle": "Patient consent",
-        "claimsValue": "Written consent required before any billed consultation",
-        "statusLabel": "For you to lead and bill",
-        "validationCaption": "You lead the consultation; billing goes through your own approved software, never NBHC."
-      },
-      "rejetsSceneAlt": "A contestation letter standing on its plinth, reproduced in relief — pharmacy letterhead, addressee, subject, amount at stake in gold, six body lines, and an empty signature frame with two rules to fill in — with the rejection slip that triggered it lying flat at its foot",
-      "rejetsLabelFiche": "the rejection arrives from the pharmacy software",
-      "rejetsLabelCourrier": "the contestation, ready to review",
-      "rejetsLabelSignature": "you sign: nothing goes out without you"
+      ]
     },
     "restaurant": {
       "iaTel": {

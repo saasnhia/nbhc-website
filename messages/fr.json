@@ -519,12 +519,6 @@
       }
     },
     "opticien": {
-      "wopt01": [
-        "Base clients croisée avec la date du dernier achat ou contrôle",
-        "Clients à échéance de renouvellement identifiés",
-        "SMS ou email personnalisé de rappel envoyé",
-        "Vous recevez le client en boutique pour l'examen et la vente"
-      ],
       "wopt02": [
         "Statut de fabrication suivi chez le façonnier",
         "Commande détectée comme prête",
@@ -537,71 +531,24 @@
         "Alerte de réassort générée pour la référence concernée",
         "Vous validez chaque commande de réassort"
       ],
-      "wopt04": [
-        "Dossier de prise en charge complémentaire suivi",
-        "Pièce manquante ou délai anormal détecté",
-        "Relance préparée pour la mutuelle ou le client",
-        "Vous validez et envoyez chaque relance"
-      ],
-      "mutuelleSceneAlt": "Une paire de lunettes posée sur son support, un classeur entrouvert, un sablier, un triangle d'avertissement dressé au premier plan, et un trajet en pointillé doré du sablier vers une boîte d'envoi à fente dorée portant une enveloppe",
-      "mutuelleLabelDossier": "dossier mutuelle suivi",
-      "mutuelleLabelDelais": "pièces et délais surveillés",
-      "mutuelleLabelRelance": "la relance prête : vous validez",
-      "mutuelleLabelDetecte": "pièce manquante ou délai détecté",
       "commandeSceneAlt": "Un paquet au couvercle débordant marqué d'une coche dorée, une paire de lunettes posée sur son support, un trajet en pointillé doré du paquet vers une boîte d'envoi à fente dorée portant une enveloppe, et un sac à anses posé à côté",
       "commandeLabelPrete": "commande prête, détectée chez le façonnier",
       "commandeLabelSms": "le SMS part aussitôt",
       "commandeLabelRetrait": "le client vient la chercher"
     },
     "pharmacie": {
-      "wph01": [
-        "Croisement périodique des données patients avec les critères BPM",
-        "Liste des patients potentiellement éligibles générée",
-        "Brouillon d'invitation préparé pour les patients choisis",
-        "Consentement écrit du patient requis, vous menez l'entretien et facturez"
-      ],
-      "wph04": [
-        "Détection des patients sous traitement chronique éligible",
-        "Rappel d'échéance d'entretien annuel préparé",
-        "Fiche de préparation pré-remplie",
-        "Consentement du patient requis, vous menez l'entretien et facturez"
-      ],
       "wph03": [
         "Suivi du stock et des commandes en cours",
         "Croisement avec les informations de rupture disponibles",
         "Alerte générée avec proposition d'alternative",
         "Toute substitution reste une décision pharmaceutique validée par vous"
       ],
-      "wph06": [
-        "Retours de rejets tiers-payant importés chaque jour",
-        "Classification automatique par motif probable",
-        "Brouillon de courrier de contestation préparé",
-        "Vous validez et envoyez chaque contestation"
-      ],
       "wph05": [
         "Document qualité produit (température, ronde, registre)",
         "Classement automatique par registre concerné",
         "Tableau de bord des documents manquants",
         "Vous jugez la suffisance des preuves avant l'inspection"
-      ],
-      "docMockup": {
-        "title": "Fiche de préparation — entretien pharmaceutique",
-        "reference": "ENT-2024-0158",
-        "inciTitle": "Traitement concerné",
-        "inciTags": [
-          "Anticoagulant oral (AVK)"
-        ],
-        "allergensTitle": "Échéance",
-        "allergensValue": "Entretien annuel dû sous 30 jours",
-        "claimsTitle": "Consentement patient",
-        "claimsValue": "Consentement écrit requis avant tout entretien facturé",
-        "statusLabel": "À mener et facturer par vous",
-        "validationCaption": "Vous menez l'entretien ; la facturation passe par votre propre logiciel agréé, jamais par NBHC."
-      },
-      "rejetsSceneAlt": "Un courrier de contestation dressé sur son socle, reproduit en relief — en-tête de l'officine, destinataire, objet, montant en jeu en doré, six lignes de corps, et un cadre de signature vide portant deux réglures à remplir — avec, posée à plat au pied, la fiche du rejet qui l'a déclenché",
-      "rejetsLabelFiche": "le rejet arrive du logiciel de l'officine",
-      "rejetsLabelCourrier": "la contestation, prête à relire",
-      "rejetsLabelSignature": "vous signez : rien ne part sans vous"
+      ]
     },
     "restaurant": {
       "iaTel": {
