@@ -50,7 +50,7 @@ const contentFr: SectorContent = {
       code: "W-AUTO-01",
       title: "IA téléphonique après 3 sonneries + adaptation de planning",
       description:
-        "Quand personne ne décroche, un assistant vocal prendra le relais : il se présentera au nom de votre garage en disant d'emblée qu'il est un assistant automatique, qualifiera la demande (RDV, devis, urgence), proposera un créneau réel depuis votre planning, et vous transmettra une fiche de rappel priorisée. Chaque prise de RDV restera validée par vous avant confirmation au client.",
+        "Quand personne ne décroche, un assistant vocal prendra le relais : il se présentera au nom de votre garage en disant d'emblée qu'il est un assistant automatique, qualifiera la demande (rendez-vous, devis, urgence), proposera un créneau réel depuis votre planning, et vous transmettra une fiche de rappel priorisée. Chaque prise de rendez-vous restera validée par vous avant confirmation au client.",
     },
     {
       code: "W-AUTO-02",
@@ -85,7 +85,7 @@ const contentFr: SectorContent = {
     {
       question: "L'IA téléphonique va rendre mon garage impersonnel ?",
       answer:
-        "Non — elle prend le relais uniquement quand vous êtes occupé à l'atelier. Elle se présente au nom de votre garage, dit d'emblée qu'elle est un assistant automatique, et vous transmet chaque demande.",
+        "Non : elle prend le relais uniquement quand vous êtes occupé à l'atelier. Elle se présente au nom de votre garage, dit d'emblée qu'elle est un assistant automatique, et vous transmet chaque demande.",
     },
     {
       question: "Ça marche avec mon logiciel de gestion garage actuel ?",
@@ -106,7 +106,7 @@ const contentFr: SectorContent = {
   relatedSectors: [
     { label: "Salles de sport & instituts bien-être", href: "/fr/automatisation-salle-de-sport" },
     { label: "Associations sportives (loi 1901)", href: "/fr/automatisation-association-sportive" },
-    { label: "Artisans et BTP", href: "/fr/automatisation-artisan-btp" },
+    { label: "Artisans du bâtiment", href: "/fr/automatisation-artisan-btp" },
   ],
   backLabel: "Retour",
 };
@@ -179,7 +179,7 @@ const contentEn: SectorContent = {
     {
       question: "Will the AI phone agent make my garage feel impersonal?",
       answer:
-        "No — it only takes over when you're busy in the shop. It introduces itself on behalf of your garage, says from the start that it is an automated assistant, and passes every request on to you.",
+        "No: it only takes over when you're busy in the shop. It introduces itself on behalf of your garage, says from the start that it is an automated assistant, and passes every request on to you.",
     },
     {
       question: "Does it work with my current garage management software?",

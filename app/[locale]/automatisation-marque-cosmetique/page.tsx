@@ -21,18 +21,18 @@ const contentFr: SectorContent = {
   eyebrow: "Marques de cosmétique et de parfumerie",
   h1: "Le dossier réglementaire qui traîne, ce n'est plus un lancement qui attend",
   intro:
-    "Préparer un dossier CPNP à chaque nouvelle référence, garder le stock synchronisé entre boutiques et e-shop, suivre les avis sur plusieurs plateformes, gérer les échantillons envoyés aux créateurs de contenu : ce sont des tâches opérationnelles répétitives, qui n'ont rien à voir avec la création ou la stratégie de marque. On peut les automatiser — vous restez la marque qui décide, valide et déclare. On détectera, on préparera, on proposera ; on ne déclarera ni ne facturera jamais à votre place.",
+    "Préparer un dossier CPNP (portail européen de notification des cosmétiques) à chaque nouvelle référence, garder le stock synchronisé entre boutiques et e-shop, suivre les avis sur plusieurs plateformes, gérer les échantillons envoyés aux créateurs de contenu : ce sont des tâches opérationnelles répétitives, qui n'ont rien à voir avec la création ou la stratégie de marque. On peut les automatiser : vous restez la marque qui décide, valide et déclare. On détectera, on préparera, on proposera ; on ne déclarera ni ne facturera jamais à votre place.",
   painTitle: "Ce qui ralentit une marque entre deux lancements",
   painIntro:
-    "Sur une marque qui gère plusieurs canaux (boutiques, e-shop, revendeurs), ces tâches ne se font pas systématiquement sans un outil dédié — pas par manque de rigueur, par manque de temps.",
+    "Sur une marque qui gère plusieurs canaux (boutiques, e-shop, revendeurs), ces tâches ne se font pas systématiquement sans un outil dédié : pas par manque de rigueur, par manque de temps.",
   painPoints: [
     {
       title: "Le dossier réglementaire se prépare dans l'urgence à chaque référence",
-      description: "Sans processus dédié, la préparation du dossier CPNP/DIP (formule INCI, allergènes, allégations) ralentit chaque nouveau lancement.",
+      description: "Sans processus dédié, la préparation du dossier CPNP et du DIP (dossier d'information produit), avec la formule INCI (nomenclature des ingrédients), les allergènes et les allégations, ralentit chaque nouveau lancement.",
     },
     {
       title: "Le stock se désynchronise entre les canaux",
-      description: "Sans mise à jour continue, une vente en boutique n'est pas toujours répercutée sur l'e-shop — rupture en ligne malgré du stock ailleurs, ou l'inverse.",
+      description: "Sans mise à jour continue, une vente en boutique n'est pas toujours répercutée sur l'e-shop : rupture en ligne malgré du stock ailleurs, ou l'inverse.",
     },
     {
       title: "Les avis se dispersent sur plusieurs plateformes",
@@ -45,7 +45,7 @@ const contentFr: SectorContent = {
   ],
   automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisira avec vous 3 à 5 automatisations selon votre profil (marque mono-canal ou multi-canal, avec ou sans réseau de revendeurs), jamais l'ensemble d'un coup. Cette page est générique : elle ne repose sur aucune référence client nominative.",
+    "On choisira avec vous 3 à 5 automatisations selon votre profil (marque mono-canal ou multi-canal, avec ou sans réseau de revendeurs), une à une plutôt que toutes ensemble. Cette page est générique : elle ne repose sur aucune référence client nominative.",
   automations: [
     {
       code: "W-LUXE-01",
@@ -94,12 +94,12 @@ const contentFr: SectorContent = {
         "Non. Elle détecte qu'un seuil de stock est atteint et prépare la commande de réassort ; c'est vous qui validez et déclenchez chaque commande.",
     },
     {
-      question: "Ça marche avec mon outil de gestion de stock ou mon CMS e-commerce actuel ?",
-      answer: "On se connecte aux outils que vous utilisez déjà quand c'est possible — l'objectif est de compléter votre organisation, pas de vous en faire changer.",
+      question: "Ça marche avec mon outil de gestion de stock ou mon outil de gestion de site e-commerce (CMS) actuel ?",
+      answer: "On se connecte aux outils que vous utilisez déjà quand c'est possible  : vos outils restent les vôtres, l'automatisation s'y ajoute.",
     },
   ],
   ctaText:
-    "30 minutes pour identifier ce qui vous prend le plus de temps entre la conformité réglementaire, la synchronisation du stock et le suivi des revendeurs, et voir si une automatisation vaut le coup pour votre marque.",
+    "30 minutes pour identifier ce qui vous prend le plus de temps entre la conformité réglementaire, la synchronisation du stock et le suivi des revendeurs, et voir ce qu'une automatisation changerait pour votre marque.",
   ctaButton: "Réserver mon diagnostic gratuit",
   diagnosticNote: "30 minutes, gratuit, sans engagement.",
   relatedSectorsTitle: "Les autres métiers",
@@ -115,18 +115,18 @@ const contentEn: SectorContent = {
   eyebrow: "Cosmetics and fragrance brands",
   h1: "A lagging regulatory file shouldn't mean a launch left waiting",
   intro:
-    "Preparing a CPNP file for every new reference, keeping stock in sync between stores and your e-shop, tracking reviews across platforms, managing samples sent to content creators: these are repetitive operational tasks that have nothing to do with creating or steering the brand. We can automate them — you stay the brand that decides, validates and files. We will detect, prepare and propose; we will never file or bill on your behalf.",
+    "Preparing a CPNP (EU cosmetic products notification portal) file for every new reference, keeping stock in sync between stores and your e-shop, tracking reviews across platforms, managing samples sent to content creators: these are repetitive operational tasks that have nothing to do with creating or steering the brand. We can automate them: you stay the brand that decides, validates and files. We will detect, prepare and propose; we will never file or bill on your behalf.",
   painTitle: "What slows a brand down between two launches",
   painIntro:
-    "For a brand running several channels (stores, e-shop, resellers), these tasks don't happen systematically without a dedicated tool — not for lack of rigor, for lack of time.",
+    "For a brand running several channels (stores, e-shop, resellers), these tasks don't happen systematically without a dedicated tool: not for lack of rigor, for lack of time.",
   painPoints: [
     {
       title: "The regulatory file gets prepared under pressure for every reference",
-      description: "Without a dedicated process, preparing the CPNP/PIF file (INCI formula, allergens, claims) slows down every new launch.",
+      description: "Without a dedicated process, preparing the CPNP file and the PIF (product information file), with the INCI (ingredient nomenclature) formula, allergens and claims, slows down every new launch.",
     },
     {
       title: "Stock drifts out of sync across channels",
-      description: "Without continuous updates, an in-store sale isn't always reflected on the e-shop — an online shortage despite stock elsewhere, or the reverse.",
+      description: "Without continuous updates, an in-store sale isn't always reflected on the e-shop: an online shortage despite stock elsewhere, or the reverse.",
     },
     {
       title: "Reviews scatter across several platforms",
@@ -139,7 +139,7 @@ const contentEn: SectorContent = {
   ],
   automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We will pick 3-5 automations with you, based on your profile (single-channel or multi-channel brand, with or without a reseller network), never all at once. This page is generic: it relies on no named client reference.",
+    "We will pick 3-5 automations with you, based on your profile (single-channel or multi-channel brand, with or without a reseller network), one at a time rather than all together. This page is generic: it relies on no named client reference.",
   automations: [
     {
       code: "W-LUXE-01",
@@ -187,12 +187,12 @@ const contentEn: SectorContent = {
       answer: "No. It detects that a stock threshold has been reached and prepares the restock order; you approve and trigger every order.",
     },
     {
-      question: "Does this work with my current stock management tool or e-commerce CMS?",
-      answer: "We connect to the tools you already use when possible — the goal is to complete your setup, not make you switch.",
+      question: "Does this work with my current stock management tool or e-commerce content management system (CMS)?",
+      answer: "We connect to the tools you already use when possible: your tools stay yours, the automation adds to them.",
     },
   ],
   ctaText:
-    "30 minutes to identify what's taking up the most of your time between regulatory compliance, stock sync and reseller tracking, and see whether automation is worth it for your brand.",
+    "30 minutes to identify what's taking up the most of your time between regulatory compliance, stock sync and reseller tracking, and see what automation would change for your brand.",
   ctaButton: "Book my free diagnostic",
   diagnosticNote: "30 minutes, free, no commitment.",
   relatedSectorsTitle: "Other trades",

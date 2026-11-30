@@ -21,7 +21,7 @@ const contentFr: SectorContent = {
     "Une commande prête dont le client n'a pas été prévenu, un stock qui ne dit pas la même chose d'une boutique à l'autre : ce sont des tâches de fond, répétitives, qui n'ont rien à voir avec l'examen de vue ou le conseil en magasin. On peut les automatiser : vous restez l'opticien qui examine, conseille et vend. NBHC n'est ni opticien-optométriste ni professionnel de santé : jamais on ne réalise l'examen ni ne facture à votre place.",
   painTitle: "Ce qui fait fuir du chiffre d'affaires sans que personne ne le voie",
   painIntro:
-    "Sur un réseau de boutiques, ces tâches ne se font pas toujours sans un outil dédié : pas par manque de sérieux, par manque de temps.",
+    "Sur un réseau de boutiques, ces tâches ne se font pas toujours sans un outil dédié : le temps manque, pas le sérieux.",
   painPoints: [
     {
       title: "Le \"c'est prêt ?\" sature l'accueil",
@@ -31,12 +31,12 @@ const contentFr: SectorContent = {
     {
       title: "Le stock ne dit pas la même chose d'une boutique à l'autre",
       description:
-        "Sans synchronisation continue, une monture vendue en boutique A reste affichée disponible en boutique B — le client se déplace pour rien, ou le réassort part trop tard.",
+        "Sans synchronisation continue, une monture vendue en boutique A reste affichée disponible en boutique B : le client se déplace pour rien, ou le réassort part trop tard.",
     },
   ],
   automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisira avec vous les automatisations utiles selon votre profil (boutique indépendante ou réseau multi-sites), jamais l'ensemble d'un coup.",
+    "On choisira avec vous les automatisations utiles selon votre profil (boutique indépendante ou réseau multi-sites), en commençant par une seule.",
   automations: [
     {
       code: "W-OPT-02",
@@ -53,7 +53,7 @@ const contentFr: SectorContent = {
   ],
   geoTitle: "Une offre nationale, pensée pour les réseaux multi-boutiques",
   geoText:
-    "L'offre s'adresse à tout magasin d'optique en France, qu'il soit indépendant ou intégré à un réseau de plusieurs boutiques — la synchronisation de stock et la relance client prennent tout leur sens à partir de 2 points de vente. Le diagnostic de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps.",
+    "L'offre s'adresse à tout magasin d'optique en France, qu'il soit indépendant ou intégré à un réseau de plusieurs boutiques : la synchronisation de stock et la relance client prennent tout leur sens à partir de 2 points de vente. Le diagnostic de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps.",
   faqTitle: "Questions fréquentes",
   faq: [
     {
@@ -64,7 +64,7 @@ const contentFr: SectorContent = {
     {
       question: "Ça marche avec mon logiciel de caisse ou de gestion actuel ?",
       answer:
-        "On se connecte au logiciel métier que vous utilisez déjà quand c'est possible — l'objectif est de compléter votre organisation, pas de vous en faire changer.",
+        "On se connecte au logiciel métier que vous utilisez déjà quand c'est possible  : votre logiciel reste au centre, l'automatisation travaille à côté.",
     },
     {
       question: "Comment ça se passe pour un réseau de plusieurs boutiques ?",
@@ -73,7 +73,7 @@ const contentFr: SectorContent = {
     },
   ],
   ctaText:
-    "30 minutes pour identifier ce qui vous prend le plus de temps entre le suivi des commandes et le stock multi-boutiques, et voir si une automatisation vaut le coup pour votre enseigne.",
+    "30 minutes pour identifier ce qui vous prend le plus de temps entre le suivi des commandes et le stock multi-boutiques, et savoir si une automatisation vous ferait gagner du temps.",
   ctaButton: "Réserver mon diagnostic gratuit",
   diagnosticNote: "30 minutes, gratuit, sans engagement.",
   relatedSectorsTitle: "Les autres métiers",
@@ -92,7 +92,7 @@ const contentEn: SectorContent = {
     "An order ready that the client was never told about, stock that doesn't match from one store to another: these are recurring background tasks with nothing to do with the eye exam or in-store advice. We can automate them: you stay the optician who examines, advises and sells. NBHC is neither an optician-optometrist nor a healthcare professional: we never perform the exam or bill on your behalf.",
   painTitle: "What quietly costs a store revenue",
   painIntro:
-    "Across a network of stores, these tasks don't always happen without a dedicated tool: not for lack of care, for lack of time.",
+    "Across a network of stores, these tasks don't always happen without a dedicated tool: time runs short, not care.",
   painPoints: [
     {
       title: "\"Is it ready?\" floods the front desk",
@@ -102,12 +102,12 @@ const contentEn: SectorContent = {
     {
       title: "Stock doesn't match from one store to another",
       description:
-        "Without continuous sync, a frame sold in store A still shows available in store B — the client travels for nothing, or restocking happens too late.",
+        "Without continuous sync, a frame sold in store A still shows available in store B: the client travels for nothing, or restocking happens too late.",
     },
   ],
   automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We will pick the useful automations with you, based on your profile (independent store or multi-site network), never all at once.",
+    "We will pick the useful automations with you, based on your profile (independent store or multi-site network), starting with just one.",
   automations: [
     {
       code: "W-OPT-02",
@@ -124,7 +124,7 @@ const contentEn: SectorContent = {
   ],
   geoTitle: "A national offer, built for multi-store networks",
   geoText:
-    "The offer is open to any optical store in France, independent or part of a multi-store network — stock sync and client follow-up matter most from 2 locations on. The 30-minute diagnostic identifies the specific tasks costing you the most time.",
+    "The offer is open to any optical store in France, independent or part of a multi-store network: stock sync and client follow-up matter most from 2 locations on. The 30-minute diagnostic identifies the specific tasks costing you the most time.",
   faqTitle: "Frequently asked questions",
   faq: [
     {
@@ -135,7 +135,7 @@ const contentEn: SectorContent = {
     {
       question: "Does this work with my current point-of-sale or management software?",
       answer:
-        "We connect to the software you already use when possible — the goal is to complete your setup, not make you switch.",
+        "We connect to the software you already use when possible: your software stays at the center, the automation works alongside it.",
     },
     {
       question: "How does this work for a multi-store network?",
@@ -144,7 +144,7 @@ const contentEn: SectorContent = {
     },
   ],
   ctaText:
-    "30 minutes to identify what's taking up the most of your time between order tracking and multi-store stock, and see whether automation is worth it for your stores.",
+    "30 minutes to identify what's taking up the most of your time between order tracking and multi-store stock, and find out whether automation would save you time.",
   ctaButton: "Book my free diagnostic",
   diagnosticNote: "30 minutes, free, no commitment.",
   relatedSectorsTitle: "Other trades",

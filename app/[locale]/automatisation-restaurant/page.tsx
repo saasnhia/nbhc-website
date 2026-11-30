@@ -20,15 +20,15 @@ const contentFr: SectorContent = {
   eyebrow: "Restaurants",
   h1: "Le téléphone qui sonne pendant le coup de feu ne doit plus être un client perdu",
   intro:
-    "Décrocher pendant le service, relancer les no-show, répondre aux avis, recontacter la base clients par WhatsApp : ce sont des tâches qui se font quand la salle a le temps — c'est-à-dire rarement. On peut les automatiser — vous restez le restaurateur qui décide, valide et sert. On détectera, on préparera, on proposera ; c'est vous qui fixerez les règles et garderez la main.",
+    "Décrocher pendant le service, relancer les no-show, répondre aux avis, recontacter la base clients par WhatsApp : ce sont des tâches qui se font quand la salle a le temps, c'est-à-dire rarement. On peut les automatiser : vous restez le restaurateur qui décide, valide et sert. On détectera, on préparera, on proposera ; c'est vous qui fixerez les règles et garderez la main.",
   painTitle: "Ce qui se perd entre deux services",
   painIntro:
-    "Sur un restaurant qui tourne à plein régime, ces tâches ne se font pas systématiquement — pas par manque de volonté, par manque de mains disponibles au bon moment.",
+    "Sur un restaurant qui tourne à plein régime, ces tâches ne se font pas systématiquement : les mains manquent au bon moment, pas la volonté.",
   painPoints: [
     {
       title: "Un appel raté en plein coup de feu, c'est une réservation perdue",
       description:
-        "Sans personne pour décrocher pendant le service, l'appel tombe dans le vide — le client essaie ailleurs.",
+        "Sans personne pour décrocher pendant le service, l'appel tombe dans le vide : le client essaie ailleurs.",
     },
     {
       title: "La relation client se fait au feeling, pas au canal structuré",
@@ -38,17 +38,17 @@ const contentFr: SectorContent = {
     {
       title: "Un no-show découvert au moment du service coûte une table",
       description:
-        "Sans rappel automatique avant le service, la table reste bloquée pour un client qui ne vient pas — et personne d'autre n'a pu la réserver.",
+        "Sans rappel automatique avant le service, la table reste bloquée pour un client qui ne vient pas, et personne d'autre n'a pu la réserver.",
     },
     {
       title: "Les avis s'accumulent sans réponse",
       description:
-        "Sans suivi dédié, un avis négatif reste sans réponse plusieurs jours — et un avis positif aussi.",
+        "Sans suivi dédié, un avis négatif reste sans réponse plusieurs jours, et un avis positif aussi.",
     },
   ],
   automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisira avec vous 3 à 5 automatisations selon votre profil (un seul point de vente ou plusieurs, avec ou sans service de réservation en ligne), jamais l'ensemble d'un coup.",
+    "On choisira avec vous 3 à 5 automatisations selon votre profil (un seul point de vente ou plusieurs, avec ou sans service de réservation en ligne), progressivement.",
   automations: [
     {
       code: "W-REST-01",
@@ -89,21 +89,21 @@ const contentFr: SectorContent = {
     {
       question: "Est-ce que l'IA téléphonique remplace complètement l'accueil ?",
       answer:
-        "Non. Elle prend le relais quand personne ne peut décrocher — pendant le coup de feu ou en dehors des horaires. Vous gardez la main sur le planning à tout moment et pouvez reprendre l'appel si besoin.",
+        "Non. Elle prend le relais quand personne ne peut décrocher : pendant le coup de feu ou en dehors des horaires. Vous gardez la main sur le planning à tout moment et pouvez reprendre l'appel si besoin.",
     },
     {
       question: "Est-ce que je peux envoyer des messages WhatsApp à toute ma base sans accord préalable ?",
       answer:
-        "Non — l'API WhatsApp Business impose un accord préalable (opt-in) du client pour les campagnes. On respecte cette règle strictement ; l'automatisation ne contourne jamais cette exigence.",
+        "Non : l'API WhatsApp Business impose un accord préalable (opt-in) du client pour les campagnes. On respecte cette règle strictement ; l'automatisation ne contourne jamais cette exigence.",
     },
     {
       question: "Ça marche avec mon système de réservation actuel ?",
       answer:
-        "On se connecte à l'outil que vous utilisez déjà quand c'est possible — l'objectif est de compléter votre organisation, pas de vous en faire changer.",
+        "On se connecte à l'outil que vous utilisez déjà quand c'est possible  : votre outil de réservation reste le vôtre, on s'y branche.",
     },
   ],
   ctaText:
-    "30 minutes pour identifier ce qui vous prend le plus de temps entre les appels ratés, les no-show et la relation client, et voir si une automatisation vaut le coup pour votre restaurant.",
+    "30 minutes pour identifier ce qui vous prend le plus de temps entre les appels ratés, les no-show et la relation client, et voir ce qu'une automatisation vous retirerait pendant le service.",
   ctaButton: "Réserver mon diagnostic gratuit",
   diagnosticNote: "30 minutes, gratuit, sans engagement.",
   relatedSectorsTitle: "Les autres métiers",
@@ -119,14 +119,14 @@ const contentEn: SectorContent = {
   eyebrow: "Restaurants",
   h1: "A phone ringing during the rush shouldn't mean a lost customer",
   intro:
-    "Answering during service, following up no-shows, replying to reviews, reaching out to your customer base on WhatsApp: these are tasks that get done when the floor has time — which is rarely. We can automate them — you stay the restaurant owner who decides, approves and serves. We will detect, prepare and propose; you will set the rules and keep control.",
+    "Answering during service, following up no-shows, replying to reviews, reaching out to your customer base on WhatsApp: these are tasks that get done when the floor has time, which is rarely. We can automate them: you stay the restaurant owner who decides, approves and serves. We will detect, prepare and propose; you will set the rules and keep control.",
   painTitle: "What gets lost between two services",
   painIntro:
-    "In a restaurant running at full capacity, these tasks don't happen systematically — not for lack of will, for lack of free hands at the right moment.",
+    "In a restaurant running at full capacity, these tasks don't happen systematically: hands run short at the right moment, not will.",
   painPoints: [
     {
       title: "A missed call during the rush is a lost booking",
-      description: "With no one free to answer during service, the call goes unanswered — the customer tries elsewhere.",
+      description: "With no one free to answer during service, the call goes unanswered: the customer tries elsewhere.",
     },
     {
       title: "Customer relations run on feeling, not a structured channel",
@@ -136,16 +136,16 @@ const contentEn: SectorContent = {
     {
       title: "A no-show discovered at service time costs a table",
       description:
-        "Without an automatic reminder before service, the table stays blocked for a customer who doesn't show — and no one else could book it.",
+        "Without an automatic reminder before service, the table stays blocked for a customer who doesn't show, and no one else could book it.",
     },
     {
       title: "Reviews pile up unanswered",
-      description: "Without dedicated follow-up, a negative review goes unanswered for days — and so does a positive one.",
+      description: "Without dedicated follow-up, a negative review goes unanswered for days, and so does a positive one.",
     },
   ],
   automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We will pick 3-5 automations with you, based on your profile (a single location or several, with or without an online booking tool), never all at once.",
+    "We will pick 3-5 automations with you, based on your profile (a single location or several, with or without an online booking tool), step by step.",
   automations: [
     {
       code: "W-REST-01",
@@ -186,20 +186,20 @@ const contentEn: SectorContent = {
     {
       question: "Does the AI phone assistant fully replace answering the phone?",
       answer:
-        "No. It steps in when no one can pick up — during the rush or outside opening hours. You keep control of the schedule at all times and can take over the call if needed.",
+        "No. It steps in when no one can pick up: during the rush or outside opening hours. You keep control of the schedule at all times and can take over the call if needed.",
     },
     {
       question: "Can I message my whole customer base on WhatsApp without prior consent?",
       answer:
-        "No — the WhatsApp Business API requires the customer's prior consent (opt-in) for campaigns. We follow that rule strictly; the automation never bypasses this requirement.",
+        "No: the WhatsApp Business API requires the customer's prior consent (opt-in) for campaigns. We follow that rule strictly; the automation never bypasses this requirement.",
     },
     {
       question: "Does this work with my current booking system?",
-      answer: "We connect to the tool you already use when possible — the goal is to complete your setup, not make you switch.",
+      answer: "We connect to the tool you already use when possible: your booking tool stays yours, we plug into it.",
     },
   ],
   ctaText:
-    "30 minutes to identify what's taking up the most of your time between missed calls, no-shows and customer relations, and see whether automation is worth it for your restaurant.",
+    "30 minutes to identify what's taking up the most of your time between missed calls, no-shows and customer relations, and see what automation would take off your plate during service.",
   ctaButton: "Book my free diagnostic",
   diagnosticNote: "30 minutes, free, no commitment.",
   relatedSectorsTitle: "Other trades",

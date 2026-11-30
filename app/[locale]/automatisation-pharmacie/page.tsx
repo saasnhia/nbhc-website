@@ -20,12 +20,12 @@ const contentFr: SectorContent = {
     "Anticiper une rupture d'approvisionnement, préparer une inspection qualité : ce sont des tâches de fond, répétitives, qui n'ont rien à voir avec le conseil au comptoir. On peut les automatiser : vous restez le pharmacien qui décide. NBHC n'est ni professionnel de santé ni éditeur de logiciel agréé par l'Assurance Maladie : on prépare et on alerte, jamais on ne soumet ni ne facture à votre place.",
   painTitle: "Ce qui pèse sur le back-office d'une officine",
   painIntro:
-    "Ces tâches ne se font pas toujours sans un outil dédié : pas par manque de compétence, par manque de temps.",
+    "Ces tâches ne se font pas toujours sans un outil dédié : c'est le temps qui manque, pas la compétence.",
   painPoints: [
     {
       title: "Une rupture découverte au comptoir, c'est un patient qui hésite à revenir",
       description:
-        "Sans anticipation, le patient découvre l'absence de son traitement sur place — une occasion de proposer une alternative en amont qui se perd.",
+        "Sans anticipation, le patient découvre l'absence de son traitement sur place : une occasion de proposer une alternative en amont qui se perd.",
     },
     {
       title: "La préparation d'une inspection qualité se fait dans l'urgence",
@@ -35,7 +35,7 @@ const contentFr: SectorContent = {
   ],
   automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisira avec vous les automatisations utiles selon votre profil (titulaire seul, plusieurs pharmaciens, groupement), jamais l'ensemble d'un coup.",
+    "On choisira avec vous les automatisations utiles selon votre profil (titulaire seul, plusieurs pharmaciens, groupement), pas toutes à la fois.",
   automations: [
     {
       code: "W-PH-03",
@@ -47,7 +47,7 @@ const contentFr: SectorContent = {
       code: "W-PH-05",
       title: "Centralisation des preuves qualité pour une inspection",
       description:
-        "Les documents de traçabilité déjà produits (relevés de température, rondes qualité, registres) seront centralisés dans un classement consultable avant une inspection ARS ou Ordre. Cette automatisation aidera à documenter ; elle ne certifie rien : c'est vous qui jugez de la suffisance des preuves.",
+        "Les documents de traçabilité déjà produits (relevés de température, rondes qualité, registres) seront centralisés dans un classement consultable avant une inspection de l'agence régionale de santé (ARS) ou de l'Ordre. Cette automatisation aidera à documenter ; elle ne certifie rien : c'est vous qui jugez de la suffisance des preuves.",
     },
   ],
   geoTitle: "Partout en France",
@@ -62,7 +62,7 @@ const contentFr: SectorContent = {
     },
   ],
   ctaText:
-    "30 minutes pour identifier ce qui vous prend le plus de temps entre les ruptures et la préparation qualité, et voir si une automatisation vaut le coup pour votre officine.",
+    "30 minutes pour identifier ce qui vous prend le plus de temps entre les ruptures et la préparation qualité, et voir si une automatisation se justifie pour votre officine.",
   ctaButton: "Réserver mon diagnostic gratuit",
   diagnosticNote: "30 minutes, gratuit, sans engagement.",
   relatedSectorsTitle: "Les autres métiers",
@@ -81,12 +81,12 @@ const contentEn: SectorContent = {
     "Anticipating a supply shortage, preparing a quality inspection: these are recurring background tasks with nothing to do with counter advice. We can automate them: you stay the pharmacist who decides. NBHC is neither a healthcare professional nor a software vendor approved by the French health insurance: we prepare and alert, we never submit or bill on your behalf.",
   painTitle: "What weighs on a pharmacy's back office",
   painIntro:
-    "These tasks don't always happen without a dedicated tool: not for lack of skill, for lack of time.",
+    "These tasks don't always happen without a dedicated tool: it's time that's missing, not skill.",
   painPoints: [
     {
       title: "A shortage discovered at the counter is a patient who hesitates to come back",
       description:
-        "Without anticipation, the patient discovers their treatment is unavailable on the spot — a missed opportunity to propose an alternative in advance.",
+        "Without anticipation, the patient discovers their treatment is unavailable on the spot: a missed opportunity to propose an alternative in advance.",
     },
     {
       title: "Quality inspection prep happens under pressure",
@@ -96,7 +96,7 @@ const contentEn: SectorContent = {
   ],
   automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We will pick the useful automations with you, based on your profile (single pharmacist, several pharmacists, group), never all at once.",
+    "We will pick the useful automations with you, based on your profile (single pharmacist, several pharmacists, group), not all at the same time.",
   automations: [
     {
       code: "W-PH-03",
@@ -108,7 +108,7 @@ const contentEn: SectorContent = {
       code: "W-PH-05",
       title: "Centralizing quality evidence for an inspection",
       description:
-        "Already-produced traceability documents (temperature logs, quality rounds, registers) will be centralized into a filing system you can consult before an ARS or Order inspection. This automation will help document; it certifies nothing: you judge whether the evidence is sufficient.",
+        "Already-produced traceability documents (temperature logs, quality rounds, registers) will be centralized into a filing system you can consult before an inspection by the regional health agency (ARS) or the Order. This automation will help document; it certifies nothing: you judge whether the evidence is sufficient.",
     },
   ],
   geoTitle: "Anywhere in France",
@@ -123,7 +123,7 @@ const contentEn: SectorContent = {
     },
   ],
   ctaText:
-    "30 minutes to identify what's taking up the most of your time between shortages and quality preparation, and see whether automation is worth it for your pharmacy.",
+    "30 minutes to identify what's taking up the most of your time between shortages and quality preparation, and see whether automation makes sense for your pharmacy.",
   ctaButton: "Book my free diagnostic",
   diagnosticNote: "30 minutes, free, no commitment.",
   relatedSectorsTitle: "Other trades",

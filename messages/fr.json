@@ -227,7 +227,7 @@
         "validateButtonLabel": "Valider le renouvellement",
         "validateCaption": "Vous validez chaque offre proposée avant l'envoi."
       },
-      "rappelsSceneAlt": "Un haltère, une horloge, et deux trajets en pointillé doré qui partent de l'horloge : l'un vers une boîte d'envoi à fente dorée portant une enveloppe, l'autre vers une file de trois fiches d'inscrits au premier plan — la première porte une coche dorée, la place est reprise",
+      "rappelsSceneAlt": "Un haltère, une horloge, et deux trajets en pointillé doré qui partent de l'horloge : l'un vers une boîte d'envoi à fente dorée portant une enveloppe, l'autre vers une file de trois fiches d'inscrits au premier plan, la première porte une coche dorée, la place est reprise",
       "rappelsLabelCours": "cours réservé : rappel la veille",
       "rappelsLabelRappel": "le rappel part seul",
       "rappelsLabelListe": "la place se replace"
@@ -283,7 +283,7 @@
         "allergensTitle": "Pièce manquante",
         "allergensValue": "Certificat médical",
         "claimsTitle": "Statut",
-        "claimsValue": "Dossier incomplet — relance automatique envoyée",
+        "claimsValue": "Dossier incomplet : relance automatique envoyée",
         "statusLabel": "À valider par le bureau",
         "validationCaption": "Le bureau valide chaque dossier complet avant la reprise d'activité."
       }
@@ -291,7 +291,7 @@
     "garage": {
       "w0101": [
         "Appel non décroché (atelier occupé)",
-        "L'IA qualifie la demande (RDV, devis, urgence)",
+        "L'IA qualifie la demande (rendez-vous, devis, urgence)",
         "Créneau proposé depuis le planning réel",
         "Validée par vous avant confirmation au client"
       ],
@@ -328,7 +328,7 @@
         "callerNumber": "06 XX XX XX XX",
         "processingLabel": "L'IA vérifie le planning de l'atelier…",
         "cardAvailable": {
-          "statusLabel": "RDV confirmé",
+          "statusLabel": "rendez-vous confirmé",
           "fields": [
             {
               "label": "Nom",
@@ -361,7 +361,7 @@
             }
           ]
         },
-        "validationLabel": "Chaque RDV reste validé par vous avant confirmation au client"
+        "validationLabel": "Chaque rendez-vous reste validé par vous avant confirmation au client"
       },
       "rappelChat": {
         "contactName": "M. Petit",
@@ -426,7 +426,7 @@
         "validationCaption": "Vous ajustez et validez chaque devis avant envoi au client."
       },
       "relanceChat": {
-        "contactName": "Client — devis n°0342",
+        "contactName": "Client : devis n°0342",
         "contactSubtitle": "Devis envoyé, sans réponse",
         "bubbles": [
           {
@@ -447,7 +447,7 @@
         "validateButtonLabel": "Valider le modèle de relance",
         "validateCaption": "Vous validez le modèle une fois, les relances partent ensuite seules."
       },
-      "devisSceneAlt": "Un devis dressé sur son socle, reproduit en relief — en-tête de l'entreprise, objet du chantier, un bloc encadré de réserves placé AVANT le tableau, six lignes chiffrées et leurs totaux dont le TTC en doré, un encart de mentions légales, et un cadre de signature vide portant deux réglures à remplir — avec un casque de chantier posé à côté",
+      "devisSceneAlt": "Un devis dressé sur son socle, reproduit en relief : en-tête de l'entreprise, objet du chantier, un bloc encadré de réserves placé AVANT le tableau, six lignes chiffrées et leurs totaux dont le TTC en doré, un encart de mentions légales, et un cadre de signature vide portant deux réglures à remplir : avec un casque de chantier posé à côté",
       "devisLabelHypotheses": "l'automatisation rédige, réserves comprises",
       "devisLabelTotal": "un total proposé, pas un prix",
       "devisLabelSignature": "vous ajustez, puis vous signez",
@@ -472,7 +472,7 @@
         "Document signé archivé automatiquement (durée légale 6 ans)"
       ],
       "w0104": [
-        "Inscription confirmée (directe, OPCO ou CPF)",
+        "Inscription confirmée (directe, OPCO ou compte personnel de formation)",
         "Convocation générée avec mentions obligatoires et documents joints",
         "Envoi automatique au moins 2 semaines avant la session",
         "Modèle validé par vous ; alerte si session modifiée en urgence"
@@ -496,26 +496,26 @@
         "title": "Indicateurs Qualiopi",
         "items": [
           {
-            "label": "Indicateur 1 — Information des publics",
+            "label": "Indicateur 1 : Information des publics",
             "status": "ok"
           },
           {
-            "label": "Indicateur 8 — Adaptation pédagogique",
+            "label": "Indicateur 8 : Adaptation pédagogique",
             "status": "ok"
           },
           {
-            "label": "Indicateur 22 — Suivi post-formation",
+            "label": "Indicateur 22 : Suivi post-formation",
             "status": "missing",
             "note": "Questionnaire à 3 mois manquant"
           },
           {
-            "label": "Indicateur 30 — Traitement des réclamations",
+            "label": "Indicateur 30 : Traitement des réclamations",
             "status": "ok"
           }
         ],
         "okLabel": "Complet",
         "missingLabel": "Incomplet",
-        "validationLabel": "Vous jugez la suffisance des preuves avant l'audit — cet outil aide à documenter, il n'audite pas."
+        "validationLabel": "Vous jugez la suffisance des preuves avant l'audit : cet outil aide à documenter, il n'audite pas."
       }
     },
     "opticien": {
@@ -651,7 +651,7 @@
       "iaTel": {
         "trigger": "Appel entrant pendant une prestation",
         "process": "L'IA décroche et vérifie l'agenda",
-        "branchA": "Créneau disponible → RDV pris et confirmé",
+        "branchA": "Créneau disponible → rendez-vous pris et confirmé",
         "branchB": "Complet → un autre créneau est proposé",
         "confirmation": "SMS de confirmation envoyé à la cliente",
         "validation": "L'agenda reste visible et modifiable par le salon"
@@ -699,9 +699,9 @@
       "relance": [
         "Base clientes connectée à WhatsApp Business",
         "Échéance du cycle de la cliente détectée (~6 semaines)",
-        "Rappel de RDV ou message de relance personnalisé envoyé",
+        "Rappel de rendez-vous ou message de relance personnalisé envoyé",
         "Remise fidélité ciblée proposée si pertinent",
-        "Le salon valide et prend le RDV"
+        "Le salon valide et prend le rendez-vous"
       ],
       "relanceChat": {
         "contactName": "Camille",
@@ -722,13 +722,13 @@
           }
         ],
         "inputPlaceholder": "Écrire un message…",
-        "validateButtonLabel": "Valider le RDV",
-        "validateCaption": "Le salon valide chaque RDV avant de le confirmer."
+        "validateButtonLabel": "Valider le rendez-vous",
+        "validateCaption": "Le salon valide chaque rendez-vous avant de le confirmer."
       },
       "ficheCliente": [
         "Formule technique enregistrée après chaque prestation",
         "Fiche cliente mise à jour automatiquement",
-        "Formule rappelée avant le RDV suivant",
+        "Formule rappelée avant le rendez-vous suivant",
         "La coiffeuse valide et ajuste si besoin"
       ],
       "carteCadeau": [
@@ -738,7 +738,7 @@
         "Le salon garde la main sur chaque relance envoyée"
       ],
       "noshow": [
-        "RDV enregistré avec confirmation requise",
+        "rendez-vous enregistré avec confirmation requise",
         "Alerte si aucune réponse avant l'échéance",
         "Créneau libéré et reproposable à temps",
         "Le salon valide chaque créneau libéré"
@@ -768,7 +768,7 @@
         "claimsTitle": "Allégations",
         "claimsValue": "2 à reformuler",
         "statusLabel": "Prêt pour validation toxicologue",
-        "validationCaption": "Le toxicologue valide et déclare — jamais NBHC."
+        "validationCaption": "Le toxicologue valide et déclare : jamais NBHC."
       },
       "syncStock": {
         "sourceA": "Vente enregistrée en boutique",

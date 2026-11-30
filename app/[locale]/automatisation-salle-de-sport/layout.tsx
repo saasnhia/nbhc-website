@@ -13,7 +13,7 @@ export async function generateMetadata({
     ? "Automatisation IA pour salles de sport, studios et instituts | NBHC"
     : "AI automation for gyms, studios and wellness centers | NBHC";
   const description = isFr
-    ? "Automatisez les relances d'abonnements, la prise de RDV et la gestion des no-shows de votre salle de sport, studio ou institut bien-être. Diagnostic gratuit 30 min."
+    ? "Automatisez les relances d'abonnements, la prise de rendez-vous et la gestion des no-shows de votre salle de sport, studio ou institut bien-être. Diagnostic gratuit 30 min."
     : "Automate membership follow-ups, appointment booking and no-show management for your gym, studio or wellness center. Free 30-min diagnostic.";
 
   return {

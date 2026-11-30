@@ -227,7 +227,7 @@
         "validateButtonLabel": "Confirm renewal",
         "validateCaption": "You approve every offer before it's sent."
       },
-      "rappelsSceneAlt": "A dumbbell, a clock, and two dotted golden paths leaving the clock: one toward a mail box with a glowing golden slot carrying an envelope, the other toward a queue of three member cards in the foreground — the first bears a golden check, the spot is retaken",
+      "rappelsSceneAlt": "A dumbbell, a clock, and two dotted golden paths leaving the clock: one toward a mail box with a glowing golden slot carrying an envelope, the other toward a queue of three member cards in the foreground, the first bears a golden check, the spot is retaken",
       "rappelsLabelCours": "class booked: reminder the day before",
       "rappelsLabelRappel": "the reminder goes out on its own",
       "rappelsLabelListe": "the spot refills itself"
@@ -283,7 +283,7 @@
         "allergensTitle": "Missing document",
         "allergensValue": "Medical certificate",
         "claimsTitle": "Status",
-        "claimsValue": "Incomplete file — automatic follow-up sent",
+        "claimsValue": "Incomplete file: automatic follow-up sent",
         "statusLabel": "Awaiting board approval",
         "validationCaption": "The board approves every complete file before the season starts."
       }
@@ -374,7 +374,7 @@
           },
           {
             "from": "client",
-            "text": "Oh right, I forgot — can we look at next week?"
+            "text": "Oh right, I forgot: can we look at next week?"
           },
           {
             "from": "business",
@@ -426,17 +426,17 @@
         "validationCaption": "You adjust and approve every quote before it's sent to the client."
       },
       "relanceChat": {
-        "contactName": "Client — quote #0342",
+        "contactName": "Client: quote #0342",
         "contactSubtitle": "Quote sent, no reply yet",
         "bubbles": [
           {
             "from": "business",
             "tag": "Automatic follow-up at day 7",
-            "text": "Hi, just checking in on the quote sent last week — happy to answer any questions."
+            "text": "Hi, just checking in on the quote sent last week: happy to answer any questions."
           },
           {
             "from": "client",
-            "text": "Sorry, haven't had time — I'll look at it this weekend."
+            "text": "Sorry, haven't had time: I'll look at it this weekend."
           },
           {
             "from": "business",
@@ -447,7 +447,7 @@
         "validateButtonLabel": "Approve follow-up template",
         "validateCaption": "You approve the template once, then follow-ups go out on their own."
       },
-      "devisSceneAlt": "A quote standing on its plinth, reproduced in relief — company letterhead, job description, a framed block of caveats placed BEFORE the table, six priced lines and their totals with the gross total in gold, a legal notices panel, and an empty signature frame with two rules to fill in — with a hard hat set beside it",
+      "devisSceneAlt": "A quote standing on its plinth, reproduced in relief: company letterhead, job description, a framed block of caveats placed BEFORE the table, six priced lines and their totals with the gross total in gold, a legal notices panel, and an empty signature frame with two rules to fill in: with a hard hat set beside it",
       "devisLabelHypotheses": "the automation drafts, caveats included",
       "devisLabelTotal": "a proposed total, not a price",
       "devisLabelSignature": "you adjust, then you sign",
@@ -472,7 +472,7 @@
         "Signed document automatically archived (6-year legal duration)"
       ],
       "w0104": [
-        "Enrollment confirmed (direct, OPCO or CPF)",
+        "Enrollment confirmed (direct, OPCO or personal training account)",
         "Notice generated with mandatory mentions and attached documents",
         "Automatic sending at least 2 weeks before the session",
         "Template approved by you; alert if session changes urgently"
@@ -496,26 +496,26 @@
         "title": "Qualiopi indicators",
         "items": [
           {
-            "label": "Indicator 1 — Public information",
+            "label": "Indicator 1: Public information",
             "status": "ok"
           },
           {
-            "label": "Indicator 8 — Pedagogical adaptation",
+            "label": "Indicator 8: Pedagogical adaptation",
             "status": "ok"
           },
           {
-            "label": "Indicator 22 — Post-training follow-up",
+            "label": "Indicator 22: Post-training follow-up",
             "status": "missing",
             "note": "3-month survey missing"
           },
           {
-            "label": "Indicator 30 — Complaint handling",
+            "label": "Indicator 30: Complaint handling",
             "status": "ok"
           }
         ],
         "okLabel": "Complete",
         "missingLabel": "Incomplete",
-        "validationLabel": "You judge whether the evidence is sufficient before the audit — this tool helps document, it doesn't audit."
+        "validationLabel": "You judge whether the evidence is sufficient before the audit: this tool helps document, it doesn't audit."
       }
     },
     "opticien": {
@@ -768,7 +768,7 @@
         "claimsTitle": "Claims",
         "claimsValue": "2 to rephrase",
         "statusLabel": "Ready for toxicologist validation",
-        "validationCaption": "The toxicologist validates and files it — never NBHC."
+        "validationCaption": "The toxicologist validates and files it: never NBHC."
       },
       "syncStock": {
         "sourceA": "Sale logged in-store",

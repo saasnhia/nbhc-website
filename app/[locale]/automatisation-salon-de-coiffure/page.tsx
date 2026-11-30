@@ -21,14 +21,14 @@ const contentFr: SectorContent = {
   eyebrow: "Salons de coiffure",
   h1: "Le salon qui ne décroche jamais, ce n'est plus une cliente qui raccroche",
   intro:
-    "Décrocher pendant une prestation, relancer une cliente au bon moment, retrouver la formule couleur, suivre les cartes cadeaux : ce sont des tâches qui se font entre deux clientes — c'est-à-dire rarement dans le bon timing. On peut les automatiser — vous restez la coiffeuse ou le salon qui décide, valide et reçoit. On détectera, on préparera, on proposera ; c'est vous qui fixerez les règles et garderez la main.",
+    "Décrocher pendant une prestation, relancer une cliente au bon moment, retrouver la formule couleur, suivre les cartes cadeaux : ce sont des tâches qui se font entre deux clientes, c'est-à-dire rarement dans le bon timing. On peut les automatiser : vous restez la coiffeuse ou le salon qui décide, valide et reçoit. On détectera, on préparera, on proposera ; c'est vous qui fixerez les règles et garderez la main.",
   painTitle: "Ce qui échappe entre deux prestations",
   painIntro:
-    "Sur un salon qui enchaîne les rendez-vous, ces tâches ne se font pas systématiquement — pas par manque de soin, par manque de temps entre deux clientes.",
+    "Sur un salon qui enchaîne les rendez-vous, ces tâches ne se font pas systématiquement : entre deux clientes, le temps manque.",
   painPoints: [
     {
-      title: "Un appel raté pendant une prestation, c'est un RDV perdu",
-      description: "Sans personne de libre pour décrocher, l'appel tombe dans le vide — la cliente réserve ailleurs.",
+      title: "Un appel raté pendant une prestation, c'est un rendez-vous perdu",
+      description: "Sans personne de libre pour décrocher, l'appel tombe dans le vide : la cliente réserve ailleurs.",
     },
     {
       title: "La relance se fait au hasard, pas au bon moment du cycle",
@@ -41,16 +41,16 @@ const contentFr: SectorContent = {
     },
     {
       title: "Un créneau non confirmé reste bloqué pour rien",
-      description: "Sans rappel automatique, un RDV auquel la cliente ne vient pas immobilise un créneau qui aurait pu être repris.",
+      description: "Sans rappel automatique, un rendez-vous auquel la cliente ne vient pas immobilise un créneau qui aurait pu être repris.",
     },
   ],
   automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisira avec vous 3 à 5 automatisations selon votre profil (salon indépendant ou plusieurs coiffeuses, avec ou sans logiciel de prise de RDV), jamais l'ensemble d'un coup.",
+    "On choisira avec vous 3 à 5 automatisations selon votre profil (salon indépendant ou plusieurs coiffeuses, avec ou sans logiciel de prise de rendez-vous), une à la fois.",
   automations: [
     {
       code: "W-COIF-01",
-      title: "IA téléphonique de prise de RDV",
+      title: "IA téléphonique de prise de rendez-vous",
       description:
         "L'assistant décrochera quand personne au salon ne peut répondre, en pleine prestation ou en dehors des horaires, dira d'emblée qu'il est un assistant automatique, proposera un créneau disponible, ou une alternative si l'agenda est complet, et confirmera par SMS. L'agenda restera le vôtre : vous le consulterez et le modifierez à tout moment, l'IA ne fera que remplir les créneaux que vous avez ouverts.",
     },
@@ -58,13 +58,13 @@ const contentFr: SectorContent = {
       code: "W-COIF-02",
       title: "Relance et rappel WhatsApp",
       description:
-        "Votre base clientes sera reliée à WhatsApp Business pour un rappel avant chaque RDV et une relance personnalisée à l'échéance du cycle (environ 6 semaines), avec une remise fidélité ciblée si c'est pertinent. Les campagnes nécessitent l'accord préalable de la cliente (opt-in), selon les règles de l'API WhatsApp Business ; on ne contourne jamais cette exigence. Vous validerez chaque prise de RDV qui en découle.",
+        "Votre base clientes sera reliée à WhatsApp Business pour un rappel avant chaque rendez-vous et une relance personnalisée à l'échéance du cycle (environ 6 semaines), avec une remise fidélité ciblée si c'est pertinent. Les campagnes nécessitent l'accord préalable de la cliente (opt-in), selon les règles de l'API WhatsApp Business ; on ne contourne jamais cette exigence. Vous validerez chaque prise de rendez-vous qui en découle.",
     },
     {
       code: "W-COIF-03",
       title: "Fiche cliente et formule couleur",
       description:
-        "La formule technique utilisée pour chaque cliente sera centralisée et rappelée avant le RDV suivant. Vous validerez et ajusterez la formule à chaque prestation ; l'automatisation ne prendra jamais de décision technique à votre place.",
+        "La formule technique utilisée pour chaque cliente sera centralisée et rappelée avant le rendez-vous suivant. Vous validerez et ajusterez la formule à chaque prestation ; l'automatisation ne prendra jamais de décision technique à votre place.",
     },
     {
       code: "W-COIF-04",
@@ -76,7 +76,7 @@ const contentFr: SectorContent = {
       code: "W-COIF-05",
       title: "Anti no-show",
       description:
-        "Une confirmation sera demandée avant le RDV, avec une alerte en l'absence de réponse, pour libérer le créneau à temps et le reproposer à une autre cliente plutôt que de le perdre au dernier moment.",
+        "Une confirmation sera demandée avant le rendez-vous, avec une alerte en l'absence de réponse, pour libérer le créneau à temps et le reproposer à une autre cliente plutôt que de le perdre au dernier moment.",
     },
   ],
   geoTitle: "Partout en France",
@@ -87,20 +87,20 @@ const contentFr: SectorContent = {
     {
       question: "Est-ce que l'IA téléphonique remplace complètement l'accueil ?",
       answer:
-        "Non. Elle prend le relais quand personne ne peut décrocher — en pleine prestation ou en dehors des horaires. Vous gardez la main sur l'agenda à tout moment et pouvez reprendre l'appel si besoin.",
+        "Non. Elle prend le relais quand personne ne peut décrocher : en pleine prestation ou en dehors des horaires. Vous gardez la main sur l'agenda à tout moment et pouvez reprendre l'appel si besoin.",
     },
     {
       question: "Est-ce que je peux envoyer des messages WhatsApp à toute ma base sans accord préalable ?",
       answer:
-        "Non — l'API WhatsApp Business impose un accord préalable (opt-in) de la cliente pour les campagnes. On respecte cette règle strictement ; l'automatisation ne contourne jamais cette exigence.",
+        "Non : l'API WhatsApp Business impose un accord préalable (opt-in) de la cliente pour les campagnes. On respecte cette règle strictement ; l'automatisation ne contourne jamais cette exigence.",
     },
     {
-      question: "Ça marche avec mon logiciel de prise de RDV actuel ?",
-      answer: "On se connecte à l'outil que vous utilisez déjà quand c'est possible — l'objectif est de compléter votre organisation, pas de vous en faire changer.",
+      question: "Ça marche avec mon logiciel de prise de rendez-vous actuel ?",
+      answer: "On se connecte à l'outil que vous utilisez déjà quand c'est possible  : votre agenda reste le vôtre, on s'y branche.",
     },
   ],
   ctaText:
-    "30 minutes pour identifier ce qui vous prend le plus de temps entre les appels ratés, les relances et le suivi clientèle, et voir si une automatisation vaut le coup pour votre salon.",
+    "30 minutes pour identifier ce qui vous prend le plus de temps entre les appels ratés, les relances et le suivi clientèle, et voir si une automatisation vous rendrait du temps entre deux clientes.",
   ctaButton: "Réserver mon diagnostic gratuit",
   diagnosticNote: "30 minutes, gratuit, sans engagement.",
   relatedSectorsTitle: "Les autres métiers",
@@ -116,14 +116,14 @@ const contentEn: SectorContent = {
   eyebrow: "Hair salons",
   h1: "A salon that never misses a call means clients who never hang up",
   intro:
-    "Answering during a service, following up a client at the right time, finding the color formula, tracking gift cards: these are tasks that happen between two clients — which is rarely the right timing. We can automate them — you stay the hairdresser or salon that decides, approves and welcomes. We will detect, prepare and propose; you will set the rules and keep control.",
+    "Answering during a service, following up a client at the right time, finding the color formula, tracking gift cards: these are tasks that happen between two clients, which is rarely the right timing. We can automate them: you stay the hairdresser or salon that decides, approves and welcomes. We will detect, prepare and propose; you will set the rules and keep control.",
   painTitle: "What slips through between two services",
   painIntro:
-    "In a salon booked back to back, these tasks don't happen systematically — not for lack of care, for lack of time between two clients.",
+    "In a salon booked back to back, these tasks don't happen systematically: between two clients, there isn't time.",
   painPoints: [
     {
       title: "A missed call during a service is a lost appointment",
-      description: "With no one free to answer, the call goes unanswered — the client books elsewhere.",
+      description: "With no one free to answer, the call goes unanswered: the client books elsewhere.",
     },
     {
       title: "Follow-up happens at random, not at the right point in the cycle",
@@ -141,7 +141,7 @@ const contentEn: SectorContent = {
   ],
   automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We will pick 3-5 automations with you, based on your profile (independent salon or several hairdressers, with or without booking software), never all at once.",
+    "We will pick 3-5 automations with you, based on your profile (independent salon or several hairdressers, with or without booking software), one at a time.",
   automations: [
     {
       code: "W-COIF-01",
@@ -182,20 +182,20 @@ const contentEn: SectorContent = {
     {
       question: "Does the AI phone assistant fully replace answering the phone?",
       answer:
-        "No. It steps in when no one can pick up — mid-service or outside opening hours. You keep control of the schedule at all times and can take over the call if needed.",
+        "No. It steps in when no one can pick up: mid-service or outside opening hours. You keep control of the schedule at all times and can take over the call if needed.",
     },
     {
       question: "Can I message my whole client base on WhatsApp without prior consent?",
       answer:
-        "No — the WhatsApp Business API requires the client's prior consent (opt-in) for campaigns. We follow that rule strictly; the automation never bypasses this requirement.",
+        "No: the WhatsApp Business API requires the client's prior consent (opt-in) for campaigns. We follow that rule strictly; the automation never bypasses this requirement.",
     },
     {
       question: "Does this work with my current booking software?",
-      answer: "We connect to the tool you already use when possible — the goal is to complete your setup, not make you switch.",
+      answer: "We connect to the tool you already use when possible: your schedule stays yours, we plug into it.",
     },
   ],
   ctaText:
-    "30 minutes to identify what's taking up the most of your time between missed calls, follow-ups and client tracking, and see whether automation is worth it for your salon.",
+    "30 minutes to identify what's taking up the most of your time between missed calls, follow-ups and client tracking, and see whether automation would give you back time between two clients.",
   ctaButton: "Book my free diagnostic",
   diagnosticNote: "30 minutes, free, no commitment.",
   relatedSectorsTitle: "Other trades",

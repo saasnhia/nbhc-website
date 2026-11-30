@@ -28,7 +28,7 @@ const contentFr: SectorContent = {
     "Entre les cours à donner, l'accueil et les soins, personne n'a le temps de relancer un abonnement à échéance ou de reprendre une place libérée par un no-show. On peut automatiser ces tâches précises pour que rien ne se perde.",
   painTitle: "Ce qui coûte réellement de l'argent dans une salle ou un institut",
   painIntro:
-    "Ce ne sont pas les grandes décisions stratégiques qui plombent le chiffre d'affaires d'une salle de sport ou d'un institut indépendant — ce sont les petites tâches répétitives qu'on n'a jamais le temps de faire systématiquement.",
+    "Ce ne sont pas les grandes décisions stratégiques qui plombent le chiffre d'affaires d'une salle de sport ou d'un institut indépendant : ce sont les petites tâches répétitives qu'on n'a jamais le temps de faire systématiquement.",
   painPoints: [
     {
       title: "Les no-shows sur les cours collectifs",
@@ -38,17 +38,17 @@ const contentFr: SectorContent = {
     {
       title: "Les adhérents qui décrochent en silence",
       description:
-        "Les adhérents qui décrochent en silence pèsent lourd dans le chiffre d'affaires d'une salle — sans relance, cette base dort.",
+        "Les adhérents qui décrochent en silence pèsent lourd dans le chiffre d'affaires d'une salle : sans relance, cette base dort.",
     },
     {
       title: "L'accueil téléphonique saturé pendant les soins",
       description:
-        "Impossible de décrocher pendant une séance en cabine ou un cours en cours. Chaque appel manqué à ce moment-là est une demande de RDV qui part ailleurs.",
+        "Impossible de décrocher pendant une séance en cabine ou un cours en cours. Chaque appel manqué à ce moment-là est une demande de rendez-vous qui part ailleurs.",
     },
     {
       title: "Les forfaits et cures qui ne se renouvellent pas",
       description:
-        "Sans relance au bon moment — ni trop tôt, ni trop tard — un client en fin de forfait a toutes les chances de ne pas revenir de lui-même.",
+        "Sans relance au bon moment, ni trop tôt, ni trop tard, un client en fin de forfait a toutes les chances de ne pas revenir de lui-même.",
     },
   ],
   automationsTitle: "Les automatisations qu'on peut construire pour vous",
@@ -63,9 +63,9 @@ const contentFr: SectorContent = {
     },
     {
       code: "W-SPORT-02",
-      title: "Prise de RDV intelligente qui décharge l'accueil",
+      title: "Prise de rendez-vous intelligente qui décharge l'accueil",
       description:
-        "Quand personne ne peut décrocher (séance en cours, cabine occupée), la demande de RDV sera prise en charge automatiquement : qualification, proposition de créneaux réels depuis votre planning, confirmation par SMS, et validation finale par vous avant que le client soit confirmé.",
+        "Quand personne ne peut décrocher (séance en cours, cabine occupée), la demande de rendez-vous sera prise en charge automatiquement : qualification, proposition de créneaux réels depuis votre planning, confirmation par SMS, et validation finale par vous avant que le client soit confirmé.",
     },
     {
       code: "W-SPORT-03",
@@ -99,7 +99,7 @@ const contentFr: SectorContent = {
     {
       question: "Mes adhérents vont trouver ça froid, une relance automatique ?",
       answer:
-        "Le ton des messages est calibré avec vous avant le lancement, et vous validez les offres commerciales proposées dans les relances. L'automatisation prend le relais uniquement là où personne n'a le temps de le faire systématiquement — elle ne remplace pas votre relation client.",
+        "Le ton des messages est calibré avec vous avant le lancement, et vous validez les offres commerciales proposées dans les relances. L'automatisation prend le relais uniquement là où personne n'a le temps de le faire systématiquement : elle ne remplace pas votre relation client.",
     },
     {
       question: "On est une petite structure, est-ce que c'est fait pour nous ?",
@@ -108,14 +108,14 @@ const contentFr: SectorContent = {
     },
   ],
   ctaText:
-    "30 minutes suffisent pour identifier où vous perdez du temps et de l'argent sur des tâches répétitives, et voir si une automatisation vaut le coup pour vous.",
+    "30 minutes suffisent pour identifier où vous perdez du temps et de l'argent sur des tâches répétitives, et voir par où commencer, s'il y a lieu.",
   ctaButton: "Réserver mon diagnostic gratuit",
   diagnosticNote: "30 minutes, gratuit, sans engagement.",
   relatedSectorsTitle: "Les autres métiers",
   relatedSectors: [
     { label: "Associations sportives (loi 1901)", href: "/fr/automatisation-association-sportive" },
     { label: "Garages et carrosseries", href: "/fr/automatisation-garage-automobile" },
-    { label: "Artisans et BTP", href: "/fr/automatisation-artisan-btp" },
+    { label: "Artisans du bâtiment", href: "/fr/automatisation-artisan-btp" },
   ],
   backLabel: "Retour",
 };
@@ -127,7 +127,7 @@ const contentEn: SectorContent = {
     "Between classes, front-desk duty and treatments, nobody has time to chase an expiring membership or refill a spot freed up by a no-show. We can automate these specific tasks so nothing falls through the cracks.",
   painTitle: "What actually costs money in an independent gym or wellness center",
   painIntro:
-    "It's rarely the big strategic calls that hurt an independent gym or wellness center's revenue — it's the small repetitive tasks nobody ever has time to do consistently.",
+    "It's rarely the big strategic calls that hurt an independent gym or wellness center's revenue: it's the small repetitive tasks nobody ever has time to do consistently.",
   painPoints: [
     {
       title: "No-shows on group classes",
@@ -137,7 +137,7 @@ const contentEn: SectorContent = {
     {
       title: "Members who quietly churn",
       description:
-        "Members who quietly drift away weigh heavily on a gym's revenue — without follow-up, that base just sits there.",
+        "Members who quietly drift away weigh heavily on a gym's revenue: without follow-up, that base just sits there.",
     },
     {
       title: "Front desk overwhelmed during treatments",
@@ -147,7 +147,7 @@ const contentEn: SectorContent = {
     {
       title: "Packages and treatment plans that don't renew",
       description:
-        "Without a well-timed follow-up — not too early, not too late — a client finishing a package has every chance of not coming back on their own.",
+        "Without a well-timed follow-up, not too early, not too late, a client finishing a package has every chance of not coming back on their own.",
     },
   ],
   automationsTitle: "The automations we can build for you",
@@ -198,7 +198,7 @@ const contentEn: SectorContent = {
     {
       question: "Won't automated follow-ups feel cold to my members?",
       answer:
-        "Message tone is calibrated with you before launch, and you validate any commercial offers proposed in follow-ups. Automation only takes over where nobody has time to do it consistently — it doesn't replace your client relationship.",
+        "Message tone is calibrated with you before launch, and you validate any commercial offers proposed in follow-ups. Automation only takes over where nobody has time to do it consistently: it doesn't replace your client relationship.",
     },
     {
       question: "We're a small structure, is this for us?",
@@ -207,7 +207,7 @@ const contentEn: SectorContent = {
     },
   ],
   ctaText:
-    "30 minutes is enough to identify where you're losing time and money on repetitive tasks, and see whether automation is worth it for you.",
+    "30 minutes is enough to identify where you're losing time and money on repetitive tasks, and see where to start, if anywhere.",
   ctaButton: "Book my free diagnostic",
   diagnosticNote: "30 minutes, free, no commitment.",
   relatedSectorsTitle: "Other trades",

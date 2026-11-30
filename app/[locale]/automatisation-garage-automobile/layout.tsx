@@ -13,7 +13,7 @@ export async function generateMetadata({
     ? "Automatisation IA pour garages et carrosseries indépendants | NBHC"
     : "AI automation for independent garages and body shops | NBHC";
   const description = isFr
-    ? "Agent IA téléphonique, relance de devis, rappels révision/CT automatiques pour votre garage ou carrosserie indépendante. Diagnostic gratuit 30 min."
+    ? "Agent IA téléphonique, relance de devis, rappels automatiques de révision et de contrôle technique pour votre garage ou carrosserie indépendante. Diagnostic gratuit 30 min."
     : "AI phone agent, quote follow-ups, automatic service/inspection reminders for your independent garage or body shop. Free 30-min diagnostic.";
 
   return {

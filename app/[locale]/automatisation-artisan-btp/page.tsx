@@ -20,27 +20,27 @@ const FLOW_MSG_KEY: Record<string, string> = {
 
 const contentFr: SectorContent = {
   eyebrow: "Artisans et TPE du bâtiment",
-  h1: "Le soir, vous devriez être chez vous — pas sur vos devis",
+  h1: "Le soir, vous devriez être chez vous : pas sur vos devis",
   intro:
     "Plombier, électricien, peintre, menuisier : le temps passé sur les devis, les relances et la facturation est du temps non facturé, souvent pris le soir ou le week-end. On peut automatiser ces tâches précises pour que votre temps aille au chantier, pas à la paperasse.",
   painTitle: "Ce qui grignote la rentabilité d'un artisan",
   painIntro:
-    "Ce n'est pas le métier qui prend du temps en trop — c'est tout ce qui l'entoure : rédiger un devis complet, relancer un client qui ne répond pas, courir après une facture impayée.",
+    "Ce n'est pas le métier qui prend du temps en trop : c'est tout ce qui l'entoure : rédiger un devis complet, relancer un client qui ne répond pas, courir après une facture impayée.",
   painPoints: [
     {
       title: "Les devis rédigés à la main, le soir",
       description:
-        "Détailler chaque prestation, calculer les matériaux, appliquer les marges, vérifier les mentions légales obligatoires — un travail fastidieux qui s'ajoute à une journée déjà pleine de chantiers.",
+        "Détailler chaque prestation, calculer les matériaux, appliquer les marges, vérifier les mentions légales obligatoires : un travail fastidieux qui s'ajoute à une journée déjà pleine de chantiers.",
     },
     {
       title: "Les relances de devis jamais faites",
       description:
-        "Un devis envoyé et jamais relancé a beaucoup moins de chances d'être signé qu'un devis suivi au bon moment — mais qui a le temps de relancer entre deux chantiers ?",
+        "Un devis envoyé et jamais relancé a beaucoup moins de chances d'être signé qu'un devis suivi au bon moment, mais qui a le temps de relancer entre deux chantiers ?",
     },
     {
       title: "Les factures qui traînent",
       description:
-        "Sans relance systématique, un impayé se découvre souvent trop tard — une fois que la trésorerie du mois est déjà sous tension.",
+        "Sans relance systématique, un impayé se découvre souvent trop tard : une fois que la trésorerie du mois est déjà sous tension.",
     },
     {
       title: "La communication client fragmentée",
@@ -79,7 +79,7 @@ const contentFr: SectorContent = {
   ],
   geoTitle: "Une offre nationale",
   geoText:
-    "L'offre BTP s'adresse aux artisans et TPE du bâtiment partout en France — plomberie, électricité, peinture, menuiserie, maçonnerie et métiers connexes. Le diagnostic de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps, quel que soit votre secteur géographique.",
+    "L'offre bâtiment s'adresse aux artisans et TPE du bâtiment partout en France : plomberie, électricité, peinture, menuiserie, maçonnerie et métiers connexes. Le diagnostic de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps, quel que soit votre secteur géographique.",
   faqTitle: "Questions fréquentes",
   faq: [
     {
@@ -117,27 +117,27 @@ const contentFr: SectorContent = {
 
 const contentEn: SectorContent = {
   eyebrow: "Tradespeople and small construction firms",
-  h1: "Your evenings should be yours — not spent on quotes",
+  h1: "Your evenings should be yours: not spent on quotes",
   intro:
     "Plumber, electrician, painter, carpenter: time spent on quotes, follow-ups and invoicing is unbilled time, often done in the evening or on weekends. We can automate these specific tasks so your time goes to the job site, not the paperwork.",
   painTitle: "What eats into a tradesperson's profitability",
   painIntro:
-    "It's not the trade itself that takes too much time — it's everything around it: drafting a complete quote, following up with an unresponsive client, chasing an unpaid invoice.",
+    "It's not the trade itself that takes too much time: it's everything around it: drafting a complete quote, following up with an unresponsive client, chasing an unpaid invoice.",
   painPoints: [
     {
       title: "Quotes handwritten in the evening",
       description:
-        "Detailing each service, calculating materials, applying margins, checking mandatory legal notices — tedious work added to an already full day of job sites.",
+        "Detailing each service, calculating materials, applying margins, checking mandatory legal notices: tedious work added to an already full day of job sites.",
     },
     {
       title: "Quote follow-ups that never happen",
       description:
-        "A quote sent and never followed up has much lower odds of being signed than one followed up at the right time — but who has time to follow up between two job sites?",
+        "A quote sent and never followed up has much lower odds of being signed than one followed up at the right time, but who has time to follow up between two job sites?",
     },
     {
       title: "Invoices that drag on",
       description:
-        "Without systematic follow-up, an unpaid invoice is often discovered too late — once the month's cash flow is already under pressure.",
+        "Without systematic follow-up, an unpaid invoice is often discovered too late: once the month's cash flow is already under pressure.",
     },
     {
       title: "Fragmented client communication",
@@ -176,7 +176,7 @@ const contentEn: SectorContent = {
   ],
   geoTitle: "A nationwide offer",
   geoText:
-    "The construction offer is open to tradespeople and construction SMEs anywhere in France — plumbing, electrical, painting, carpentry, masonry and related trades. The 30-minute diagnostic identifies the specific tasks costing you the most time, whatever your region.",
+    "The construction offer is open to tradespeople and construction SMEs anywhere in France: plumbing, electrical, painting, carpentry, masonry and related trades. The 30-minute diagnostic identifies the specific tasks costing you the most time, whatever your region.",
   faqTitle: "Frequently asked questions",
   faq: [
     {
