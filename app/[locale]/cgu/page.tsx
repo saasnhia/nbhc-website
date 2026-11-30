@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Logo from "../../../components/Logo";
+import Nav from "../../../components/Nav";
+import Footer from "../../../components/Footer";
 import { localeCanonical } from "../../../lib/schema";
 
 export async function generateMetadata({
@@ -20,13 +21,21 @@ export async function generateMetadata({
   };
 }
 
-export default function CGU() {
+export default async function CGU({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
   return (
+    <>
+    <Nav />
     <main
+      lang={locale === "en" ? "fr" : undefined}
       style={{
         maxWidth: 800,
         margin: "0 auto",
-        padding: "80px 40px",
+        padding: "140px 40px 96px",
         background: "var(--bg)",
         color: "var(--text-muted)",
         lineHeight: 1.8,
@@ -34,38 +43,29 @@ export default function CGU() {
     >
       <style>{`
         @media (max-width: 600px) {
-          main { padding: 60px 20px !important; }
+          main { padding: 112px 20px 64px !important; }
         }
       `}</style>
 
-      <Link
-        href="/"
-        style={{
-          color: "var(--gold)",
-          textDecoration: "none",
-          fontSize: 14,
-          display: "inline-block",
-          marginBottom: 32,
-        }}
-      >
-        &larr; Retour
-      </Link>
 
-      <div style={{ marginBottom: 48 }}>
-        <Logo variant="footer" />
-      </div>
 
       <h1
         style={{
           fontFamily: "var(--font-syne)",
           fontSize: "clamp(28px, 4vw, 40px)",
           fontWeight: 700,
-          color: "var(--gold)",
+          color: "var(--text)",
+          lineHeight: 1.1,
           marginBottom: 48,
         }}
       >
-        Conditions Generales d&apos;Utilisation
+        Conditions Générales d&apos;Utilisation
       </h1>
+      {locale === "en" && (
+        <p lang="en" style={{ fontSize: 14, color: "var(--text-muted)", marginBottom: 24 }}>
+          This page is in French.
+        </p>
+      )}
 
       <section style={{ marginBottom: 40 }}>
         <h2
@@ -77,13 +77,13 @@ export default function CGU() {
             marginBottom: 16,
           }}
         >
-          Acces aux services
+          Accès aux services
         </h2>
         <p>
-          L&apos;acces aux plateformes SaaS editees par NBHC (Devizly, Vlogyz)
-          necessite une inscription prealable. L&apos;utilisateur
-          doit creer un compte personnel avec une adresse email valide. Chaque
-          compte est strictement personnel et ne peut etre partage avec des
+          L&apos;accès aux plateformes SaaS éditées par NBHC (Devizly, Vlogyz)
+          nécessite une inscription préalable. L&apos;utilisateur
+          doit créer un compte personnel avec une adresse email valide. Chaque
+          compte est strictement personnel et ne peut être partage avec des
           tiers.
         </p>
       </section>
@@ -100,23 +100,23 @@ export default function CGU() {
         >
           Obligations de l&apos;utilisateur
         </h2>
-        <p>L&apos;utilisateur s&apos;engage a :</p>
+        <p>L&apos;utilisateur s&apos;engage à :</p>
         <ul style={{ paddingLeft: 20, listStyleType: "disc", marginTop: 12 }}>
           <li>
-            Utiliser les services de maniere licite et conforme aux presentes
+            Utiliser les services de manière licite et conforme aux présentes
             CGU.
           </li>
           <li>
-            Ne pas tenter de proceder a du reverse engineering, decompilation ou
-            desassemblage des plateformes.
+            Ne pas tenter de procéder à du reverse engineering, décompilation ou
+            désassemblage des plateformes.
           </li>
           <li>
             Ne pas surcharger volontairement les serveurs (attaques DDoS, abus
             d&apos;API, scraping massif).
           </li>
           <li>
-            Garder ses identifiants de connexion confidentiels et etre
-            responsable de toute activite effectuee sous son compte.
+            Garder ses identifiants de connexion confidentiels et être
+            responsable de toute activité effectuée sous son compte.
           </li>
         </ul>
       </section>
@@ -131,15 +131,15 @@ export default function CGU() {
             marginBottom: 16,
           }}
         >
-          Donnees et confidentialite
+          Données et confidentialité
         </h2>
         <p>
-          Le traitement des donnees personnelles est decrit dans notre{" "}
+          Le traitement des données personnelles est décrit dans notre{" "}
           <Link
-            href="/politique-confidentialite"
+            href={`/${locale}/politique-confidentialite`}
             style={{ color: "var(--gold)", textDecoration: "none" }}
           >
-            Politique de confidentialite
+            Politique de confidentialité
           </Link>
           . En utilisant nos services, vous reconnaissez en avoir pris
           connaissance.
@@ -156,13 +156,13 @@ export default function CGU() {
             marginBottom: 16,
           }}
         >
-          Propriete intellectuelle
+          Propriété intellectuelle
         </h2>
         <p>
           L&apos;ensemble du code source, du design, des algorithmes, des
-          marques et de tout element constitutif des plateformes NBHC est la
-          propriete exclusive de la SAS NBHC. Toute reproduction ou utilisation
-          non autorisee est interdite.
+          marques et de tout élément constitutif des plateformes NBHC est la
+          propriété exclusive de la SAS NBHC. Toute reproduction ou utilisation
+          non autorisée est interdite.
         </p>
       </section>
 
@@ -176,13 +176,13 @@ export default function CGU() {
             marginBottom: 16,
           }}
         >
-          Limitation de responsabilite
+          Limitation de responsabilité
         </h2>
         <p>
-          NBHC met tout en oeuvre pour assurer la disponibilite de ses services.
+          NBHC met tout en œuvre pour assurer la disponibilité de ses services.
           Toutefois, des interruptions peuvent survenir pour des raisons de
-          maintenance programmee ou d&apos;incidents techniques. NBHC ne saurait
-          etre tenue responsable de pertes de donnees resultant d&apos;un cas de
+          maintenance programmée ou d&apos;incidents techniques. NBHC ne saurait
+          être tenue responsable de pertes de données résultant d&apos;un cas de
           force majeure.
         </p>
       </section>
@@ -200,11 +200,11 @@ export default function CGU() {
           Suspension de compte
         </h2>
         <p>
-          En cas de violation des presentes CGU, NBHC se reserve le droit de
+          En cas de violation des présentes CGU, NBHC se réserve le droit de
           suspendre ou de supprimer le compte de l&apos;utilisateur, avec
-          notification prealable par email. En cas d&apos;urgence (atteinte a la
-          securite des systemes, activite frauduleuse), la suspension peut etre
-          immediate et sans preavis.
+          notification préalable par email. En cas d&apos;urgence (atteinte à la
+          sécurité des systèmes, activité frauduleuse), la suspension peut être
+          immédiate et sans préavis.
         </p>
       </section>
 
@@ -221,10 +221,10 @@ export default function CGU() {
           Modifications des CGU
         </h2>
         <p>
-          NBHC se reserve le droit de modifier les presentes CGU a tout moment.
-          Les utilisateurs seront notifies des modifications au moins 30 jours
-          avant leur entree en vigueur. La poursuite de l&apos;utilisation des
-          services apres l&apos;entree en vigueur des modifications vaut
+          NBHC se réserve le droit de modifier les présentes CGU à tout moment.
+          Les utilisateurs seront notifiés des modifications au moins 30 jours
+          avant leur entrée en vigueur. La poursuite de l&apos;utilisation des
+          services après l&apos;entrée en vigueur des modifications vaut
           acceptation des nouvelles conditions.
         </p>
       </section>
@@ -237,8 +237,10 @@ export default function CGU() {
           fontStyle: "italic",
         }}
       >
-        Derniere mise a jour : 30 mars 2026
+        Dernière mise à jour : 30 mars 2026
       </p>
     </main>
+    <Footer />
+    </>
   );
 }

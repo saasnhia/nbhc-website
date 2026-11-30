@@ -14,13 +14,13 @@ const FLOW_MSG_KEY: Record<string, string> = {
 };
 
 const contentFr: SectorContent = {
-  eyebrow: "ASSOCIATIONS SPORTIVES · LOI 1901",
+  eyebrow: "Associations sportives loi 1901",
   h1: "Libérez du temps à vos bénévoles, pas votre budget",
   intro:
-    "Un club sportif tourne sur des bénévoles qui gèrent l'administratif en plus de leur travail. On automatise les tâches répétitives de rentrée et de suivi — sans jamais remplacer le lien humain qui fait vivre le club.",
+    "Un club sportif tourne sur des bénévoles qui gèrent l'administratif en plus de leur travail. On peut automatiser les tâches répétitives de rentrée et de suivi : sans jamais remplacer le lien humain qui fait vivre le club.",
   painTitle: "Ce qui épuise un bureau associatif",
   painIntro:
-    "La plupart des clubs sportifs gèrent encore leurs licences et leurs cotisations avec un mélange de fichiers Excel, d'e-mails manuels et de feuilles de papier lors des entraînements — une approche qui montre vite ses limites dès que le club dépasse une cinquantaine de licenciés.",
+    "La plupart des clubs sportifs gèrent encore leurs licences et leurs cotisations avec un mélange de fichiers Excel, d'e-mails manuels et de feuilles de papier lors des entraînements : une approche qui montre vite ses limites dès que le club dépasse une cinquantaine de licenciés.",
   painPoints: [
     {
       title: "La course aux certificats à chaque rentrée",
@@ -40,55 +40,46 @@ const contentFr: SectorContent = {
     {
       title: "Un bureau bénévole, pas un service administratif",
       description:
-        "Les dirigeants d'association gèrent le club sur leur temps libre, en plus de leur activité professionnelle — le temps passé sur l'administratif est du temps qui ne va pas à l'encadrement sportif.",
+        "Les dirigeants d'association gèrent le club sur leur temps libre, en plus de leur activité professionnelle : le temps passé sur l'administratif est du temps qui ne va pas à l'encadrement sportif.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on met en place",
+  automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "Pensées pour un bureau bénévole, pas pour un service RH d'entreprise : simples à valider, sans jargon technique à apprendre.",
+    "Pensées pour un bureau bénévole, pas pour le service du personnel d'une entreprise : simples à valider, sans jargon technique à apprendre.",
   automations: [
     {
       code: "W-SPORT-06",
       title: "Gestion des inscriptions + certificats/licences",
       description:
-        "Formulaire d'inscription centralisé pour la rentrée, relance automatique des dossiers incomplets (questionnaire de santé, certificat médical, licence fédérale), tableau de bord pour le bureau avec une vue d'ensemble en temps réel.",
+        "Un formulaire d'inscription centralisé pour la rentrée, une relance automatique des dossiers incomplets (questionnaire de santé, certificat médical, licence fédérale), et un tableau de bord qui donnera au bureau une vue d'ensemble à jour.",
     },
     {
       code: "W-SPORT-09",
       title: "Relance des cotisations impayées",
       description:
-        "Séquence de relance automatique à J+15 puis J+30, avec un message pré-validé par le trésorier avant chaque envoi. Objectif : sortir de la relance manuelle gênante entre bénévoles qui connaissent personnellement les familles concernées.",
+        "Une séquence de relance automatique à J+15 puis J+30, avec un message validé par le trésorier avant chaque envoi. Le but : sortir de la relance manuelle gênante entre bénévoles qui connaissent personnellement les familles concernées.",
     },
     {
       code: "W-SPORT-07",
       title: "Convocations et communication membres/parents",
       description:
-        "Envoi automatique des convocations aux matchs, entraînements et événements, avec communication groupée aux parents pour les catégories jeunes — sans qu'un bénévole n'ait à relancer un par un.",
+        "Les convocations aux matchs, entraînements et événements partiront automatiquement, avec une communication groupée aux parents pour les catégories jeunes, sans qu'un bénévole ait à relancer un par un.",
     },
   ],
-  geoTitle: "Vernon et sa périphérie (Eure)",
+  geoTitle: "Partout en France",
   geoText:
-    "NBHC a rencontré et échangé avec plusieurs clubs et associations sportives de Vernon et de sa périphérie (Pacy-sur-Eure, Gaillon, Les Andelys, Ézy-sur-Eure) — judo, tennis, natation, escalade, rugby, basket. Les problématiques de gestion bénévole y sont les mêmes que partout en France, et l'offre s'adresse à tout club loi 1901, quelle que soit sa discipline ou sa localisation.",
-  pricingTitle: "Tarification",
-  pricingIntro:
-    "Diagnostic gratuit de 30 minutes, sans engagement, quelle que soit la taille du club. La gestion des inscriptions et certificats, par exemple, démarre à 1 000 € HT (tarif solidaire) — une automatisation sur mesure, configurée pour votre club.",
-  pricingNote: (
-    <>
-      Offre asso/solidaire, pour une association loi 1901 avec une seule automatisation :{" "}
-      <s style={{ fontWeight: 400, opacity: 0.6 }}>2 000 € HT</s> 1 000 € HT.
-    </>
-  ),
+    "L'offre s'adresse à tout club loi 1901, quelle que soit sa discipline ou sa localisation.",
   faqTitle: "Questions fréquentes",
   faq: [
     {
       question: "On est un petit club, on n'a clairement pas de budget pour ça.",
       answer:
-        "C'est justement pour ça qu'existe l'offre asso/solidaire à partir de 1 000 € HT. Le diagnostic de 30 minutes est gratuit dans tous les cas — on regarde ensemble ce qui est réaliste pour votre budget avant de s'engager sur quoi que ce soit.",
+        "Le diagnostic de 30 minutes est gratuit : on regarde ensemble ce qui est réaliste pour votre budget avant de s'engager sur quoi que ce soit. Et si un tableur bien tenu suffit, on vous le dit.",
     },
     {
       question: "Notre trésorier n'est pas du tout technique, il va s'y retrouver ?",
       answer:
-        "Les automatisations tournent seules une fois configurées. Le bureau valide simplement les messages type au démarrage et reçoit un tableau de bord simple — pas besoin de compétences techniques pour l'utiliser au quotidien.",
+        "Une fois configurées, les automatisations feront le travail répétitif. Le bureau validera les messages type au démarrage et reçoit un tableau de bord simple : pas besoin de compétences techniques pour l'utiliser au quotidien.",
     },
     {
       question: "Ça remplace le rôle du bureau ou des bénévoles ?",
@@ -97,26 +88,26 @@ const contentFr: SectorContent = {
     },
   ],
   ctaText:
-    "30 minutes pour voir ce qu'on peut automatiser dans la gestion de votre club, et si l'offre asso/solidaire est adaptée à votre budget.",
-  ctaButton: "Réserver mon diagnostic gratuit →",
+    "30 minutes pour voir ce qu'on peut automatiser dans la gestion de votre club, et ce qui est réaliste pour votre budget.",
+  ctaButton: "Réserver mon diagnostic gratuit",
   diagnosticNote: "30 minutes, gratuit, sans engagement.",
-  relatedSectorsTitle: "Autres secteurs accompagnés",
+  relatedSectorsTitle: "Les autres métiers",
   relatedSectors: [
     { label: "Salles de sport & instituts bien-être", href: "/fr/automatisation-salle-de-sport" },
     { label: "Garages et carrosseries", href: "/fr/automatisation-garage-automobile" },
-    { label: "Artisans et BTP", href: "/fr/automatisation-artisan-btp" },
+    { label: "Artisans du bâtiment", href: "/fr/automatisation-artisan-btp" },
   ],
   backLabel: "Retour",
 };
 
 const contentEn: SectorContent = {
-  eyebrow: "SPORTS ASSOCIATIONS · NON-PROFIT",
+  eyebrow: "Non-profit sports associations",
   h1: "Free up your volunteers' time, not your budget",
   intro:
-    "A sports club runs on volunteers who handle admin work on top of their day job. We automate the repetitive sign-up-season and follow-up tasks — without ever replacing the human connection that keeps the club alive.",
+    "A sports club runs on volunteers who handle admin work on top of their day job. We can automate the repetitive sign-up-season and follow-up tasks: without ever replacing the human connection that keeps the club alive.",
   painTitle: "What wears out a volunteer board",
   painIntro:
-    "Most sports clubs still manage licenses and dues with a mix of spreadsheets, manual emails and paper sheets at practice — an approach that quickly shows its limits once a club passes about fifty registered members.",
+    "Most sports clubs still manage licenses and dues with a mix of spreadsheets, manual emails and paper sheets at practice: an approach that quickly shows its limits once a club passes about fifty registered members.",
   painPoints: [
     {
       title: "The certificate chase every sign-up season",
@@ -136,10 +127,10 @@ const contentEn: SectorContent = {
     {
       title: "A volunteer board, not an admin department",
       description:
-        "Association leaders run the club on their free time, on top of their day job — time spent on admin work is time not spent coaching.",
+        "Association leaders run the club on their free time, on top of their day job: time spent on admin work is time not spent coaching.",
     },
   ],
-  automationsTitle: "The automations we set up",
+  automationsTitle: "The automations we can build for you",
   automationsIntro:
     "Designed for a volunteer board, not a corporate HR department: simple to validate, no technical jargon to learn.",
   automations: [
@@ -147,44 +138,35 @@ const contentEn: SectorContent = {
       code: "W-SPORT-06",
       title: "Sign-up management + certificates/licenses",
       description:
-        "Centralized sign-up form for the season, automatic follow-up on incomplete files (health questionnaire, medical certificate, federation license), real-time dashboard for the board.",
+        "A centralized sign-up form for the season, automatic follow-up on incomplete files (health questionnaire, medical certificate, federation license), and a dashboard that will give the board an up-to-date overview.",
     },
     {
       code: "W-SPORT-09",
       title: "Unpaid dues follow-up",
       description:
-        "Automatic follow-up sequence at day 15 and day 30, with a message pre-approved by the treasurer before each send. Goal: get out of the awkward manual follow-up between volunteers who know the families personally.",
+        "An automatic follow-up sequence at day 15 and day 30, with a message approved by the treasurer before each send. The aim: get out of the awkward manual follow-up between volunteers who know the families personally.",
     },
     {
       code: "W-SPORT-07",
       title: "Notices and member/parent communication",
       description:
-        "Automatic sending of match, practice and event notices, with grouped communication to parents for youth categories — without a volunteer having to follow up one by one.",
+        "Match, practice and event notices will go out automatically, with grouped communication to parents for youth categories, without a volunteer having to follow up one by one.",
     },
   ],
-  geoTitle: "Vernon and its surrounding area (Eure, France)",
+  geoTitle: "Anywhere in France",
   geoText:
-    "NBHC has met and talked with several sports clubs and associations in Vernon and its surroundings (Pacy-sur-Eure, Gaillon, Les Andelys, Ézy-sur-Eure) — judo, tennis, swimming, climbing, rugby, basketball. Volunteer management challenges are the same everywhere in France, and this offer is open to any non-profit sports club, whatever its discipline or location.",
-  pricingTitle: "Pricing",
-  pricingIntro:
-    "Free 30-minute diagnostic, no commitment, whatever the size of the club. Managing registrations and certificates, for instance, starts at €1,000 excl. VAT (solidarity rate) — a custom automation, configured for your club.",
-  pricingNote: (
-    <>
-      Solidarity offer, for a non-profit sports club with a single automation:{" "}
-      <s style={{ fontWeight: 400, opacity: 0.6 }}>€2,000 excl. VAT</s> €1,000 excl. VAT.
-    </>
-  ),
+    "This offer is open to any non-profit sports club, whatever its discipline or location.",
   faqTitle: "Frequently asked questions",
   faq: [
     {
       question: "We're a small club, we clearly don't have the budget for this.",
       answer:
-        "That's exactly why the solidarity offer from €1,000 excl. VAT exists. The 30-minute diagnostic is free either way — we look together at what's realistic for your budget before committing to anything.",
+        "The 30-minute diagnostic is free: we look together at what's realistic for your budget before committing to anything. And if a well-kept spreadsheet is enough, we tell you.",
     },
     {
       question: "Our treasurer isn't technical at all, will they manage?",
       answer:
-        "Automations run on their own once configured. The board simply approves template messages at launch and receives a simple dashboard — no technical skills needed for day-to-day use.",
+        "Once configured, automations will do the repetitive work. The board will approve template messages at launch and receives a simple dashboard: no technical skills needed for day-to-day use.",
     },
     {
       question: "Does this replace the board or volunteers?",
@@ -193,10 +175,10 @@ const contentEn: SectorContent = {
     },
   ],
   ctaText:
-    "30 minutes to see what can be automated in your club's management, and whether the solidarity offer fits your budget.",
-  ctaButton: "Book my free diagnostic →",
+    "30 minutes to see what can be automated in your club's management, and what is realistic for your budget.",
+  ctaButton: "Book my free diagnostic",
   diagnosticNote: "30 minutes, free, no commitment.",
-  relatedSectorsTitle: "Other sectors we support",
+  relatedSectorsTitle: "Other trades",
   relatedSectors: [
     { label: "Gyms & wellness centers", href: "/en/automatisation-salle-de-sport" },
     { label: "Garages and auto body shops", href: "/en/automatisation-garage-automobile" },
@@ -253,16 +235,7 @@ export default async function Page({
       <SectorPageContent locale={locale} content={content} />
       <JsonLd
         data={[
-          serviceSchema(locale as "fr" | "en", [
-            {
-              name: isFr ? "Sur Mesure Léger (tarif solidaire)" : "Sur Mesure Léger (solidarity rate)",
-              price: "1000",
-              description: isFr
-                ? "Automatisation sur mesure (inscriptions et certificats) pour association loi 1901, tarif solidaire à une automatisation"
-                : "Custom automation (registrations and certificates) for non-profit sports clubs, solidarity rate for a single automation",
-              url: pageUrl,
-            },
-          ]),
+          serviceSchema(locale as "fr" | "en"),
           breadcrumbSchema([
             { name: isFr ? "Accueil" : "Home", url: `https://nbhc.fr/${locale}` },
             {

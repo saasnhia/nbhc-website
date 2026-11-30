@@ -3,7 +3,8 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import Link from "next/link";
-import Logo from "../../../components/Logo";
+import Nav from "../../../components/Nav";
+import Footer from "../../../components/Footer";
 import { localeCanonical } from "../../../lib/schema";
 
 export async function generateMetadata({
@@ -14,11 +15,11 @@ export async function generateMetadata({
   const { locale } = await params;
   const isFr = locale === "fr";
   const title = isFr
-    ? "Blog IA & automatisation — NBHC Studio"
-    : "AI & automation blog — NBHC Studio";
+    ? "Blog · NBHC — Logiciels métier et outils sur mesure"
+    : "Blog · NBHC — Business software and custom tools";
   const description = isFr
-    ? "Articles, retours d'expérience et guides pratiques sur l'IA, l'automatisation des TPE/PME et nos SaaS (Devizly, Vlogyz)."
-    : "Articles, case studies and practical guides on AI, SME automation and our SaaS products (Devizly, Vlogyz).";
+    ? "Articles et guides pratiques sur les tâches répétitives des TPE et PME, et sur nos produits Devizly et Vlogyz."
+    : "Articles and practical guides on the repetitive tasks of small businesses, and on our products Devizly and Vlogyz.";
 
   return {
     title,
@@ -72,8 +73,8 @@ function getAllPosts(): BlogPost[] {
 
 function formatDateFR(dateStr: string): string {
   const months = [
-    "janvier", "fevrier", "mars", "avril", "mai", "juin",
-    "juillet", "aout", "septembre", "octobre", "novembre", "decembre",
+    "janvier", "février", "mars", "avril", "mai", "juin",
+    "juillet", "août", "septembre", "octobre", "novembre", "décembre",
   ];
   const d = new Date(dateStr);
   const day = d.getUTCDate().toString().padStart(2, "0");
@@ -82,15 +83,23 @@ function formatDateFR(dateStr: string): string {
   return `${day} ${month} ${year}`;
 }
 
-export default function BlogPage() {
+export default async function BlogPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
   const posts = getAllPosts();
 
   return (
+    <>
+    <Nav />
     <main
+      lang={locale === "en" ? "fr" : undefined}
       style={{
         maxWidth: 900,
         margin: "0 auto",
-        padding: "80px 40px",
+        padding: "140px 40px 96px",
         background: "var(--bg)",
         color: "var(--text-muted)",
         lineHeight: 1.8,
@@ -98,7 +107,7 @@ export default function BlogPage() {
     >
       <style>{`
         @media (max-width: 600px) {
-          main { padding: 60px 20px !important; }
+          main { padding: 112px 20px 64px !important; }
         }
         .blog-card {
           border: 1px solid var(--border);
@@ -121,34 +130,25 @@ export default function BlogPage() {
         }
       `}</style>
 
-      <Link
-        href="/"
-        style={{
-          color: "var(--gold)",
-          textDecoration: "none",
-          fontSize: 14,
-          display: "inline-block",
-          marginBottom: 32,
-        }}
-      >
-        &larr; Retour
-      </Link>
 
-      <div style={{ marginBottom: 48 }}>
-        <Logo variant="footer" />
-      </div>
 
       <h1
         style={{
           fontFamily: "var(--font-syne)",
           fontSize: "clamp(28px, 4vw, 40px)",
           fontWeight: 700,
-          color: "var(--gold)",
+          color: "var(--text)",
+          lineHeight: 1.1,
           marginBottom: 48,
         }}
       >
         Blog
       </h1>
+      {locale === "en" && (
+        <p lang="en" style={{ fontSize: 14, color: "var(--text-muted)", marginBottom: 24 }}>
+          {"The articles are in French."}
+        </p>
+      )}
 
       <div
         style={{
@@ -160,7 +160,7 @@ export default function BlogPage() {
         {posts.map((post) => (
           <Link
             key={post.slug}
-            href={`/blog/${post.slug}`}
+            href={`/${locale}/blog/${post.slug}`}
             style={{ textDecoration: "none" }}
           >
             <div className="blog-card">
@@ -207,5 +207,7 @@ export default function BlogPage() {
         ))}
       </div>
     </main>
+    <Footer />
+    </>
   );
 }

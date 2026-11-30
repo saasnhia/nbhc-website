@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import Logo from "../../../components/Logo";
+import Nav from "../../../components/Nav";
+import Footer from "../../../components/Footer";
 import { localeCanonical } from "../../../lib/schema";
 
 export async function generateMetadata({
@@ -13,20 +13,28 @@ export async function generateMetadata({
   return {
     title: isFr ? "Conditions Générales de Vente — NBHC" : "Terms of Sale — NBHC",
     description: isFr
-      ? "CGV des services SaaS et prestations édités par NBHC — Devizly, Vlogyz et workflows IA sur mesure."
-      : "Terms of Sale for SaaS services and custom engagements by NBHC — Devizly, Vlogyz and custom AI workflows.",
+      ? "Conditions générales de vente des services édités par NBHC, dont Devizly."
+      : "Terms of sale for the services published by NBHC, including Devizly.",
     alternates: localeCanonical(locale, "/cgv"),
     robots: { index: true, follow: true },
   };
 }
 
-export default function CGV() {
+export default async function CGV({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
   return (
+    <>
+    <Nav />
     <main
+      lang={locale === "en" ? "fr" : undefined}
       style={{
         maxWidth: 800,
         margin: "0 auto",
-        padding: "80px 40px",
+        padding: "140px 40px 96px",
         background: "var(--bg)",
         color: "var(--text-muted)",
         lineHeight: 1.8,
@@ -34,38 +42,29 @@ export default function CGV() {
     >
       <style>{`
         @media (max-width: 600px) {
-          main { padding: 60px 20px !important; }
+          main { padding: 112px 20px 64px !important; }
         }
       `}</style>
 
-      <Link
-        href="/"
-        style={{
-          color: "var(--gold)",
-          textDecoration: "none",
-          fontSize: 14,
-          display: "inline-block",
-          marginBottom: 32,
-        }}
-      >
-        &larr; Retour
-      </Link>
 
-      <div style={{ marginBottom: 48 }}>
-        <Logo variant="footer" />
-      </div>
 
       <h1
         style={{
           fontFamily: "var(--font-syne)",
           fontSize: "clamp(28px, 4vw, 40px)",
           fontWeight: 700,
-          color: "var(--gold)",
+          color: "var(--text)",
+          lineHeight: 1.1,
           marginBottom: 48,
         }}
       >
-        Conditions Generales de Vente
+        Conditions Générales de Vente
       </h1>
+      {locale === "en" && (
+        <p lang="en" style={{ fontSize: 14, color: "var(--text-muted)", marginBottom: 24 }}>
+          This page is in French.
+        </p>
+      )}
 
       <section style={{ marginBottom: 40 }}>
         <h2
@@ -80,10 +79,10 @@ export default function CGV() {
           Objet
         </h2>
         <p>
-          Les presentes Conditions Generales de Vente (CGV) regissent la vente
-          de licences d&apos;acces aux plateformes SaaS editees par la SAS NBHC,
-          notamment Devizly et Vlogyz. Toute souscription a un
-          service implique l&apos;acceptation sans reserve des presentes CGV.
+          Les présentes Conditions Générales de Vente (CGV) régissent la vente
+          de licences d&apos;accès aux plateformes SaaS éditées par la SAS NBHC,
+          notamment Devizly (Vlogyz n&apos;est pas encore ouvert au public). Toute souscription à un
+          service implique l&apos;acceptation sans réserve des présentes CGV.
         </p>
       </section>
 
@@ -100,16 +99,15 @@ export default function CGV() {
           Prix et paiement
         </h2>
         <ul style={{ paddingLeft: 20, listStyleType: "disc" }}>
-          <li>Les prix sont affiches toutes taxes comprises (TTC).</li>
+          <li>Les prix sont ceux affichés sur la page de chaque service (par exemple devizly.fr). Le site nbhc.fr n&apos;affiche aucun prix.</li>
           <li>
-            Le paiement s&apos;effectue par carte bancaire via la plateforme
-            securisee Stripe.
+            Le paiement s&apos;effectue par carte bancaire via Stripe.
           </li>
           <li>
             Les abonnements sont disponibles en formule mensuelle ou annuelle.
           </li>
           <li>
-            La facturation est automatique au debut de chaque periode de
+            La facturation est automatique au début de chaque période de
             renouvellement.
           </li>
         </ul>
@@ -125,12 +123,12 @@ export default function CGV() {
             marginBottom: 16,
           }}
         >
-          Droit de retractation
+          Droit de rétractation
         </h2>
         <p>
-          Conformement au Code de la consommation, les consommateurs (B2C)
-          disposent d&apos;un delai de 14 jours a compter de la souscription
-          pour exercer leur droit de retractation, sans avoir a justifier de
+          Conformément au Code de la consommation, les consommateurs (B2C)
+          disposent d&apos;un délai de 14 jours à compter de la souscription
+          pour exercer leur droit de rétractation, sans avoir à justifier de
           motifs.
         </p>
         <p style={{ marginTop: 12 }}>
@@ -155,13 +153,13 @@ export default function CGV() {
             marginBottom: 16,
           }}
         >
-          Resiliation
+          Résiliation
         </h2>
         <p>
-          L&apos;utilisateur peut resilier son abonnement a tout moment depuis
-          son espace client. La resiliation prend effet a la fin de la periode
+          L&apos;utilisateur peut résilier son abonnement à tout moment depuis
+          son espace client. La résiliation prend effet à la fin de la période
           d&apos;abonnement en cours. Aucun remboursement au prorata ne sera
-          effectue pour la periode restante.
+          effectué pour la période restante.
         </p>
       </section>
 
@@ -175,13 +173,13 @@ export default function CGV() {
             marginBottom: 16,
           }}
         >
-          Propriete intellectuelle
+          Propriété intellectuelle
         </h2>
         <p>
-          NBHC conserve l&apos;integralite des droits de propriete
+          NBHC conserve l&apos;intégralité des droits de propriété
           intellectuelle sur ses plateformes, incluant le code source, le design,
           les algorithmes et les marques. L&apos;utilisateur conserve
-          l&apos;entiere propriete de ses donnees et des contenus generes via
+          l&apos;entière propriété de ses données et des contenus générés via
           les services.
         </p>
       </section>
@@ -196,14 +194,14 @@ export default function CGV() {
             marginBottom: 16,
           }}
         >
-          Responsabilite
+          Responsabilité
         </h2>
         <p>
-          NBHC est soumise a une obligation de moyens. Les services SaaS
-          integrant des fonctionnalites d&apos;intelligence artificielle, NBHC
-          ne garantit pas un resultat specifique sur les outputs generes par
-          l&apos;IA. L&apos;utilisateur reste responsable de la verification et
-          de l&apos;utilisation des contenus generes.
+          NBHC est soumise à une obligation de moyens. Les services SaaS
+          intégrant des fonctionnalités d&apos;intelligence artificielle, NBHC
+          ne garantit pas un résultat spécifique sur les outputs générés par
+          l&apos;IA. L&apos;utilisateur reste responsable de la vérification et
+          de l&apos;utilisation des contenus générés.
         </p>
       </section>
 
@@ -217,12 +215,12 @@ export default function CGV() {
             marginBottom: 16,
           }}
         >
-          Loi applicable et juridiction competente
+          Loi applicable et juridiction compétente
         </h2>
         <p>
-          Les presentes CGV sont soumises au droit francais. En cas de litige,
-          et apres tentative de resolution amiable, le Tribunal de Commerce de
-          Macon (Saone-et-Loire) sera seul competent.
+          Les présentes CGV sont soumises au droit français. En cas de litige,
+          et après tentative de résolution amiable, le Tribunal de Commerce de
+          Mâcon (Saône-et-Loire) sera seul compétent.
         </p>
       </section>
 
@@ -234,8 +232,10 @@ export default function CGV() {
           fontStyle: "italic",
         }}
       >
-        Derniere mise a jour : 30 mars 2026
+        Dernière mise à jour : 30 novembre 2026
       </p>
     </main>
+    <Footer />
+    </>
   );
 }

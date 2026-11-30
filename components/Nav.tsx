@@ -5,13 +5,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useTranslations, useLocale } from "next-intl";
 import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Logo from "./Logo";
-import MagneticButton from "./MagneticButton";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { usePrefersReducedMotion } from "@/hooks/usePrefersReducedMotion";
-
-gsap.registerPlugin(ScrollTrigger);
 
 type ScrollLink = { kind: "scroll"; id: string; label: string };
 type PageLink = { kind: "page"; href: string; label: string };
@@ -20,6 +16,14 @@ type NavLink = ScrollLink | PageLink;
 export default function Nav() {
   const [activeSection, setActiveSection] = useState("");
   const [menuOpen, setMenuOpen] = useState(false);
+  const boutonMenuRef = useRef<HTMLButtonElement>(null);
+  const boutonFermerRef = useRef<HTMLButtonElement>(null);
+  const etaitOuvert = useRef(false);
+  // A l'ouverture, le focus entre dans le menu ; a la fermeture, il revient au bouton.
+  useEffect(() => {
+    if (menuOpen) { etaitOuvert.current = true; boutonFermerRef.current?.focus(); }
+    else if (etaitOuvert.current) { etaitOuvert.current = false; boutonMenuRef.current?.focus(); }
+  }, [menuOpen]);
   const navRef = useRef<HTMLElement>(null);
   const reduit = usePrefersReducedMotion();
   const overlayRef = useRef<HTMLDivElement>(null);
@@ -32,9 +36,9 @@ export default function Nav() {
   const isOnHome = pathname === homePath || pathname === `${homePath}/`;
 
   const links: NavLink[] = [
+    { kind: "scroll", id: "produits", label: t("products") },
+    { kind: "scroll", id: "sur-mesure", label: t("custom") },
     { kind: "scroll", id: "comment-ca-marche", label: t("howItWorks") },
-    { kind: "scroll", id: "secteurs", label: t("sectors") },
-    { kind: "page", href: `/${locale}/tarifs`, label: t("pricing") },
     { kind: "scroll", id: "faq", label: t("faq") },
     { kind: "page", href: `/${locale}/blog`, label: t("blog") },
   ];
@@ -54,43 +58,9 @@ export default function Nav() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  useEffect(() => {
-    const nav = navRef.current;
-    if (!nav) return;
-
-    // L'ENTREE DE LA BARRE PORTE LE MEME PIEGE QUE LES REVELATIONS. Le `gsap.set`
-    // la place hors ecran a opacity 0 : sauter le tween laisserait la NAVIGATION
-    // ENTIERE invisible. On pose donc directement l'etat d'arrivee.
-    if (reduit) {
-      gsap.set(nav, { y: 0, opacity: 1 });
-    } else {
-      gsap.set(nav, { y: -64, opacity: 0 });
-      gsap.to(nav, { y: 0, opacity: 1, duration: 0.5, delay: 0.2 });
-    }
-
-    const st = ScrollTrigger.create({
-      start: "80px top",
-      onUpdate: (self) => {
-        const scrolled = self.progress > 0;
-        // Changement d'ETAT, pas decoration : la barre doit toujours rapetisser.
-        // En mouvement reduit elle le fait d'un coup, sans transition.
-        gsap.to(nav, {
-          height: scrolled ? 52 : 64,
-          duration: reduit ? 0 : 0.3,
-          ease: "power2.out",
-        });
-        nav.style.background = scrolled
-          ? "rgba(9,9,11,0.95)"
-          : "rgba(9,9,11,0.85)";
-        nav.style.backdropFilter = scrolled ? "blur(30px)" : "blur(20px)";
-        nav.style.borderBottomColor = scrolled
-          ? "var(--border-accent)"
-          : "var(--border)";
-      },
-    });
-
-    return () => st.kill();
-  }, [reduit]);
+  // La barre est fixe et ne bouge plus : ni entree animee, ni hauteur qui
+  // change au defilement (une animation de `height` refaisait la mise en page
+  // a chaque image), ni flou d'arriere-plan qui varie.
 
   // Mobile overlay animation
   useEffect(() => {
@@ -230,11 +200,11 @@ export default function Nav() {
   const renderMobileLink = (l: NavLink) => {
     const style = {
       fontFamily: "var(--font-syne)",
-      fontWeight: 700,
-      fontSize: 48,
+      fontWeight: 600,
+      fontSize: 32,
       color: "var(--text)",
-      letterSpacing: "-2px",
-      lineHeight: 1.1,
+      letterSpacing: "-0.02em",
+      lineHeight: 1.15,
     };
 
     if (l.kind === "scroll") {
@@ -277,10 +247,9 @@ export default function Nav() {
           top: "var(--banner-h, 0px)",
           height: 64,
           zIndex: 100,
-          background: "rgba(9,9,11,0.85)",
-          backdropFilter: "blur(20px)",
+          background: "rgba(9,9,11,0.92)",
+          backdropFilter: "blur(12px)",
           borderBottom: "1px solid var(--border)",
-          transition: "top 0.2s, background 0.3s, border-color 0.3s, backdrop-filter 0.3s",
           isolation: "isolate",
           pointerEvents: "auto",
         }}
@@ -288,6 +257,7 @@ export default function Nav() {
         <Link
           href={`/${locale}`}
           data-cursor="link"
+          aria-label={locale === "en" ? "NBHC, home" : "NBHC, accueil"}
           className="no-underline flex items-center"
         >
           <Logo variant="nav" />
@@ -301,10 +271,15 @@ export default function Nav() {
         <div className="flex min-[900px]:hidden items-center gap-3">
           <LanguageSwitcher size="sm" />
           <button
+            type="button"
+            ref={boutonMenuRef}
             onClick={() => setMenuOpen(true)}
             data-cursor="link"
-            className="flex flex-col gap-1.5 p-2 bg-transparent border-none cursor-pointer"
-            aria-label="Menu"
+            className="flex flex-col justify-center items-center gap-1.5 bg-transparent border-none cursor-pointer"
+            style={{ width: 44, height: 44 }}
+            aria-label={locale === "en" ? "Open menu" : "Ouvrir le menu"}
+            aria-expanded={menuOpen}
+            aria-controls="menu-mobile"
           >
             <span className="block w-5 h-0.5" style={{ background: "var(--gold)" }} />
             <span className="block w-5 h-0.5" style={{ background: "var(--gold)" }} />
@@ -315,20 +290,15 @@ export default function Nav() {
         {/* Desktop: LanguageSwitcher + CTA */}
         <div className="hidden min-[900px]:flex items-center gap-4">
           <LanguageSwitcher size="md" />
-          <MagneticButton
+          <a
             href="https://calendly.com/saasnhia/30min"
             target="_blank"
             rel="noopener noreferrer"
-            data-cursor="link"
-            className="inline-flex text-sm font-medium px-5 py-2 rounded-md no-underline transition-all duration-200 whitespace-nowrap hover:opacity-90"
-            style={{
-              background: "var(--gold-dim)",
-              color: "var(--gold-light)",
-              border: "1px solid var(--gold-border)",
-            }}
+            className="bouton-discret inline-flex items-center text-sm font-medium no-underline whitespace-nowrap"
+            style={{ height: 36, padding: "0 16px", borderRadius: 8 }}
           >
-            {t("cta")} →
-          </MagneticButton>
+            {t("cta")}
+          </a>
         </div>
       </nav>
 
@@ -336,18 +306,34 @@ export default function Nav() {
       {menuOpen && (
         <div
           ref={overlayRef}
+          id="menu-mobile"
+          role="dialog"
+          aria-modal="true"
+          aria-label={locale === "en" ? "Menu" : "Menu"}
+          onKeyDown={(e) => {
+            if (e.key === "Escape") { e.preventDefault(); closeMenu(); return; }
+            if (e.key !== "Tab") return;
+            const f = [...(overlayRef.current?.querySelectorAll<HTMLElement>("a[href], button") ?? [])];
+            if (!f.length) return;
+            const premier = f[0], dernier = f[f.length - 1];
+            if (e.shiftKey && document.activeElement === premier) { e.preventDefault(); dernier.focus(); }
+            else if (!e.shiftKey && document.activeElement === dernier) { e.preventDefault(); premier.focus(); }
+          }}
           className="fixed inset-0 flex flex-col justify-center items-start px-10 max-[900px]:px-8"
           style={{
             background: "#09090b",
+            overscrollBehavior: "contain",
             zIndex: 200,
             clipPath: "inset(0 0 100% 0)",
           }}
         >
           <button
+            type="button"
+            ref={boutonFermerRef}
             onClick={closeMenu}
             data-cursor="link"
             className="absolute top-5 right-6 p-2 bg-transparent border-none cursor-pointer"
-            aria-label="Fermer"
+            aria-label={locale === "en" ? "Close menu" : "Fermer le menu"}
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
               <path
@@ -383,11 +369,11 @@ export default function Nav() {
               className="no-underline block"
               style={{
                 fontFamily: "var(--font-syne)",
-                fontWeight: 700,
-                fontSize: 48,
-                color: "var(--gold)",
-                letterSpacing: "-2px",
-                lineHeight: 1.1,
+                fontWeight: 600,
+                fontSize: 32,
+                color: "var(--gold-light)",
+                letterSpacing: "-0.02em",
+                lineHeight: 1.15,
               }}
             >
               {t("cta")}

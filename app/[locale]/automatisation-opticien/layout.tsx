@@ -13,8 +13,8 @@ export async function generateMetadata({
     ? "Automatisation IA pour opticiens | NBHC"
     : "AI automation for opticians | NBHC";
   const description = isFr
-    ? "Relance des clients à renouveler, notification fabrication prête, stock multi-boutiques, suivi mutuelle : NBHC prépare, vous restez l'opticien qui examine, conseille et vend. Diagnostic gratuit 30 min."
-    : "Renewal reminders, ready-for-pickup notifications, multi-store stock sync, insurance follow-up: NBHC prepares, you stay the optician who examines, advises and sells. Free 30-min diagnostic.";
+    ? "Notification de commande prête et stock multi-boutiques : NBHC prépare, vous restez l'opticien qui examine, conseille et vend. Premier échange de 30 minutes, gratuit."
+    : "Ready-for-pickup notifications and multi-store stock sync: NBHC prepares, you stay the optician who examines, advises and sells. First 30-minute call, free.";
 
   return {
     title,
@@ -22,10 +22,8 @@ export async function generateMetadata({
     keywords: isFr
       ? [
           "automatisation opticien IA",
-          "relance client renouvellement lunettes",
           "automatisation magasin optique",
           "stock multi-boutiques opticien",
-          "automatisation tiers-payant mutuelle optique",
         ]
       : ["AI automation optician", "optical store automation"],
     alternates: localeCanonical(locale, "/automatisation-opticien"),

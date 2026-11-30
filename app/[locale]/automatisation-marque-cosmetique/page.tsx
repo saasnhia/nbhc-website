@@ -18,21 +18,21 @@ const FLOW_MSG_KEY: Record<string, string> = {
 };
 
 const contentFr: SectorContent = {
-  eyebrow: "MARQUES DE COSMÉTIQUE & PARFUMERIE",
+  eyebrow: "Marques de cosmétique et de parfumerie",
   h1: "Le dossier réglementaire qui traîne, ce n'est plus un lancement qui attend",
   intro:
-    "Préparer un dossier CPNP à chaque nouvelle référence, garder le stock synchronisé entre boutiques et e-shop, suivre les avis sur plusieurs plateformes, gérer les échantillons envoyés aux créateurs de contenu : ce sont des tâches opérationnelles répétitives, qui n'ont rien à voir avec la création ou la stratégie de marque. On les automatise — vous restez la marque qui décide, valide et déclare. On détecte, on prépare, on propose — jamais on ne déclare ou ne facture à votre place.",
+    "Préparer un dossier CPNP (portail européen de notification des cosmétiques) à chaque nouvelle référence, garder le stock synchronisé entre boutiques et e-shop, suivre les avis sur plusieurs plateformes, gérer les échantillons envoyés aux créateurs de contenu : ce sont des tâches opérationnelles répétitives, qui n'ont rien à voir avec la création ou la stratégie de marque. On peut les automatiser : vous restez la marque qui décide, valide et déclare. On détectera, on préparera, on proposera ; on ne déclarera ni ne facturera jamais à votre place.",
   painTitle: "Ce qui ralentit une marque entre deux lancements",
   painIntro:
-    "Sur une marque qui gère plusieurs canaux (boutiques, e-shop, revendeurs), ces tâches ne se font pas systématiquement sans un outil dédié — pas par manque de rigueur, par manque de temps.",
+    "Sur une marque qui gère plusieurs canaux (boutiques, e-shop, revendeurs), ces tâches ne se font pas systématiquement sans un outil dédié : pas par manque de rigueur, par manque de temps.",
   painPoints: [
     {
       title: "Le dossier réglementaire se prépare dans l'urgence à chaque référence",
-      description: "Sans processus dédié, la préparation du dossier CPNP/DIP (formule INCI, allergènes, allégations) ralentit chaque nouveau lancement.",
+      description: "Sans processus dédié, la préparation du dossier CPNP et du DIP (dossier d'information produit), avec la formule INCI (nomenclature des ingrédients), les allergènes et les allégations, ralentit chaque nouveau lancement.",
     },
     {
       title: "Le stock se désynchronise entre les canaux",
-      description: "Sans mise à jour continue, une vente en boutique n'est pas toujours répercutée sur l'e-shop — rupture en ligne malgré du stock ailleurs, ou l'inverse.",
+      description: "Sans mise à jour continue, une vente en boutique n'est pas toujours répercutée sur l'e-shop : rupture en ligne malgré du stock ailleurs, ou l'inverse.",
     },
     {
       title: "Les avis se dispersent sur plusieurs plateformes",
@@ -43,48 +43,44 @@ const contentFr: SectorContent = {
       description: "Sans outil dédié, les relances aux créateurs de contenu et les commandes des revendeurs s'accumulent en parallèle du e-commerce, au fil de l'eau.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on met en place",
+  automationsTitle: "Les automatisations qu'on peut construire pour vous",
   automationsIntro:
-    "On choisit 3 à 5 automatisations selon votre profil (marque mono-canal ou multi-canal, avec ou sans réseau de revendeurs) — jamais l'ensemble d'un coup. Cette page est générique : elle ne repose sur aucune référence client nominative.",
+    "On choisira avec vous 3 à 5 automatisations selon votre profil (marque mono-canal ou multi-canal, avec ou sans réseau de revendeurs), une à une plutôt que toutes ensemble. Cette page est générique : elle ne repose sur aucune référence client nominative.",
   automations: [
     {
       code: "W-LUXE-01",
       title: "Dossier réglementaire cosmétique préparé (CPNP/DIP)",
       description:
-        "Pour chaque nouvelle référence, l'IA lit la formule INCI, identifie les allergènes à déclarer et vérifie les allégations par rapport au dossier existant, puis prépare un dossier PDF prêt. Le dossier est validé et déclaré par votre toxicologue ou responsable conformité — jamais par NBHC, qui n'est ni évaluateur de sécurité ni organisme déclarant.",
+        "Pour chaque nouvelle référence, l'IA lira la formule INCI, identifiera les allergènes à déclarer et vérifiera les allégations par rapport au dossier existant, puis préparera un dossier PDF. Le dossier sera validé et déclaré par votre toxicologue ou responsable conformité, jamais par NBHC, qui n'est ni évaluateur de sécurité ni organisme déclarant.",
     },
     {
       code: "W-LUXE-02",
       title: "Synchro stock boutiques/e-shop",
       description:
-        "Chaque vente, en boutique ou sur l'e-shop, met à jour un stock global partagé, avec un réassort déclenché automatiquement sous un seuil que vous définissez. Vous validez chaque commande de réassort ; l'automatisation ne passe jamais commande à votre place.",
+        "Chaque vente, en boutique ou sur l'e-shop, mettra à jour un stock global partagé, avec un réassort proposé automatiquement sous un seuil que vous définirez. Vous validerez chaque commande de réassort ; l'automatisation ne passera jamais commande à votre place.",
     },
     {
       code: "W-LUXE-03",
       title: "Synthèse des avis clients multi-plateformes",
       description:
-        "Centralise les avis publiés sur vos différents canaux (Google, revendeurs, site propre) et prépare une synthèse des points récurrents, positifs et négatifs. Vous décidez des actions à mener ; l'automatisation ne répond jamais à un avis à votre place.",
+        "Les avis publiés sur vos différents canaux (Google, revendeurs, site propre) seront centralisés, avec une synthèse des points récurrents, positifs et négatifs. Vous déciderez des actions à mener ; l'automatisation ne répondra jamais à un avis à votre place.",
     },
     {
       code: "W-LUXE-04",
       title: "Suivi des échantillons envoyés aux influenceurs",
       description:
-        "Suit chaque envoi d'échantillon à un créateur de contenu et prépare une relance si le retour attendu (post, story) n'arrive pas dans le délai convenu. Votre équipe valide et envoie chaque relance.",
+        "Chaque envoi d'échantillon à un créateur de contenu sera suivi, et une relance préparée si le retour attendu (post, story) n'arrive pas dans le délai convenu. Votre équipe validera et enverra chaque relance.",
     },
     {
       code: "W-LUXE-05",
       title: "Commandes B2B revendeurs",
       description:
-        "Centralise les commandes reçues de vos revendeurs, vérifie le stock disponible et prépare un bon de commande ou une facture proforma. Vous validez avant tout envoi au revendeur.",
+        "Les commandes reçues de vos revendeurs seront centralisées, le stock disponible vérifié, et un bon de commande ou une facture proforma préparé. Vous validerez avant tout envoi au revendeur.",
     },
   ],
   geoTitle: "Partout en France",
   geoText:
     "L'offre s'adresse à toute marque de cosmétique ou de parfumerie en France, quel que soit son canal de distribution (boutiques en propre, e-shop, réseau de revendeurs, ou une combinaison des trois). Le diagnostic de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps.",
-  pricingTitle: "Tarification",
-  pricingIntro:
-    "Diagnostic gratuit de 30 minutes, systématique et sans engagement. Le dossier réglementaire, par exemple, démarre à 2 000 € HT — une automatisation sur mesure, connectée à vos outils de conformité.",
-  pricingNote: "Aucun résultat chiffré n'est promis : NBHC n'a aucune référence client dans le secteur cosmétique/parfumerie à ce jour.",
   faqTitle: "Questions fréquentes",
   faq: [
     {
@@ -98,15 +94,15 @@ const contentFr: SectorContent = {
         "Non. Elle détecte qu'un seuil de stock est atteint et prépare la commande de réassort ; c'est vous qui validez et déclenchez chaque commande.",
     },
     {
-      question: "Ça marche avec mon outil de gestion de stock ou mon CMS e-commerce actuel ?",
-      answer: "On se connecte aux outils que vous utilisez déjà quand c'est possible — l'objectif est de compléter votre organisation, pas de vous en faire changer.",
+      question: "Ça marche avec mon outil de gestion de stock ou mon outil de gestion de site e-commerce (CMS) actuel ?",
+      answer: "On se connecte aux outils que vous utilisez déjà quand c'est possible : vos outils restent les vôtres, l'automatisation s'y ajoute.",
     },
   ],
   ctaText:
-    "30 minutes pour identifier ce qui vous prend le plus de temps entre la conformité réglementaire, la synchronisation du stock et le suivi des revendeurs, et voir si une automatisation vaut le coup pour votre marque.",
-  ctaButton: "Réserver mon diagnostic gratuit →",
+    "30 minutes pour identifier ce qui vous prend le plus de temps entre la conformité réglementaire, la synchronisation du stock et le suivi des revendeurs, et voir ce qu'une automatisation changerait pour votre marque.",
+  ctaButton: "Réserver mon diagnostic gratuit",
   diagnosticNote: "30 minutes, gratuit, sans engagement.",
-  relatedSectorsTitle: "Autres secteurs accompagnés",
+  relatedSectorsTitle: "Les autres métiers",
   relatedSectors: [
     { label: "Salons de coiffure", href: "/fr/automatisation-salon-de-coiffure" },
     { label: "Officines de pharmacie", href: "/fr/automatisation-pharmacie" },
@@ -116,21 +112,21 @@ const contentFr: SectorContent = {
 };
 
 const contentEn: SectorContent = {
-  eyebrow: "COSMETICS & FRAGRANCE BRANDS",
+  eyebrow: "Cosmetics and fragrance brands",
   h1: "A lagging regulatory file shouldn't mean a launch left waiting",
   intro:
-    "Preparing a CPNP file for every new reference, keeping stock in sync between stores and your e-shop, tracking reviews across platforms, managing samples sent to content creators: these are repetitive operational tasks that have nothing to do with creating or steering the brand. We automate them — you stay the brand that decides, validates and files. We detect, prepare, propose — we never file or bill on your behalf.",
+    "Preparing a CPNP (EU cosmetic products notification portal) file for every new reference, keeping stock in sync between stores and your e-shop, tracking reviews across platforms, managing samples sent to content creators: these are repetitive operational tasks that have nothing to do with creating or steering the brand. We can automate them: you stay the brand that decides, validates and files. We will detect, prepare and propose; we will never file or bill on your behalf.",
   painTitle: "What slows a brand down between two launches",
   painIntro:
-    "For a brand running several channels (stores, e-shop, resellers), these tasks don't happen systematically without a dedicated tool — not for lack of rigor, for lack of time.",
+    "For a brand running several channels (stores, e-shop, resellers), these tasks don't happen systematically without a dedicated tool: not for lack of rigor, for lack of time.",
   painPoints: [
     {
       title: "The regulatory file gets prepared under pressure for every reference",
-      description: "Without a dedicated process, preparing the CPNP/PIF file (INCI formula, allergens, claims) slows down every new launch.",
+      description: "Without a dedicated process, preparing the CPNP file and the PIF (product information file), with the INCI (ingredient nomenclature) formula, allergens and claims, slows down every new launch.",
     },
     {
       title: "Stock drifts out of sync across channels",
-      description: "Without continuous updates, an in-store sale isn't always reflected on the e-shop — an online shortage despite stock elsewhere, or the reverse.",
+      description: "Without continuous updates, an in-store sale isn't always reflected on the e-shop: an online shortage despite stock elsewhere, or the reverse.",
     },
     {
       title: "Reviews scatter across several platforms",
@@ -141,48 +137,44 @@ const contentEn: SectorContent = {
       description: "Without a dedicated tool, follow-ups with content creators and reseller orders pile up alongside e-commerce, handled as they come.",
     },
   ],
-  automationsTitle: "The automations we set up",
+  automationsTitle: "The automations we can build for you",
   automationsIntro:
-    "We pick 3-5 automations based on your profile (single-channel or multi-channel brand, with or without a reseller network) — never all at once. This page is generic: it relies on no named client reference.",
+    "We will pick 3-5 automations with you, based on your profile (single-channel or multi-channel brand, with or without a reseller network), one at a time rather than all together. This page is generic: it relies on no named client reference.",
   automations: [
     {
       code: "W-LUXE-01",
       title: "Cosmetic regulatory file prepared (CPNP/PIF)",
       description:
-        "For every new reference, the AI reads the INCI formula, identifies allergens to declare and checks claims against the existing file, then prepares a ready PDF file. The file is validated and filed by your toxicologist or compliance lead — never by NBHC, which is neither a cosmetic safety assessor nor a filing body.",
+        "For every new reference, the AI will read the INCI formula, identify allergens to declare and check claims against the existing file, then prepare a PDF file. The file will be validated and filed by your toxicologist or compliance lead, never by NBHC, which is neither a cosmetic safety assessor nor a filing body.",
     },
     {
       code: "W-LUXE-02",
       title: "Multi-store/e-shop stock sync",
       description:
-        "Every sale, in-store or on the e-shop, updates a shared global stock, with restocking triggered automatically below a threshold you define. You approve every restock order; the automation never places an order on your behalf.",
+        "Every sale, in-store or on the e-shop, will update a shared global stock, with restocking proposed automatically below a threshold you define. You will approve every restock order; the automation will never place an order on your behalf.",
     },
     {
       code: "W-LUXE-03",
       title: "Multi-platform review summary",
       description:
-        "Centralizes reviews published across your channels (Google, resellers, own site) and prepares a summary of recurring points, positive and negative. You decide on the actions to take; the automation never replies to a review on your behalf.",
+        "Reviews published across your channels (Google, resellers, own site) will be centralized, with a summary of recurring points, positive and negative. You will decide on the actions to take; the automation will never reply to a review on your behalf.",
     },
     {
       code: "W-LUXE-04",
       title: "Influencer sample tracking",
       description:
-        "Tracks every sample sent to a content creator and prepares a follow-up if the expected return (post, story) doesn't arrive within the agreed timeframe. Your team approves and sends every follow-up.",
+        "Every sample sent to a content creator will be tracked, and a follow-up prepared if the expected return (post, story) doesn't arrive within the agreed timeframe. Your team will approve and send every follow-up.",
     },
     {
       code: "W-LUXE-05",
       title: "B2B reseller orders",
       description:
-        "Centralizes orders received from your resellers, checks available stock and prepares a purchase order or proforma invoice. You approve before anything is sent to the reseller.",
+        "Orders received from your resellers will be centralized, available stock checked, and a purchase order or proforma invoice prepared. You will approve before anything is sent to the reseller.",
     },
   ],
   geoTitle: "Anywhere in France",
   geoText:
     "The offer is open to any cosmetics or fragrance brand in France, whatever its distribution channel (own stores, e-shop, reseller network, or a mix of the three). The 30-minute diagnostic identifies the specific tasks costing you the most time.",
-  pricingTitle: "Pricing",
-  pricingIntro:
-    "Free 30-minute diagnostic, systematic and with no commitment. The regulatory file, for instance, starts at €2,000 excl. VAT — a custom automation, connected to your compliance tools.",
-  pricingNote: "No numeric result is promised: NBHC has no client reference in the cosmetics/fragrance sector to date.",
   faqTitle: "Frequently asked questions",
   faq: [
     {
@@ -195,15 +187,15 @@ const contentEn: SectorContent = {
       answer: "No. It detects that a stock threshold has been reached and prepares the restock order; you approve and trigger every order.",
     },
     {
-      question: "Does this work with my current stock management tool or e-commerce CMS?",
-      answer: "We connect to the tools you already use when possible — the goal is to complete your setup, not make you switch.",
+      question: "Does this work with my current stock management tool or e-commerce content management system (CMS)?",
+      answer: "We connect to the tools you already use when possible: your tools stay yours, the automation adds to them.",
     },
   ],
   ctaText:
-    "30 minutes to identify what's taking up the most of your time between regulatory compliance, stock sync and reseller tracking, and see whether automation is worth it for your brand.",
-  ctaButton: "Book my free diagnostic →",
+    "30 minutes to identify what's taking up the most of your time between regulatory compliance, stock sync and reseller tracking, and see what automation would change for your brand.",
+  ctaButton: "Book my free diagnostic",
   diagnosticNote: "30 minutes, free, no commitment.",
-  relatedSectorsTitle: "Other sectors we support",
+  relatedSectorsTitle: "Other trades",
   relatedSectors: [
     { label: "Hair salons", href: "/en/automatisation-salon-de-coiffure" },
     { label: "Pharmacies", href: "/en/automatisation-pharmacie" },
@@ -254,16 +246,7 @@ export default async function Page({
       <SectorPageContent locale={locale} content={content} />
       <JsonLd
         data={[
-          serviceSchema(locale as "fr" | "en", [
-            {
-              name: "Sur Mesure Léger",
-              price: "2000",
-              description: isFr
-                ? "Automatisation sur mesure (dossier réglementaire CPNP/DIP) pour marque de cosmétique, connectée à vos outils de conformité"
-                : "Custom automation (CPNP/DIP regulatory file) for cosmetics brands, connected to your compliance tools",
-              url: pageUrl,
-            },
-          ]),
+          serviceSchema(locale as "fr" | "en"),
           breadcrumbSchema([
             { name: isFr ? "Accueil" : "Home", url: `https://nbhc.fr/${locale}` },
             { name: isFr ? "Marques de cosmétique & parfumerie" : "Cosmetics & fragrance brands", url: pageUrl },

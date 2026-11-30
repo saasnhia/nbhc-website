@@ -10,11 +10,11 @@ export async function generateMetadata({
   const isFr = locale === "fr";
 
   const title = isFr
-    ? "FAQ — Questions fréquentes · NBHC Studio IA"
-    : "FAQ — Frequently asked questions · NBHC AI Studio";
+    ? "FAQ · NBHC — Logiciels métier et outils sur mesure"
+    : "FAQ · NBHC — Business software and custom tools";
   const description = isFr
-    ? "Tarifs, délais, RGPD, intégrations… toutes les réponses sur nos workflows IA sur mesure et nos SaaS Devizly et Vlogyz."
-    : "Pricing, timelines, GDPR, integrations… everything you need to know about our custom AI workflows and our SaaS products Devizly and Vlogyz.";
+    ? "Les questions qu’on nous pose sur NBHC, Devizly, Vlogyz et les outils sur mesure."
+    : "The questions we get asked about NBHC, Devizly, Vlogyz and custom tools.";
 
   return {
     title,

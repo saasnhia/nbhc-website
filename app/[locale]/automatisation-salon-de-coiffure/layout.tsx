@@ -13,7 +13,7 @@ export async function generateMetadata({
     ? "Automatisation IA pour salons de coiffure | NBHC"
     : "AI automation for hair salons | NBHC";
   const description = isFr
-    ? "IA téléphonique de prise de RDV, relance et rappel WhatsApp, fiche cliente, cartes cadeaux, anti no-show : NBHC prépare, vous restez la coiffeuse ou le salon qui décide. Diagnostic gratuit 30 min."
+    ? "IA téléphonique de prise de rendez-vous, relance et rappel WhatsApp, fiche cliente, cartes cadeaux, anti no-show : NBHC prépare, vous restez la coiffeuse ou le salon qui décide. Diagnostic gratuit 30 min."
     : "AI phone booking, WhatsApp reminders and follow-ups, client files, gift cards, no-show prevention: NBHC prepares, you stay the salon that decides. Free 30-min diagnostic.";
 
   return {

@@ -1,549 +1,140 @@
 {
   "nav": {
-    "howItWorks": "How it works",
+    "howItWorks": "Method",
     "sectors": "Who it's for",
-    "pricing": "Pricing",
     "faq": "FAQ",
     "blog": "Blog",
-    "cta": "Free diagnostic",
-    "contact": "Contact"
+    "cta": "Book a call",
+    "contact": "Contact",
+    "products": "Products",
+    "custom": "Custom tools"
   },
   "hero": {
-    "eyebrow": "AI STUDIO · CUSTOM AUTOMATION",
-    "titleLine1": "AI is everywhere.",
-    "titleLine2": "Except in your business.",
-    "titleLine3": "We fix that.",
-    "subtitle": "You spend hours on tasks AI handles in seconds. We take care of it — free diagnostic, measurable results, zero tech jargon.",
-    "ctaPrimary": "Free diagnostic — 30 min",
-    "ctaSecondary": "See how it works",
-    "trust1": "🇫🇷 Mistral, French AI model",
-    "trust2": "⚡ Custom automation",
-    "trust3": "🔓 You own everything",
-    "flow": {
-      "center": "Automated by NBHC",
-      "tabs": {
-        "emails": "Email comes in → it's handled",
-        "leads": "Lead comes in → they're followed up",
-        "reports": "Your data → a report ready",
-        "custom": "A repetitive task → it's gone"
+    "titleLine1": "We build business software.",
+    "titleLine2": "The next one can be yours.",
+    "subtitle": "Devizly is live, Vlogyz has a waiting list. And for your company, a custom tool built around your rules.",
+    "ctaPrimary": "Talk about your tool",
+    "ctaSecondary": "See the products",
+    "ctaNote": "30 minutes, free",
+    "tiles": {
+      "devizly": {
+        "name": "Devizly",
+        "what": "Quotes and invoices for freelancers. On screen, a demonstration client.",
+        "status": "Live",
+        "alt": "Real Devizly screen: a quote as the client receives it"
       },
-      "emails": {
-        "before": {
-          "title": "200 emails/day",
-          "sub": "Read, sort, reply — 2h wasted every morning"
-        },
-        "after": {
-          "title": "Inbox under control",
-          "sub": "Sorted, filed, draft reply — in real time"
-        }
-      },
-      "leads": {
-        "before": {
-          "title": "Lost prospects",
-          "sub": "No time to follow up, unanswered quotes"
-        },
-        "after": {
-          "title": "Automated pipeline",
-          "sub": "Qualified, quote sent, follow-up D+3/D+7/D+14"
-        }
-      },
-      "reports": {
-        "before": {
-          "title": "Manual reporting",
-          "sub": "Spreadsheets, copy-paste, 4h every week"
-        },
-        "after": {
-          "title": "Automatic report",
-          "sub": "5 sources compiled, anomalies flagged, PDF every Monday"
-        }
-      },
-      "custom": {
-        "before": {
-          "title": "Manual processes",
-          "sub": "The same steps, every day, for years"
-        },
-        "after": {
-          "title": "Automated",
-          "sub": "24/7, zero errors — you steer, AI executes"
-        }
-      }
-    }
-  },
-  "whyNow": {
-    "eyebrow": "THE TRUTH",
-    "title": "AI changes everything. And you see it.",
-    "subtitle": "You see AI news every day. But concretely, how do you take advantage of it when running a firm, a job site, an agency? That's exactly what we answer.",
-    "panel1Title": "You're losing time",
-    "panel1Text": "Manual quotes, forgotten follow-ups, copy-paste reporting.",
-    "panel1Alt": "A workstation seen from three quarters, on a dark platform edged with gold: a stack of sheets, a single sheet lying flat, and an hourglass.",
-    "panel1LabelGroupe": "quotes, follow-ups, reporting",
-    "panel2Title": "Where to start?",
-    "panel2Text": "100 AI tools on the market, none tailored to your trade.",
-    "panel2Alt": "A heap of identical cubic blocks on a plinth, next to two twin slabs separated by a gap edged with gold on either side; two blocks rest across the gap, wider than it is.",
-    "panel2LabelOutils": "AI tools",
-    "panel2LabelMetier": "your trade",
-    "panel3Title": "Your competitors are getting started",
-    "panel3Text": "While you hesitate, others are already automating.",
-    "panel3Alt": "Two identical crates on a gold-edged plinth: the left one is closed, the right one is open with its lid taken off and leaning against its side on the ground, and a golden mass fills the bottom of its interior.",
-    "panel3LabelVous": "you",
-    "panel3LabelAutres": "others"
-  },
-  "sectors": {
-    "eyebrow": "WHO IT'S FOR",
-    "title": "We automate the tasks of your trade.",
-    "subtitle": "Every sector has its repetitive tasks. We know them, we automate them.",
-    "sportName": "Gyms & wellness centers",
-    "sportPain": "No-shows on classes, memberships never followed up, front desk overwhelmed during treatments.",
-    "sportSolution": "We automate reminders, membership follow-ups and appointment booking.",
-    "sportFootnote": "From €200 excl. VAT",
-    "sportHref": "/automatisation-salle-de-sport",
-    "sportAssoName": "Sports associations",
-    "sportAssoPain": "Certificates to collect, dues never followed up, notices sent one by one.",
-    "sportAssoSolution": "We automate sign-ups, follow-ups and notices. Solidarity offer from €1,000 excl. VAT.",
-    "sportAssoFootnote": "From €1,000 excl. VAT · non-profit offer",
-    "sportAssoHref": "/automatisation-association-sportive",
-    "garageName": "Garages & body shops",
-    "garagePain": "Missed calls in the shop, quotes never followed up, service reminders never sent.",
-    "garageSolution": "We automate phone reception, quote follow-ups and service reminders.",
-    "garageFootnote": "From €200 excl. VAT",
-    "garageHref": "/automatisation-garage-automobile",
-    "btpName": "Trades & Construction",
-    "btpPain": "Manual quotes, follow-ups never sent, late invoicing.",
-    "btpSolution": "We automate your quotes, follow-ups and billing. Live in 2-3 weeks.",
-    "btpFootnote": "From €2,000 excl. VAT",
-    "btpHref": "/automatisation-artisan-btp",
-    "formationName": "Training organizations",
-    "formationPain": "OPCO files stuck, attendance sheets to archive, a Qualiopi audit coming up.",
-    "formationSolution": "We automate OPCO tracking, attendance and notices. You stay the decision-maker.",
-    "formationFootnote": "From €2,000 excl. VAT",
-    "formationHref": "/automatisation-organisme-formation",
-    "pharmaName": "Pharmacies",
-    "pharmaPain": "BPM-eligible patients undetected, shortages found too late, payer rejections piling up.",
-    "pharmaSolution": "We automate detection, alerts and rejection sorting. You decide and bill.",
-    "pharmaFootnote": "From €2,000 excl. VAT",
-    "pharmaHref": "/automatisation-pharmacie",
-    "opticienName": "Optical stores",
-    "opticienPain": "Clients due for renewal never followed up, ready orders with no notification, stock out of sync between stores.",
-    "opticienSolution": "We automate renewal follow-up, order tracking and multi-store stock. You examine and sell.",
-    "opticienFootnote": "From €2,000 excl. VAT",
-    "opticienHref": "/automatisation-opticien",
-    "learnMore": "Learn more →",
-    "outroText": "Your sector not listed? The free diagnostic lets us see if we can help.",
-    "outroCta": "Book my diagnostic →",
-    "garageLabelAccueil": "automated phone reception",
-    "garageLabelFiche": "the form fills itself",
-    "pharmaLabelTri": "sorting, automated",
-    "pharmaLabelDecision": "you decide and bill",
-    "btpLabelDevis": "quotes by hand",
-    "btpLabelRelance": "sent on its own",
-    "formationLabelDossier": "paper sign-in",
-    "formationLabelSuivi": "file closed",
-    "opticienLabelRelance": "follow-up missed",
-    "opticienLabelPrete": "order ready",
-    "sportLabelNoshow": "class no-show",
-    "sportLabelRappel": "reminder sent",
-    "sportAssoLabelCertificat": "certificate missing",
-    "sportAssoLabelDossier": "file completed"
-  },
-  "showcase": {
-    "eyebrow": "IN ACTION",
-    "title": "Your sector's flagship automation",
-    "subtitle": "Every sector has its own flagship automation — not a generic bundle. Pick yours to see exactly how it works, step by step, and what it changes for your team.",
-    "tablistLabel": "Automations by sector",
-    "howLabel": "How it works",
-    "roiLabel": "What it changes",
-    "tabs": {
-      "garage": {
-        "label": "Garage",
-        "name": "AI phone booking assistant",
-        "benefit": "Picks up after 3 rings, qualifies the request, offers a real slot from the schedule. Every booking stays validated by you before confirmation.",
-        "roi": "A call that goes unanswered is often a customer who hangs up and calls the next garage — your shop team no longer has to choose between the lift and the phone.",
-        "flow": [
-          "Call goes unanswered",
-          "AI qualifies the request",
-          "Real slot offered",
-          "You approve the booking"
-        ]
-      },
-      "restaurant": {
-        "label": "Restaurant",
-        "name": "AI phone reservation assistant",
-        "benefit": "Picks up during the rush or outside opening hours, takes the reservation, confirms by SMS. The schedule stays yours.",
-        "roi": "Nearly 70% of restaurants deal with no-shows, up to 10-15% of an evening's revenue lost (Le Progrès, 2026) — the reservation books and confirms itself.",
-        "flow": [
-          "Call comes in mid-rush",
-          "AI takes the reservation",
-          "SMS confirmation sent",
-          "Your schedule stays in control"
-        ]
-      },
-      "pharmacie": {
-        "label": "Pharmacy",
-        "name": "BPM-eligible patient detection",
-        "benefit": "Flags patient records eligible for the Shared Medication Review. Written patient consent required before any interview.",
-        "roi": "Without automatic detection, spotting eligible patients depends on the team's memory or availability — the automation does it continuously, you decide who to contact.",
-        "flow": [
-          "Patient base analyzed",
-          "BPM-eligible profiles flagged",
-          "Invitation prepared",
-          "Consent + consultation led by you"
-        ]
-      },
-      "coiffure": {
-        "label": "Hair salon",
-        "name": "AI phone booking assistant",
-        "benefit": "Picks up mid-cut or outside opening hours, books the appointment, offers a real slot from the schedule. Every booking stays validated by you before confirmation.",
-        "roi": "The stylist stays at the chair — booking calls no longer interrupt between clients.",
-        "flow": [
-          "Call comes in mid-cut",
-          "AI qualifies the request",
-          "Real slot offered",
-          "You approve the booking"
-        ]
-      },
-      "opticien": {
-        "label": "Optical",
-        "name": "Detecting and following up clients due for renewal",
-        "benefit": "Cross-checks the client base against the last purchase or exam date, flags who's due for renewal and prepares a personalized follow-up. The eye exam always stays led by you.",
-        "roi": "10% of glasses wearers haven't renewed in over 5 years (ROF, France, 2025) — automated follow-up finds them before a competitor does.",
-        "flow": [
-          "Last purchase or exam cross-checked",
-          "Client due for renewal identified",
-          "Personalized follow-up sent",
-          "You welcome the client in-store"
-        ]
-      },
-      "btp": {
-        "label": "BTP",
-        "name": "AI-assisted quote generation",
-        "benefit": "You describe the job in plain language, the automation prepares a structured quote with all mandatory legal mentions. You adjust and approve before sending.",
-        "roi": "Between quotes, follow-ups and invoicing, admin eats into time that should go to the job site — the quote goes out without touching a keyboard after a day on-site.",
-        "flow": [
-          "Job described out loud",
-          "Structured quote generated",
-          "Legal mentions included",
-          "You adjust and send"
-        ]
-      },
-      "formation": {
-        "label": "Training",
-        "name": "Centralizing evidence for the Qualiopi audit",
-        "benefit": "Every document already produced is automatically filed under the matching Qualiopi indicator, with a dashboard of gaps. You judge whether evidence is sufficient, the auditor decides.",
-        "roi": "Less time on Qualiopi paperwork, more time on teaching.",
-        "flow": [
-          "Sign-in sheets & evidence produced",
-          "Filed by Qualiopi indicator",
-          "Gaps identified",
-          "You review before the audit"
-        ]
-      },
-      "cosmetique": {
-        "label": "Cosmetics",
-        "name": "CPNP/DIP regulatory file prepared",
-        "benefit": "The AI reads the INCI formula, flags allergens to declare and checks claims, then prepares a ready file. Your safety officer validates and files it — never NBHC.",
-        "roi": "CPNP notification takes 2-3 weeks once the file is complete (The Regulatory Company) — the AI prepares it while the team stays on creative work.",
-        "flow": [
-          "INCI formula read",
-          "Allergens & claims checked",
-          "PDF file prepared",
-          "Your safety officer validates and files"
-        ]
-      },
-      "sport": {
-        "label": "Fitness",
-        "name": "Class reminders + dynamic waitlist",
-        "benefit": "SMS reminder 24h before each class. If someone cancels, the freed spot is automatically offered to the waitlist, in order.",
-        "roi": "A cancelled class no longer stays half-empty — the spot fills itself back in.",
-        "flow": [
-          "Cancellation detected",
-          "Spot offered to the waitlist",
-          "First to respond confirmed",
-          "The class stays full"
-        ]
+      "vlogyz": {
+        "name": "Vlogyz",
+        "what": "Video editing for creators",
+        "status": "Waiting list",
+        "alt": "Frame from a Vlogyz presentation video: four detected keywords and their illustration shots"
       }
     },
-    "demoStage": {
-      "prev": "Previous",
-      "next": "Next",
-      "stepsAriaLabel": "Demo steps"
-    },
-    "demos": {
-      "garage": {
-        "ariaLabel": "Demo: AI phone booking assistant for garages",
-        "step1Title": "A call comes in, nobody can pick up",
-        "step1Caption": "Your mechanics are under the lift — the caller reaches an active call forward, not a voicemail.",
-        "step2Title": "The AI understands the request and checks your schedule",
-        "workflowLabels": [
-          "Incoming call",
-          "Voice transcription",
-          "The AI understands the request",
-          "Checks the schedule and offers a slot"
-        ],
-        "conversation": [
-          {
-            "speaker": "ia",
-            "text": "Garage du Centre, hello."
-          },
-          {
-            "speaker": "client",
-            "text": "I'd like an appointment for a service."
-          },
-          {
-            "speaker": "ia",
-            "text": "Thursday 2pm work for you?"
-          },
-          {
-            "speaker": "client",
-            "text": "Perfect."
-          }
-        ],
-        "step3Title": "You confirm with one click",
-        "step3Caption": "Nothing is written to your schedule until you confirm — you adjust or approve, never the other way around.",
-        "validationCardTitle": "New appointment",
-        "validationLines": [
-          {
-            "label": "Client",
-            "value": "Mr. Dupont"
-          },
-          {
-            "label": "Reason",
-            "value": "Service"
-          },
-          {
-            "label": "Slot",
-            "value": "Thursday 2pm"
-          }
-        ],
-        "validateLabel": "Confirm appointment",
-        "confirmedLabel": "Appointment confirmed ✓"
-      }
-    },
-    "premium": {
-      "validate": "Approve",
-      "hint": "It is waiting for your approval — nothing is sent without it.",
-      "ariaLabel": "Interactive demo, keyboard operable",
-      "steps": {
-        "garage": [
-          "The call comes in",
-          "The assistant answers",
-          "It understands the request",
-          "It checks the schedule",
-          "It offers a slot",
-          "It drafts the booking",
-          "You approve",
-          "The outcome"
-        ],
-        "restaurant": [
-          "The call comes in",
-          "The assistant answers",
-          "It understands the request",
-          "It checks the floor plan",
-          "It offers a time",
-          "It records the booking",
-          "You approve",
-          "The outcome"
-        ],
-        "coiffure": [
-          "The call comes in",
-          "The assistant answers",
-          "It understands the request",
-          "It checks the schedule",
-          "It offers a slot",
-          "It drafts the booking",
-          "You approve",
-          "The outcome"
-        ],
-        "pharmacie": [
-          "Your patient list",
-          "The eligibility criterion",
-          "The AI scans the list",
-          "Eligible patients",
-          "A suggestion",
-          "You choose",
-          "You approve",
-          "The outcome"
-        ],
-        "opticien": [
-          "Your customer file",
-          "The renewal criterion",
-          "The AI scans the file",
-          "Equipment due for renewal",
-          "Suggested reminders",
-          "You choose who to contact",
-          "You approve",
-          "The outcome"
-        ],
-        "formation": [
-          "Your evidence, scattered",
-          "The indicators",
-          "Each item finds its place",
-          "The file takes shape",
-          "What is still missing",
-          "You fill the gaps",
-          "You approve",
-          "The outcome"
-        ],
-        "cosmetique": [
-          "The product formula",
-          "The dossier sections",
-          "The dossier assembles",
-          "Compliance check",
-          "What needs a decision",
-          "You decide",
-          "You approve",
-          "The outcome"
-        ],
-        "btp": [
-          "The customer request",
-          "The quote fills in",
-          "The total adds up",
-          "Discount applied",
-          "A draft, not a send",
-          "You review",
-          "You approve",
-          "The outcome"
-        ],
-        "sport": [
-          "The class schedule",
-          "A full class",
-          "Reminders go out",
-          "A spot opens up",
-          "Next on the list",
-          "The suggestion",
-          "You approve",
-          "The outcome"
-        ]
-      }
+    "custom": {
+      "name": "Custom tools",
+      "what": "The tool built around your rules",
+      "status": "One project under way"
     }
   },
   "howItWorks": {
-    "eyebrow": "HOW IT WORKS",
-    "title": "From diagnostic to result. No jargon.",
-    "subtitle": "Four clear steps, no surprises. This is the path of a custom automation. You know what will be done, when, and how much it costs.",
-    "step1Number": "01",
-    "step1Title": "We understand your daily life",
-    "step1Desc": "We identify the tasks wasting your time, evaluate whether AI can help.",
-    "step1Badge": "30 min · Free",
-    "step2Number": "02",
-    "step2Title": "We design your solution",
-    "step2Desc": "We audit your tools, the quality of your data, and design the workflow architecture. You know exactly what will be built before you sign.",
-    "step2Badge": "1-2 weeks",
-    "step3Number": "03",
+    "title": "From the first call to delivery",
+    "subtitle": "Four steps, each with what you have in hand at the end.",
+    "step1Title": "We understand your day-to-day",
+    "step1Desc": "You show what gets redone by hand. We tell you whether a tool can take it over.",
+    "step1Badge": "first call",
+    "step2Title": "We design your tool",
+    "step2Desc": "We look at your data and your software, then write down what will be built. You approve it before the build starts.",
+    "step2Badge": "in writing",
     "step3Title": "We build and test on your real cases",
-    "step3Desc": "We build the workflow, calibrate the AI on your business vocabulary. Not a prototype — a system that runs.",
-    "step3Badge": "2-5 weeks",
-    "step4Number": "04",
-    "step4Title": "We deliver, you decide what's next",
-    "step4Desc": "The build is tested and delivered. If you want us to keep going, the support plan takes over — it's never forced.",
-    "step4Badge": "Delivery + optional support",
-    "illustrationAlt": "A chain of four steps on a gold-edged plinth, linked by a dotted golden path ending in an arrow. 01: an open folder with three tabs and a pencil laid across it. 02: a drawing board tilted on two legs, a sheet on it, a set square. 03: an open casing with a part standing inside, a screwdriver and three screws lined up in front. 04: a file holder with three folders filed upright, its front edge underlined in gold. Between the second and third step, an upright sheet bearing a golden band. After the fourth, the dotted path breaks and resumes as a detached segment.",
-    "legendeSignature": "before you sign",
-    "labelSysteme": "a system that runs",
-    "labelOptionnel": "optional support"
+    "step3Desc": "The tool is tuned to your vocabulary and your rules, then tried on your real files before delivery.",
+    "step3Badge": "on your real cases",
+    "step4Title": "We deliver, you decide what’s next",
+    "step4Desc": "The tool is tested and delivered. Ongoing support is optional, never imposed.",
+    "step4Badge": "then you decide",
+    "stepLabel": "Step {n}",
+    "outLabel": "What you walk away with",
+    "step1Out": "A clear answer: a tool can help, or not",
+    "step2Out": "A document: what will be built, and at what price",
+    "step3Out": "The tool, tried on your own files",
+    "step4Out": "The tool in service, and everything built for you"
   },
   "products": {
-    "eyebrow": "OUR PRODUCTS",
-    "title": "We don't just consult. We build.",
-    "subtitle": "Our SaaS prove we know how to build complete products — from concept to deployment.",
+    "title": "Devizly is live. Vlogyz is on its way.",
+    "subtitle": "Two pieces of software we design and develop ourselves. The images come from the products or their presentation video, not from a redrawn mock-up: each caption says what it shows.",
     "devizlyName": "Devizly",
-    "devizlyDesc": "AI-powered quote and invoice platform. Factur-X compliant, electronic signature, Stripe payment.",
-    "devizlyBadge": "In production",
-    "devizlyLink": "devizly.fr",
+    "devizlyBadge": "Live",
+    "devizlyLink": "Open devizly.fr",
     "vlogyzName": "Vlogyz",
-    "vlogyzDesc": "AI video editing platform. Transcription, smart cuts, subtitles, motion design, virality score.",
-    "vlogyzBadge": "Coming soon",
-    "vlogyzLink": "vlogyz.com"
-  },
-  "pricing": {
-    "eyebrow": "PRICING",
-    "title": "Transparent. No hidden asterisks.",
-    "subtitle": "Every project starts with a free 30-minute diagnostic, no commitment.",
-    "ctaButton": "See the full grid and simulate your price →",
-    "footnote2": "Infrastructure costs (n8n, Mistral): €80-300/month, billed by NBHC — mandatory, unlike the support plan.",
-    "footnote3": "NBHC support (updates, security, maintenance, training): €90 to €800/month depending on your situation, paid to NBHC. Without it, nobody monitors or updates your automation after delivery."
-  },
-  "differentiators": {
-    "eyebrow": "WHY NBHC",
-    "title": "What sets us apart.",
-    "block1Icon": "🇫🇷",
-    "block1Title": "Sovereign AI engine",
-    "block1Desc": "We build on Mistral, the French AI model, hosted in the EU. Third-party tools connected to your business stay yours.",
-    "block2Icon": "🎯",
-    "block2Title": "Your price, not an average",
-    "block2Desc": "The price depends on exactly what you ask for — not a blended average grid copied across other clients. Size, automation type, volume: those are the criteria that set the price.",
-    "block3Icon": "🔓",
-    "block3Title": "You're the owner",
-    "block3Desc": "The workflow, prompts, architecture — it all belongs to you. If you leave, you keep everything.",
-    "block4Icon": "🔍",
-    "block4Title": "Regulation changes, we track it",
-    "block4Desc": "In regulated sectors, regulatory monitoring is part of the support plan. Updates and fixes continue as long as it stays active."
+    "vlogyzBadge": "Waiting list",
+    "vlogyzLink": "Join the waiting list",
+    "devizlyFor": "Quotes and invoices for freelancers and tradespeople",
+    "vlogyzFor": "Video editing for content creators",
+    "devizlySteps": [
+      "You describe the job in plain language",
+      "Devizly drafts the quote, you adjust it",
+      "The client signs online and pays through Stripe"
+    ],
+    "devizlyNote": "Invoices come out in Factur-X, an electronic invoice format.",
+    "vlogyzSteps": [
+      "You upload the raw footage",
+      "Vlogyz transcribes, cuts silences and adds subtitles",
+      "The video comes out in vertical format, with b-roll and animated titles"
+    ],
+    "vlogyzNote": "Not open to the public yet: the waiting list is on vlogyz.com.",
+    "devizlyAlt1": "Devizly “New quote” screen: the job described in plain language on the left, the quote lines on the right",
+    "devizlyAlt2": "The quote as the client receives it: lines, total, buttons to pay, accept and sign",
+    "devizlyBar2": "The quote, client side",
+    "devizlyCaption": "Real Devizly screens, with a demonstration account and clients. The interface is in French.",
+    "vlogyzAlt1": "Frame from a Vlogyz presentation video: four keywords detected in the voice, and the illustration shot chosen for each",
+    "vlogyzBar1": "Vlogyz presentation video",
+    "vlogyzCaption": "Frame taken from a Vlogyz presentation video. The application is not open to the public yet.",
+    "devizlyBar1": "Devizly, new quote"
   },
   "faq": {
-    "eyebrow": "FAQ",
-    "title": "Questions we're asked.",
-    "subtitle": "And if you have more, the free diagnostic is exactly for that.",
-    "q1": "I don't know anything about AI, is that a problem?",
-    "a1": "Not at all. That's exactly why we exist. We handle the entire technical side. You just explain your trade and what's taking up your time.",
-    "q2": "How long before I see results?",
-    "a2": "Between 1 and 5 weeks depending on complexity. A standardized automation (Essentiel) is delivered in 1-2 weeks. A custom automation integrated with your tools (Sur Mesure Léger) takes 2-5 weeks.",
-    "q3": "What exactly is a 'workflow'?",
-    "a3": "A chain of automated actions. For example: an email arrives → AI reads it → classifies it → generates a reply → submits it for your validation. All without you lifting a finger.",
-    "q4": "What if it doesn't work?",
-    "a4": "The free diagnostic exists exactly for that: we assess together whether AI can really help in your case. If we think not, we tell you honestly.",
-    "q5": "Is my data safe?",
-    "a5": "Yes. We use Mistral, a French AI model, hosted in the EU, GDPR-compliant.",
-    "q6": "What's the difference with ChatGPT?",
-    "a6": "ChatGPT is a generalist assistant. We build automated systems specific to your trade, connected to your tools, running 24/7 without you having to open anything."
-  },
-  "ctaFinal": {
-    "title": "Ready to automate what's taking your time?",
-    "subtitle": "30 minutes. Free. No commitment. Together we look at what AI can change in your day-to-day.",
-    "button": "Book my free diagnostic →"
+    "title": "The questions we get asked",
+    "subtitle": "For the others, the first call is made for that.",
+    "q1": "Is NBHC an agency or a software publisher?",
+    "a1": "Both. We develop our own products: Devizly, already live, and Vlogyz, not open yet. And we build custom tools for companies. What we learn on our products serves the custom tools.",
+    "q2": "What is a custom tool, concretely?",
+    "a2": "Software built around your rules: your prices, your special cases, your way of preparing a quote or an invoice. It builds on your existing data and you and your team keep control of every decision.",
+    "q3": "How much does it cost?",
+    "a3": "The first call is free. After that, scope and price are written down before we start: you know what will be built and what you will pay.",
+    "q4": "Who owns the tool once delivered?",
+    "a4": "You do. What we build for you belongs to you, and you keep it if the collaboration ends.",
+    "q5": "What if a tool is not the right answer?",
+    "a5": "We tell you during the first call. A well-kept spreadsheet or off-the-shelf software is sometimes enough, and in that case we build nothing."
   },
   "contact": {
-    "eyebrow": "Free diagnostic",
-    "title": "Your project",
-    "titleGold": "starts here.",
-    "description": "30 minutes via video call. We identify what's wasting your time and tell you honestly whether AI can help — no technical jargon.",
-    "calendlyButton": "Book my slot →",
+    "title": "Let’s talk about",
+    "titleGold": "your tool",
+    "description": "30 minutes on video. You show what gets redone by hand at your company. We tell you whether a tool can take it over, and if it can’t we tell you that too.",
+    "calendlyButton": "Book a slot",
     "calendlyAlt": "Prefer to write? contact@nbhc.fr",
-    "emailDirect": "Direct email",
     "siren": "SIREN",
     "headquarters": "Headquarters"
   },
-  "globalBanner": {
-    "text": "🎯 Free diagnostic — 30 min to see what AI would change for you →",
-    "textShort": "🎯 Free diagnostic — 30 min →",
-    "close": "Close"
-  },
   "footer": {
-    "tagline": "AI Studio & Automation · France",
+    "tagline": "Business software and custom tools",
     "navTitle": "Navigation",
-    "howItWorks": "How it works",
+    "howItWorks": "Method",
     "sectors": "Who it's for",
-    "pricing": "Pricing",
     "products": "Products",
     "blog": "Blog",
     "faq": "FAQ",
     "contactTitle": "Contact",
-    "diagnostic": "Free diagnostic",
+    "diagnostic": "Book a call",
     "email": "contact@nbhc.fr",
     "linkedin": "LinkedIn",
     "twitter": "X · @harounNbhc",
     "productsTitle": "Our products",
-    "devizly": "Devizly.fr",
+    "devizly": "Devizly",
     "vlogyz": "Vlogyz",
     "legal": "Legal notice",
     "privacy": "Privacy policy",
     "cgv": "Terms of sale",
     "cgu": "Terms of use",
-    "copyright": "© 2026 SAS NBHC — SIREN 102 637 899 · 55 Rue Henri Clément, 71100 Saint-Rémy · All rights reserved"
-  },
-  "common": {
-    "loading": "Loading...",
-    "readMore": "Read more",
-    "back": "Back",
-    "bookDiagnostic": "Book my diagnostic"
+    "copyright": "© 2026 SAS NBHC, SIREN 102 637 899 · 55 Rue Henri Clément, 71100 Saint-Rémy · All rights reserved",
+    "custom": "Custom tools"
   },
   "automationFlows": {
     "sport": {
@@ -566,8 +157,7 @@
       ],
       "w0105": [
         "SMS sent after the session, asking for a rating",
-        "Rating received and analyzed",
-        "Good rating: direct link to your Google listing",
+        "Rating received",
         "Low rating: alert for a personal follow-up"
       ],
       "w0108": [
@@ -578,7 +168,7 @@
       "callBooking": {
         "callerLabel": "Incoming call",
         "callerNumber": "06 XX XX XX XX",
-        "processingLabel": "The AI checks class availability...",
+        "processingLabel": "The AI checks class availability…",
         "cardAvailable": {
           "statusLabel": "Confirmed",
           "fields": [
@@ -633,10 +223,14 @@
             "text": "Great, renewal recorded for next month."
           }
         ],
-        "inputPlaceholder": "Write a message...",
+        "inputPlaceholder": "Write a message…",
         "validateButtonLabel": "Confirm renewal",
         "validateCaption": "You approve every offer before it's sent."
-      }
+      },
+      "rappelsSceneAlt": "A dumbbell, a clock, and two dotted golden paths leaving the clock: one toward a mail box with a glowing golden slot carrying an envelope, the other toward a queue of three member cards in the foreground, the first bears a golden check, the spot is retaken",
+      "rappelsLabelCours": "class booked: reminder the day before",
+      "rappelsLabelRappel": "the reminder goes out on its own",
+      "rappelsLabelListe": "the spot refills itself"
     },
     "asso": {
       "w0106": [
@@ -674,7 +268,7 @@
             "text": "Thanks, we'll confirm as soon as payment is received."
           }
         ],
-        "inputPlaceholder": "Write a message...",
+        "inputPlaceholder": "Write a message…",
         "validateButtonLabel": "Confirm sending",
         "validateCaption": "The treasurer approves every message before it's sent."
       },
@@ -689,7 +283,7 @@
         "allergensTitle": "Missing document",
         "allergensValue": "Medical certificate",
         "claimsTitle": "Status",
-        "claimsValue": "Incomplete file — automatic follow-up sent",
+        "claimsValue": "Incomplete file: automatic follow-up sent",
         "statusLabel": "Awaiting board approval",
         "validationCaption": "The board approves every complete file before the season starts."
       }
@@ -712,9 +306,8 @@
         "Reminder SMS sent at the right time"
       ],
       "w0108": [
-        "SMS sent after the vehicle is returned",
-        "Rating received and analyzed",
-        "Good rating: direct link to your Google listing",
+        "SMS sent after the vehicle is returned, asking for a rating",
+        "Rating received",
         "Low rating: alert for a personal follow-up"
       ],
       "w0105": [
@@ -722,10 +315,18 @@
         "Timelines automatically monitored",
         "Automatic follow-up if the expert is slow"
       ],
+      "rappelsSceneAlt": "A small car, a clock standing on its foot, and a dotted golden path starting at the clock and ending at a mail-drop box with a lit slot, an envelope standing on top",
+      "rappelsLabelVehicule": "vehicle tracked: mileage and dates",
+      "rappelsLabelEcheance": "the due date is computed in advance",
+      "rappelsLabelRappel": "the reminder goes out at the right time",
+      "telephoneSceneAlt": "A twelve-key desk phone with its handset resting on the cradle, a dotted golden path rising to a schedule board on two feet with one glowing golden slot, and a three-line note standing on its plinth in the foreground",
+      "telephoneLabelAppel": "nobody picks up: the assistant answers",
+      "telephoneLabelCreneau": "a real slot from your schedule",
+      "telephoneLabelFiche": "the callback note: you approve",
       "callBooking": {
         "callerLabel": "Incoming call",
         "callerNumber": "06 XX XX XX XX",
-        "processingLabel": "The AI checks the shop's schedule...",
+        "processingLabel": "The AI checks the shop's schedule…",
         "cardAvailable": {
           "statusLabel": "Booking confirmed",
           "fields": [
@@ -773,14 +374,14 @@
           },
           {
             "from": "client",
-            "text": "Oh right, I forgot — can we look at next week?"
+            "text": "Oh right, I forgot: can we look at next week?"
           },
           {
             "from": "business",
             "text": "Sure, a slot will be proposed within 48h."
           }
         ],
-        "inputPlaceholder": "Write a message...",
+        "inputPlaceholder": "Write a message…",
         "validateButtonLabel": "Confirm reminder",
         "validateCaption": "You stay in control of every reminder sent."
       }
@@ -825,27 +426,32 @@
         "validationCaption": "You adjust and approve every quote before it's sent to the client."
       },
       "relanceChat": {
-        "contactName": "Client — quote #0342",
+        "contactName": "Client: quote #0342",
         "contactSubtitle": "Quote sent, no reply yet",
         "bubbles": [
           {
             "from": "business",
             "tag": "Automatic follow-up at day 7",
-            "text": "Hi, just checking in on the quote sent last week — happy to answer any questions."
+            "text": "Hi, just checking in on the quote sent last week: happy to answer any questions."
           },
           {
             "from": "client",
-            "text": "Sorry, haven't had time — I'll look at it this weekend."
+            "text": "Sorry, haven't had time: I'll look at it this weekend."
           },
           {
             "from": "business",
             "text": "No worries, we're here whenever you're ready."
           }
         ],
-        "inputPlaceholder": "Write a message...",
+        "inputPlaceholder": "Write a message…",
         "validateButtonLabel": "Approve follow-up template",
         "validateCaption": "You approve the template once, then follow-ups go out on their own."
-      }
+      },
+      "devisSceneAlt": "A quote standing on its plinth, reproduced in relief: company letterhead, job description, a framed block of caveats placed BEFORE the table, six priced lines and their totals with the gross total in gold, a legal notices panel, and an empty signature frame with two rules to fill in, with a hard hat set beside it",
+      "devisLabelHypotheses": "the automation drafts, caveats included",
+      "devisLabelTotal": "a proposed total, not a price",
+      "devisLabelSignature": "you adjust, then you sign",
+      "devisLabelMentions": "the legal notices, assembled"
     },
     "formation": {
       "w0107": [
@@ -866,7 +472,7 @@
         "Signed document automatically archived (6-year legal duration)"
       ],
       "w0104": [
-        "Enrollment confirmed (direct, OPCO or CPF)",
+        "Enrollment confirmed (direct, OPCO or personal training account)",
         "Notice generated with mandatory mentions and attached documents",
         "Automatic sending at least 2 weeks before the session",
         "Template approved by you; alert if session changes urgently"
@@ -890,35 +496,29 @@
         "title": "Qualiopi indicators",
         "items": [
           {
-            "label": "Indicator 1 — Public information",
+            "label": "Indicator 1: Public information",
             "status": "ok"
           },
           {
-            "label": "Indicator 8 — Pedagogical adaptation",
+            "label": "Indicator 8: Pedagogical adaptation",
             "status": "ok"
           },
           {
-            "label": "Indicator 22 — Post-training follow-up",
+            "label": "Indicator 22: Post-training follow-up",
             "status": "missing",
             "note": "3-month survey missing"
           },
           {
-            "label": "Indicator 30 — Complaint handling",
+            "label": "Indicator 30: Complaint handling",
             "status": "ok"
           }
         ],
         "okLabel": "Complete",
         "missingLabel": "Incomplete",
-        "validationLabel": "You judge whether the evidence is sufficient before the audit — this tool helps document, it doesn't audit."
+        "validationLabel": "You judge whether the evidence is sufficient before the audit: this tool helps document, it doesn't audit."
       }
     },
     "opticien": {
-      "wopt01": [
-        "Client base cross-checked against last purchase or exam date",
-        "Clients due for renewal identified",
-        "Personalized SMS or email reminder sent",
-        "You welcome the client in-store for the exam and the sale"
-      ],
       "wopt02": [
         "Manufacturing status tracked with the lab",
         "Order detected as ready",
@@ -931,58 +531,24 @@
         "Restock alert generated for the reference in question",
         "You approve each restock order"
       ],
-      "wopt04": [
-        "Supplementary coverage file tracked",
-        "Missing document or unusual delay detected",
-        "Follow-up prepared for the insurer or the client",
-        "You approve and send each follow-up"
-      ]
+      "commandeSceneAlt": "A parcel with an overhanging lid marked with a golden check, a pair of glasses on their stand, a dotted golden path from the parcel to a mail box with a glowing golden slot carrying an envelope, and a handled bag beside it",
+      "commandeLabelPrete": "order ready, detected at the lab",
+      "commandeLabelSms": "the SMS goes out at once",
+      "commandeLabelRetrait": "the client comes to pick it up"
     },
     "pharmacie": {
-      "wph01": [
-        "Periodic cross-check of patient data against BPM criteria",
-        "List of potentially eligible patients generated",
-        "Invitation draft prepared for chosen patients",
-        "Written patient consent required, you lead the interview and bill"
-      ],
-      "wph04": [
-        "Detection of patients on eligible chronic treatment",
-        "Annual interview due-date reminder prepared",
-        "Pre-filled preparation sheet",
-        "Patient consent required, you lead the interview and bill"
-      ],
       "wph03": [
-        "Stock and pending orders tracked",
-        "Cross-checked against available shortage information",
-        "Alert generated with alternative proposal",
+        "Pharmacy stock tracking",
+        "Cross-check with available shortage information",
+        "Alert on the references concerned",
         "Any substitution stays a pharmacist decision you approve"
       ],
-      "wph06": [
-        "Third-party payer rejection returns imported daily",
-        "Automatic classification by likely reason",
-        "Draft contestation letter prepared",
-        "You approve and send each contestation"
-      ],
       "wph05": [
-        "Quality document produced (temperature, round, register)",
-        "Automatic filing by relevant register",
+        "Quality document produced (temperature, round)",
+        "Automatic filing by document type",
         "Dashboard of missing documents",
         "You judge whether evidence is sufficient before inspection"
-      ],
-      "docMockup": {
-        "title": "Preparation sheet — pharmacist consultation",
-        "reference": "CONS-2024-0158",
-        "inciTitle": "Treatment concerned",
-        "inciTags": [
-          "Oral anticoagulant (VKA)"
-        ],
-        "allergensTitle": "Due date",
-        "allergensValue": "Annual consultation due within 30 days",
-        "claimsTitle": "Patient consent",
-        "claimsValue": "Written consent required before any billed consultation",
-        "statusLabel": "For you to lead and bill",
-        "validationCaption": "You lead the consultation; billing goes through your own approved software, never NBHC."
-      }
+      ]
     },
     "restaurant": {
       "iaTel": {
@@ -1018,14 +584,14 @@
             "text": "-15% applied, your order will be ready at 7:45pm"
           }
         ],
-        "inputPlaceholder": "Type a message...",
+        "inputPlaceholder": "Type a message…",
         "validateButtonLabel": "Approve the order",
         "validateCaption": "You stay in control of every order before it's prepared."
       },
       "callBooking": {
         "callerLabel": "Incoming call",
         "callerNumber": "06 XX XX XX XX",
-        "processingLabel": "The AI checks availability...",
+        "processingLabel": "The AI checks availability…",
         "cardAvailable": {
           "statusLabel": "Confirmed",
           "fields": [
@@ -1093,7 +659,7 @@
       "callBooking": {
         "callerLabel": "Incoming call",
         "callerNumber": "06 XX XX XX XX",
-        "processingLabel": "The AI checks the schedule...",
+        "processingLabel": "The AI checks the schedule…",
         "cardAvailable": {
           "statusLabel": "Confirmed",
           "fields": [
@@ -1155,7 +721,7 @@
             "text": "Thursday 3pm works! -10% loyalty discount on your next color"
           }
         ],
-        "inputPlaceholder": "Type a message...",
+        "inputPlaceholder": "Type a message…",
         "validateButtonLabel": "Approve the appointment",
         "validateCaption": "The salon approves every appointment before confirming it."
       },
@@ -1202,7 +768,7 @@
         "claimsTitle": "Claims",
         "claimsValue": "2 to rephrase",
         "statusLabel": "Ready for toxicologist validation",
-        "validationCaption": "The toxicologist validates and files it — never NBHC."
+        "validationCaption": "The toxicologist validates and files it: never NBHC."
       },
       "syncStock": {
         "sourceA": "Sale logged in-store",
@@ -1263,208 +829,6 @@
       ]
     }
   },
-  "tarifs": {
-    "eyebrow": "Offer & pricing",
-    "h1": "A price that depends on what we build. Support that lasts.",
-    "intro": "Standardised or custom: that's what sets the build price. Answer a few questions to see where you probably stand — the exact figure is always set during the free diagnostic.",
-    "blocA": {
-      "title": "What we build",
-      "intro": "The price depends on one thing: is your automation already built at NBHC (standardised), or does it need adapting to your tools (custom)?",
-      "essentielBadge": "Entry point",
-      "essentielTag": "Standardised automation",
-      "essentielName": "Essential",
-      "essentielPrice": "From €200 to €2,000 excl. VAT",
-      "essentielPriceSub": "depending on the number of automations and the scope",
-      "essentielDesc": "A workflow already built at NBHC, configured for you, that runs without connecting to your business software. From €200 for a single automation (e.g. AI phone agent).",
-      "essentielFeature1": "Free 30-min diagnostic",
-      "essentielFeature2": "Pre-built workflow, configured for your business",
-      "essentielFeature3": "Delivered in 1-2 weeks — the workflow already exists, it just needs configuring",
-      "essentielFeature4": "Initial onboarding included",
-      "surMesureLegerTag": "Custom automation",
-      "surMesureLegerName": "Light Custom",
-      "surMesureLegerPrice": "From €2,000 to €4,000 excl. VAT",
-      "surMesureLegerDesc": "Business scripts and read/write access to your existing management software (LGO, Pennylane, Lucca, etc.). We build and test on your data.",
-      "surMesureLegerFeature1": "Everything in Essential +",
-      "surMesureLegerFeature2": "Integration with your existing business tool",
-      "surMesureLegerFeature3": "Tested on 100-500 real cases",
-      "surMesureLegerFeature4": "Transparent results dashboard",
-      "surDevisBadge": "Complex projects",
-      "surDevisTag": "Scope to be defined",
-      "surDevisName": "Custom Quote",
-      "surDevisPrice": "On quote",
-      "surDevisDesc": "Scopes we can't price from a form: a large structure, or a custom architecture touching several tools (multi-integrations, ERP, HRIS, on-premise). We scope it together, then price it.",
-      "surDevisFeature1": "Everything in Light Custom +",
-      "surDevisFeature2": "In-depth scoping (2-3h sessions)",
-      "surDevisFeature3": "Documented architecture",
-      "surDevisFeature4": "Multiple workflows",
-      "surDevisFeature5": "Priority support",
-      "surDevisFeeNote": "On custom scopes: + 30% of the measured gain, capped at 2x the build amount.",
-      "assoNote": "Non-profit sports club (French \"loi 1901\")? Managing sign-ups and certificates/licenses — normally Light Custom, from €2,000 excl. VAT — starts at €1,000 excl. VAT for a non-profit: a solidarity rate designed for a volunteer board.",
-      "assoCondition": "Simpler automations (dues follow-up, notices) stay at the standard Essential rate, from €200 excl. VAT — no extra discount needed, they're already accessible.",
-      "assoLink": "See the non-profit offer"
-    },
-    "blocB": {
-      "title": "What we maintain",
-      "intro": "A delivered workflow isn't a finished workflow. Four commitments, with no numeric SLA and no promise we can't keep.",
-      "pillar1Title": "Your automations don't age",
-      "pillar1Text": "We monitor the state of the art in models and tools. When a more capable version exists for one of your workflows, we test it — then update it after your approval. When a new automation becomes relevant to your business, we suggest it to you.",
-      "pillar2Title": "Security and sovereignty",
-      "pillar2Text": "Your data flows through n8n, hosted in Germany, and through Mistral AI, hosted in the European Union. Human validation on every committing action.",
-      "pillar3Title": "Maintenance",
-      "pillar3Text": "When a third-party tool changes — a vendor changes its export, an API evolves — we fix it so the workflow keeps running. A small, responsive team, not a 24/7 call center.",
-      "pillar4Title": "Training",
-      "pillar4Text": "Initial onboarding is included in the build. If your teams change, or new automations arrive, later training sessions are covered by the support plan.",
-      "honestyIntro": "Two separate recurring lines, never mixed up:",
-      "honestyInfra": "Infrastructure (n8n, Mistral): €80-300/month, billed by NBHC. Mandatory — it's what keeps the build running, independent of the support plan, which stays optional.",
-      "honestyAccompagnement": "NBHC support (the 4 pillars above): the amount depends on what actually applies to you — the size of your structure, the number of automations, standardised or custom. In regulated sectors, regulatory monitoring is included.",
-      "legendRangeAmount": "From €90 to €800/month",
-      "legendRangeDesc": "Depends on the size of your structure, the number of automations, and whether they're standardised or custom.",
-      "legendSurDevisAmount": "On quote",
-      "legendSurDevisDesc": "50 employees and more."
-    },
-    "simulator": {
-      "title": "The simulator",
-      "intro": "A guide, not a quote. The exact figure is always set during the free diagnostic.",
-      "q1Legend": "1. Your structure",
-      "sizeIndep": "Sole trader / micro",
-      "sizeTpe": "Small business (1-9 employees)",
-      "sizePme": "SME (10-49)",
-      "size50plus": "50 and more",
-      "q2Legend": "2. Your sector",
-      "sectorSport": "Gym / fitness studio",
-      "sectorAsso": "Sports non-profit",
-      "sectorGarage": "Garage",
-      "sectorBtp": "Construction",
-      "sectorFormation": "Training organisation",
-      "sectorPharma": "Pharmacy",
-      "sectorResto": "Restaurant",
-      "sectorCoiffure": "Hair salon",
-      "sectorCosmetique": "Cosmetics brand",
-      "sectorOpticien": "Optical store",
-      "sectorBoutique": "Online/physical shop",
-      "sectorImmobilier": "Real estate",
-      "sectorAutre": "Other",
-      "q3Legend": "3. How many automations",
-      "automationsOne": "1",
-      "automationsTwoThree": "2 to 3",
-      "automationsFourPlus": "4 and more",
-      "automationsDontKnow": "Not sure yet",
-      "q4Legend": "4. Standardised or custom?",
-      "q4Hint": "Standardised = the workflow runs on NBHC's side without connecting to your system (AI phone agent, SMS/WhatsApp reminders, Google review requests, no-show follow-up). Custom = the workflow reads or writes into your business software (LGO, management tool, stock, quotes).",
-      "typeStandard": "Standardised",
-      "typeMesure": "Custom",
-      "typeDontKnow": "Not sure",
-      "q5Legend": "5. Several locations / sites?",
-      "multiSiteNon": "No",
-      "multiSiteOui": "Yes",
-      "accompagnementLegend": "NBHC support",
-      "accompagnementLabel": "Include NBHC support",
-      "accompagnementSub": "Updates after your approval, security/sovereignty, maintenance, training. Uncheck to see what changes.",
-      "fallbackDontknowAutomationsBadge": "Let's look together",
-      "fallbackDontknowAutomationsMessage": "\"Not sure yet\" is the most common answer — and the most honest one. That's exactly what we look at together in 30 minutes: we identify what's worth automating before talking tier or price.",
-      "fallbackDontknowTypeBadge": "Let's look together",
-      "fallbackDontknowTypeMessage": "Standardised or custom: it depends on your current tools and what they let you connect to. That's also a question we settle together during the diagnostic, not before.",
-      "fallbackAssoMesureMultipleBadge": "Non-profit offer — scoping needed",
-      "fallbackAssoMesureMultipleMessage": "For a non-profit, several custom automations represent a significant investment. We don't want to quote a standard rate by default to an amateur club: we look together at the diagnostic for what's realistic for your budget.",
-      "tierEssentielBadge": "Recommended tier: Essential",
-      "tierEssentielSingleMessage": "A single standardised automation (e.g. AI phone agent): the entry point of the grid.",
-      "tierEssentielRangeMessage": "Several standardised automations combined: the price depends on the number chosen and the scope selected.",
-      "tierSurMesureLegerBadge": "Recommended tier: Light Custom",
-      "tierSurMesureLegerSingleMessage": "An automation built specifically for your tools (business scripts, management software integration).",
-      "tierSurMesureLegerRangeMessage": "Several custom automations, with integration into your business tools.",
-      "tierSurMesureLegerAssoBadge": "Recommended tier: Light Custom (solidarity rate)",
-      "tierSurMesureLegerAssoMessage": "Sign-ups + certificates/licenses: an automation that reads/writes compliance documents, so normally Light Custom — at the solidarity rate for a non-profit.",
-      "tierSurDevisBadge": "Recommended tier: Custom Quote",
-      "tierSurDevisMessage50plus": "Your scope (50+ employees) exceeds the standard framework. We define the architecture and the quote together during the diagnostic.",
-      "tierSurDevisMessageAutomations4plus": "Your scope (4 custom automations and more) exceeds the standard framework. We define the architecture and the quote together during the diagnostic.",
-      "tierSurDevisMessageMultiSitePme": "Your scope (several sites in an SME, custom) exceeds the standard framework. We define the architecture and the quote together during the diagnostic.",
-      "priceEssentielSingle": "From €200 excl. VAT",
-      "priceEssentielRange": "From €200 to €2,000 excl. VAT",
-      "priceSurMesureLegerSingle": "From €2,000 excl. VAT",
-      "priceSurMesureLegerRange": "From €2,000 to €4,000 excl. VAT",
-      "priceSurMesureLegerAssoStruck": "€2,000 excl. VAT",
-      "priceSurMesureLegerAssoFinal": "€1,000 excl. VAT",
-      "priceSurDevis": "On quote",
-      "feeNote": "Performance fee: 30% of the measured gain, capped at 2x the build amount.",
-      "multiSiteNote": "Several sites: the exact scope (pooled or per-site deployment) is defined together during the diagnostic.",
-      "featuresAsso1": "Sign-ups + certificates/licenses (1 automation)",
-      "featuresAsso2": "Free 30-min diagnostic, no commitment",
-      "featuresAsso3": "Solidarity rate on an automation normally in Light Custom",
-      "accompagnementLinePrefix": "NBHC support",
-      "accompagnementNotRetained": "Not selected",
-      "infraLabel": "Infrastructure",
-      "infraSub": "n8n and Mistral opened and maintained by NBHC. Tools you already own stay yours, outside this line.",
-      "infraValue": "€80-300/month",
-      "reasonStandard1": "1 standardised automation",
-      "reasonPme": "SME (10-49 employees)",
-      "reasonAutomations2to3": "2 to 3 standardised automations",
-      "reasonVolume4plus": "4 standardised automations and more",
-      "reasonMesureSolo": "1 custom automation",
-      "reasonMesure2to3": "2 to 3 custom automations",
-      "reasonMesure4plus": "4 custom automations and more",
-      "reason50plus": "50+ employees",
-      "lostTitle": "Without support, what you don't get",
-      "lost1": "No follow-up or adjustments after the build is delivered",
-      "lost2": "No update to models or tools after their release",
-      "lost3": "No fix if a third-party tool changes its export or API",
-      "lost4": "No training included beyond the initial onboarding",
-      "lostRegulated": "No regulatory monitoring for your sector",
-      "lostKept": "You keep the delivered build and the infrastructure above.",
-      "sectorRelevantTitle": "Relevant to your sector",
-      "sectorSuggestedTitle": "Suggested automations for your sector",
-      "sectorSuggestedNote": "No dedicated page for this sector yet — these are indicative leads, to refine together during the diagnostic.",
-      "sectorLinkPrefix": "See all automations for",
-      "disclaimer": "Indicative estimate — the exact figure is set during the free diagnostic.",
-      "ctaButton": "Book my free diagnostic — 30 min →",
-      "sectorLabelSport": "gyms & fitness studios",
-      "sectorLabelAsso": "sports non-profits",
-      "sectorLabelGarage": "garages & body shops",
-      "sectorLabelBtp": "tradespeople & construction",
-      "sectorLabelFormation": "training organisations",
-      "sectorLabelPharma": "pharmacies",
-      "sectorLabelResto": "restaurants",
-      "sectorLabelCoiffure": "hair salons",
-      "sectorLabelCosmetique": "cosmetics & fragrance brands",
-      "sectorLabelOpticien": "optical stores",
-      "sectorLabelBoutique": "shops (online and physical)",
-      "sectorLabelImmobilier": "real estate",
-      "sectorAutoSport1": "Automatic class reminders + dynamic waitlist",
-      "sectorAutoSport2": "Smart booking that takes the load off your front desk",
-      "sectorAutoSport3": "Membership renewal follow-up + inactive member reactivation",
-      "sectorAutoAsso1": "Sign-up management + certificates/licenses (custom)",
-      "sectorAutoAsso2": "Unpaid dues follow-up (standardised)",
-      "sectorAutoAsso3": "Notices and member/parent communication (standardised)",
-      "sectorAutoGarage1": "AI phone agent after 3 rings + real-time schedule adaptation",
-      "sectorAutoGarage2": "Automatic follow-up on unsigned quotes",
-      "sectorAutoGarage3": "Smart service, inspection and maintenance reminders",
-      "sectorAutoBtp1": "AI-assisted quote generation (custom)",
-      "sectorAutoBtp2": "Automatic follow-up on unsigned quotes (standardised)",
-      "sectorAutoBtp3": "Invoicing and unpaid invoice follow-up (custom)",
-      "sectorAutoFormation1": "Centralizing evidence for the Qualiopi audit (custom)",
-      "sectorAutoFormation2": "Tracking and following up funding files (custom)",
-      "sectorAutoFormation3": "Trainee notices (standardised)",
-      "sectorAutoPharma1": "Detecting patients potentially eligible for a shared medication review (custom)",
-      "sectorAutoPharma2": "Tracking pharmacist consultations (custom)",
-      "sectorAutoPharma3": "Alerting on supply shortages (custom)",
-      "sectorAutoResto1": "AI phone booking assistant",
-      "sectorAutoResto2": "WhatsApp ordering + targeted discount",
-      "sectorAutoResto3": "No-show reminder",
-      "sectorAutoCoiffure1": "AI phone booking assistant",
-      "sectorAutoCoiffure2": "WhatsApp follow-up and reminders",
-      "sectorAutoCoiffure3": "No-show prevention",
-      "sectorAutoCosmetique1": "CPNP/DIP regulatory file prepared (custom)",
-      "sectorAutoCosmetique2": "Influencer sample tracking (standardised)",
-      "sectorAutoOpticien1": "Detecting and following up clients due for renewal (custom)",
-      "sectorAutoOpticien2": "Automatic \"order ready\" notification (standardised)",
-      "sectorAutoOpticien3": "Multi-store stock synchronization (custom)",
-      "sectorAutoBoutique1": "Multi-store/e-shop stock sync (custom)",
-      "sectorAutoBoutique2": "Multi-platform review summary (standardised)",
-      "sectorAutoBoutique3": "B2B reseller orders (custom)",
-      "sectorAutoImmobilier1": "Qualifying and following up incoming leads (forms, listing portals)",
-      "sectorAutoImmobilier2": "Viewing appointment reminders + automatic confirmation",
-      "sectorAutoImmobilier3": "Multi-portal listing distribution (SeLoger, LeBonCoin, etc.)"
-    }
-  },
   "logement": {
     "eyebrow": "Property video",
     "title": "Your photos become a presentation video.",
@@ -1486,5 +850,117 @@
     "videoAriaVilla": "Presentation video of a villa, made from photographs",
     "typeStudio": "Studio",
     "videoAriaStudio": "Presentation video of a studio flat, made from photographs"
+  },
+  "custom": {
+    "title": "A request comes in. The tool prepares the quote. You approve.",
+    "subtitle": "We build software around your rules: your prices, your special cases, your way of quoting. The tool does the calculation someone redoes by hand today for every file.",
+    "cta": "Describe your case",
+    "demo": {
+      "m1": "Hello, there will be ",
+      "c1": "two of us, Marc and me, from 4 to 12 May 2027",
+      "m2": ": a three-stop tour. My sister Claire ",
+      "c2": "joins us for the last stop, from 8 to 12 May",
+      "m3": ", and she will take ",
+      "c3": "a room of her own",
+      "m4": ". Could you prepare a quote? Julie",
+      "tableLabel": "Who pays for what",
+      "colWho": "Traveller",
+      "colNights": "Nights",
+      "colRoom": "Room",
+      "r1": {
+        "who": "Julie",
+        "nights": "8 nights",
+        "dates": "4 to 12 May",
+        "room": "Double, shared",
+        "source": "“two of us, Marc and me”"
+      },
+      "r2": {
+        "who": "Marc",
+        "nights": "8 nights",
+        "dates": "4 to 12 May",
+        "room": "Double, shared",
+        "source": "“two of us, Marc and me”"
+      },
+      "r3": {
+        "who": "Claire",
+        "nights": "4 nights",
+        "dates": "8 to 12 May, last stop",
+        "room": "Single",
+        "source": "“a room of her own”"
+      },
+      "amountsShort": "Amounts come from your price list."
+    },
+    "project": {
+      "eyebrow": "Project under way",
+      "title": "A custom quoting tool, for a travel agency",
+      "text": "The agency designs tailor-made trips: within a single booking, not everyone pays the same. The tool will read the traveller’s request, work out who pays for what on each stop of the route, and leave prices to the agency. The example above shows the principle, with fictional data.",
+      "note": "The tool is not delivered and the agency is not named: the project is under way. We say here where it stands, nothing more.",
+      "e1": {
+        "title": "Demonstration shown to the management",
+        "when": "October 2026",
+        "text": "Built on fictional requests, to show the principle before any commitment."
+      },
+      "e2": {
+        "title": "Scoping",
+        "when": "Under way",
+        "text": "The agency’s pricing rules, its existing data, the cases that cost it the most time."
+      },
+      "e3": {
+        "title": "Build with the agency’s team",
+        "when": "Planned from February 2027",
+        "text": "On site, with its advisors and on its real files."
+      },
+      "e4": {
+        "title": "Go-live",
+        "when": "To come",
+        "text": "No date is announced until the build has started."
+      }
+    },
+    "flow": {
+      "s1Title": "The request comes in",
+      "s1From": "From: Julie",
+      "s1When": "Received this morning",
+      "s2Title": "The tool applies your rules",
+      "rule1If": "Partial stay",
+      "rule1Then": "only the nights spent count",
+      "rule2If": "Own room",
+      "rule2Then": "counted separately from the others",
+      "rule3If": "Prices",
+      "rule3Then": "from your price list, never invented",
+      "s3Title": "The quote is ready to approve",
+      "validate": "Approve",
+      "caption": "Fictional example. The same path applies to a job site, a training course or a subscription.",
+      "replay": "Replay the demo"
+    },
+    "beforeTitle": "Today, by hand",
+    "afterTitle": "With the tool",
+    "b1": "The same calculation, redone for every file",
+    "b2": "A spreadsheet only one person can read",
+    "b3": "Information copied from the email into the software",
+    "b4": "A client waiting while the quote is redone",
+    "a1": "The calculation is done, you check it",
+    "a2": "The rules are in the tool, readable by the whole team",
+    "a3": "The tool reads the request as it arrives",
+    "a4": "The answer is ready to review as soon as the request is read"
+  },
+  "trust": {
+    "title": "We are starting out, and we say so",
+    "subtitle": "NBHC has not delivered a custom tool to a client yet. Rather than dress that up, here is what exists today, and what protects you if you are among the first.",
+    "factsTitle": "What exists today",
+    "f1Title": "One product live",
+    "f1Text": "Devizly is open: you can try it before you even talk to us.",
+    "f1Link": "Try Devizly",
+    "f1Href": "https://devizly.fr",
+    "f2Title": "One custom project under way",
+    "f2Text": "Demonstration shown, build planned from February 2027.",
+    "f2Link": "See where it stands",
+    "f2Href": "#projet",
+    "guaranteesTitle": "What protects you",
+    "g1Title": "You talk to the person who builds",
+    "g1Text": "No intermediary between you and the person writing the code.",
+    "g3Title": "Scope and price are written down",
+    "g3Text": "Before we start: what will be built, and what you will pay.",
+    "g4Title": "What is built belongs to you",
+    "g4Text": "You keep it if the collaboration ends."
   }
 }

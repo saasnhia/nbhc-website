@@ -1,549 +1,140 @@
 {
   "nav": {
-    "howItWorks": "Comment ça marche",
+    "howItWorks": "Méthode",
     "sectors": "Pour qui",
-    "pricing": "Tarifs",
     "faq": "FAQ",
     "blog": "Blog",
-    "cta": "Diagnostic gratuit",
-    "contact": "Contact"
+    "cta": "Prendre rendez-vous",
+    "contact": "Contact",
+    "products": "Produits",
+    "custom": "Sur mesure"
   },
   "hero": {
-    "eyebrow": "STUDIO IA · AUTOMATISATION SUR MESURE",
-    "titleLine1": "L'IA est partout.",
-    "titleLine2": "Sauf dans votre entreprise.",
-    "titleLine3": "On change ça.",
-    "subtitle": "Vous passez des heures sur des tâches que l'IA peut traiter en secondes. On s'en occupe — diagnostic gratuit, résultat mesurable, zéro jargon technique.",
-    "ctaPrimary": "Diagnostic gratuit — 30 min",
-    "ctaSecondary": "Voir comment ça marche",
-    "trust1": "🇫🇷 Mistral, modèle IA français",
-    "trust2": "⚡ Automatisation sur mesure",
-    "trust3": "🔓 Tout vous appartient",
-    "flow": {
-      "center": "Automatisé par NBHC",
-      "tabs": {
-        "emails": "Un email arrive → il est traité",
-        "leads": "Un client vous contacte → il est relancé",
-        "reports": "Vos données → un rapport prêt",
-        "custom": "Une tâche répétitive → elle disparaît"
+    "titleLine1": "On construit des logiciels métier.",
+    "titleLine2": "Le prochain peut être le vôtre.",
+    "subtitle": "Devizly est en production, Vlogyz en liste d’attente. Et pour votre entreprise, un outil sur mesure, construit autour de vos règles.",
+    "ctaPrimary": "Parler de votre outil",
+    "ctaSecondary": "Voir les produits",
+    "ctaNote": "30 minutes, gratuit",
+    "tiles": {
+      "devizly": {
+        "name": "Devizly",
+        "what": "Devis et factures pour indépendants. À l’écran, un client de démonstration.",
+        "status": "En production",
+        "alt": "Écran réel de Devizly : un devis tel que le client le reçoit"
       },
-      "emails": {
-        "before": {
-          "title": "200 emails/jour",
-          "sub": "Lire, trier, répondre — 2h perdues chaque matin"
-        },
-        "after": {
-          "title": "Inbox maîtrisée",
-          "sub": "Trié, classé, réponse proposée — en temps réel"
-        }
-      },
-      "leads": {
-        "before": {
-          "title": "Prospects perdus",
-          "sub": "Pas le temps de relancer, devis sans réponse"
-        },
-        "after": {
-          "title": "Pipeline automatisé",
-          "sub": "Qualifié, devis envoyé, relancé J+3/J+7/J+14"
-        }
-      },
-      "reports": {
-        "before": {
-          "title": "Reporting manuel",
-          "sub": "Excel, copier-coller, 4h chaque semaine"
-        },
-        "after": {
-          "title": "Rapport automatique",
-          "sub": "5 sources compilées, anomalies détectées, PDF chaque lundi"
-        }
-      },
-      "custom": {
-        "before": {
-          "title": "Process manuels",
-          "sub": "Les mêmes gestes, chaque jour, depuis des années"
-        },
-        "after": {
-          "title": "Automatisé",
-          "sub": "24/7, zéro erreur — vous pilotez, l'IA exécute"
-        }
-      }
-    }
-  },
-  "whyNow": {
-    "eyebrow": "LE CONSTAT",
-    "title": "L'IA change tout. Et vous le voyez.",
-    "subtitle": "Vous voyez passer les actus sur l'IA tous les jours. Mais concrètement, comment en profiter quand on gère un cabinet, un chantier, une agence ? C'est exactement la question à laquelle on répond.",
-    "panel1Title": "Vous perdez du temps",
-    "panel1Text": "Devis à la main, relances oubliées, reporting copié-collé.",
-    "panel1Alt": "Un poste de travail vu de trois quarts, sur un plateau sombre bordé d'un liseré doré : une pile de feuilles, une feuille isolée posée à plat, et un sablier.",
-    "panel1LabelGroupe": "devis, relances, reporting",
-    "panel2Title": "Par où commencer ?",
-    "panel2Text": "100 outils IA sur le marché, zéro qui s'adapte à votre métier.",
-    "panel2Alt": "Un amas de blocs cubiques identiques posé sur un socle, à côté de deux dalles jumelles séparées par un jour bordé d'or de part et d'autre ; deux blocs reposent en travers du jour, plus larges que lui.",
-    "panel2LabelOutils": "outils IA",
-    "panel2LabelMetier": "votre métier",
-    "panel3Title": "Vos concurrents s'y mettent",
-    "panel3Text": "Pendant que vous hésitez, d'autres automatisent déjà.",
-    "panel3Alt": "Deux caisses identiques posées sur un socle bordé d'or : celle de gauche est fermée, celle de droite est ouverte, son couvercle déposé et appuyé au sol contre son flanc, et une masse dorée occupe le fond de son intérieur.",
-    "panel3LabelVous": "vous",
-    "panel3LabelAutres": "d'autres"
-  },
-  "sectors": {
-    "eyebrow": "POUR QUI",
-    "title": "On automatise les tâches de votre métier.",
-    "subtitle": "Chaque secteur a ses tâches répétitives. On les connaît, on les automatise.",
-    "sportName": "Salles de sport & bien-être",
-    "sportPain": "No-shows sur les cours, abonnements jamais relancés, accueil saturé pendant les soins.",
-    "sportSolution": "On automatise les rappels, les relances d'abonnement et la prise de RDV.",
-    "sportFootnote": "À partir de 200€ HT",
-    "sportHref": "/automatisation-salle-de-sport",
-    "sportAssoName": "Associations sportives",
-    "sportAssoPain": "Certificats à collecter, cotisations jamais relancées, convocations une par une.",
-    "sportAssoSolution": "On automatise les inscriptions, les relances et les convocations. Offre solidaire dès 1 000€ HT.",
-    "sportAssoFootnote": "À partir de 1 000€ HT · offre asso",
-    "sportAssoHref": "/automatisation-association-sportive",
-    "garageName": "Garages & carrosseries",
-    "garagePain": "Appels manqués à l'atelier, devis jamais relancés, révisions jamais rappelées.",
-    "garageSolution": "On automatise l'accueil téléphonique, les relances de devis et les rappels d'entretien.",
-    "garageFootnote": "À partir de 200€ HT",
-    "garageHref": "/automatisation-garage-automobile",
-    "btpName": "Artisans & BTP",
-    "btpPain": "Devis à la main, relances jamais faites, factures en retard.",
-    "btpSolution": "On automatise vos devis, relances et facturations. Résultat en 2-3 semaines.",
-    "btpFootnote": "À partir de 2 000€ HT",
-    "btpHref": "/automatisation-artisan-btp",
-    "formationName": "Organismes de formation",
-    "formationPain": "Dossiers OPCO qui bloquent, émargements à archiver, audit Qualiopi qui approche.",
-    "formationSolution": "On automatise le suivi OPCO, l'émargement et les convocations. Vous restez décideur.",
-    "formationFootnote": "À partir de 2 000€ HT",
-    "formationHref": "/automatisation-organisme-formation",
-    "pharmaName": "Officines de pharmacie",
-    "pharmaPain": "Patients éligibles au BPM non détectés, ruptures découvertes trop tard, rejets tiers-payant.",
-    "pharmaSolution": "On automatise la détection, les alertes et le tri des rejets. Vous décidez et facturez.",
-    "pharmaFootnote": "À partir de 2 000€ HT",
-    "pharmaHref": "/automatisation-pharmacie",
-    "opticienName": "Magasins d'optique",
-    "opticienPain": "Clients à renouveler jamais relancés, commandes prêtes sans notification, stock désynchronisé entre boutiques.",
-    "opticienSolution": "On automatise la relance renouvellement, le suivi fabrication et le stock multi-boutiques. Vous examinez et vendez.",
-    "opticienFootnote": "À partir de 2 000€ HT",
-    "opticienHref": "/automatisation-opticien",
-    "learnMore": "En savoir plus →",
-    "outroText": "Votre secteur n'est pas listé ? Le diagnostic gratuit permet de voir si on peut vous aider.",
-    "outroCta": "Réserver mon diagnostic →",
-    "garageLabelAccueil": "accueil téléphonique automatisé",
-    "garageLabelFiche": "la fiche se remplit",
-    "pharmaLabelTri": "le tri, automatisé",
-    "pharmaLabelDecision": "vous décidez et facturez",
-    "btpLabelDevis": "devis à la main",
-    "btpLabelRelance": "parti tout seul",
-    "formationLabelDossier": "émargement papier",
-    "formationLabelSuivi": "dossier clos",
-    "opticienLabelRelance": "relance oubliée",
-    "opticienLabelPrete": "commande prête",
-    "sportLabelNoshow": "no-show au cours",
-    "sportLabelRappel": "rappel envoyé",
-    "sportAssoLabelCertificat": "certificat manquant",
-    "sportAssoLabelDossier": "dossier bouclé"
-  },
-  "showcase": {
-    "eyebrow": "EN ACTION",
-    "title": "L'automatisation phare de votre secteur",
-    "subtitle": "Chaque secteur a sa propre automatisation phare — pas un pack générique. Choisissez le vôtre pour voir comment ça marche, étape par étape, et ce que ça change pour votre équipe.",
-    "tablistLabel": "Automatisations par secteur",
-    "howLabel": "Comment ça marche",
-    "roiLabel": "Ce que ça change",
-    "tabs": {
-      "garage": {
-        "label": "Garage",
-        "name": "IA téléphonique de prise de RDV",
-        "benefit": "Décroche après 3 sonneries, qualifie la demande, propose un créneau réel depuis le planning. Chaque RDV reste validé par vous avant confirmation.",
-        "roi": "Un appel qui tombe dans le vide, c'est souvent un client qui raccroche et appelle le garage suivant — votre équipe atelier n'a plus à choisir entre le pont et le téléphone.",
-        "flow": [
-          "Appel non décroché",
-          "IA qualifie la demande",
-          "Créneau réel proposé",
-          "Vous validez le RDV"
-        ]
-      },
-      "restaurant": {
-        "label": "Restaurant",
-        "name": "IA téléphonique de réservation",
-        "benefit": "Décroche pendant le coup de feu ou en dehors des horaires, prend la réservation, confirme par SMS. Le planning reste le vôtre.",
-        "roi": "Près de 70 % des restaurateurs sont confrontés aux no-show, jusqu'à 10-15 % du CA perdu en une soirée (Le Progrès, 2026) — la réservation se prend et se confirme seule.",
-        "flow": [
-          "Appel reçu en plein coup de feu",
-          "IA prend la réservation",
-          "Confirmation SMS envoyée",
-          "Votre planning reste maître"
-        ]
-      },
-      "pharmacie": {
-        "label": "Pharmacie",
-        "name": "Détection des patients éligibles au BPM",
-        "benefit": "Repère dans la base patients les profils éligibles au Bilan Partagé de Médication. Consentement écrit du patient requis avant tout entretien.",
-        "roi": "Sans détection automatique, repérer les patients éligibles reste une question de mémoire ou de disponibilité de l'équipe — l'automatisation le fait en continu, vous décidez qui contacter.",
-        "flow": [
-          "Base patients analysée",
-          "Profils éligibles BPM repérés",
-          "Invitation préparée",
-          "Consentement + entretien par vous"
-        ]
-      },
-      "coiffure": {
-        "label": "Coiffure",
-        "name": "IA téléphonique de prise de RDV",
-        "benefit": "Décroche pendant une coupe ou en dehors des horaires, prend le rendez-vous, propose un créneau réel depuis le planning. Chaque RDV reste validé par vous avant confirmation.",
-        "roi": "Le coiffeur reste aux ciseaux — la prise de RDV ne l'interrompt plus entre deux clients.",
-        "flow": [
-          "Appel pendant une coupe",
-          "IA qualifie la demande",
-          "Créneau réel proposé",
-          "Vous validez le RDV"
-        ]
-      },
-      "opticien": {
-        "label": "Optique",
-        "name": "Détection et relance des clients à renouveler",
-        "benefit": "Croise la base clients avec la date du dernier achat ou contrôle, repère qui arrive à échéance et prépare une relance personnalisée. L'examen de vue reste mené par vous, toujours.",
-        "roi": "10 % des porteurs n'ont pas renouvelé leurs lunettes depuis plus de 5 ans (ROF, 2025) — la relance automatique les retrouve avant qu'un concurrent ne le fasse.",
-        "flow": [
-          "Dernier achat ou contrôle croisé",
-          "Client à échéance identifié",
-          "Relance personnalisée envoyée",
-          "Vous recevez le client en boutique"
-        ]
-      },
-      "btp": {
-        "label": "BTP",
-        "name": "Génération de devis assistée par IA",
-        "benefit": "Vous décrivez la prestation en langage naturel, l'automatisation prépare un devis structuré avec les mentions légales obligatoires. Vous ajustez et validez avant envoi.",
-        "roi": "Entre les devis, les relances et la facturation, l'administratif grignote le temps qui devrait aller au chantier — le devis part sans reprendre le clavier après une journée de chantier.",
-        "flow": [
-          "Prestation décrite à l'oral",
-          "Devis structuré généré",
-          "Mentions légales intégrées",
-          "Vous ajustez et envoyez"
-        ]
-      },
-      "formation": {
-        "label": "Formation",
-        "name": "Centralisation des preuves pour l'audit Qualiopi",
-        "benefit": "Chaque document déjà produit est classé automatiquement par indicateur Qualiopi, avec un tableau de bord des manques. Vous jugez la suffisance des preuves, l'auditeur tranche.",
-        "roi": "Moins de temps sur les preuves Qualiopi, plus de temps sur la pédagogie.",
-        "flow": [
-          "Émargements et preuves produits",
-          "Classement par indicateur Qualiopi",
-          "Manques identifiés",
-          "Vous jugez avant l'audit"
-        ]
-      },
-      "cosmetique": {
-        "label": "Cosmétique",
-        "name": "Dossier réglementaire CPNP/DIP préparé",
-        "benefit": "L'IA lit la formule INCI, identifie les allergènes à déclarer et vérifie les allégations, puis prépare un dossier prêt. Votre toxicologue valide et déclare, jamais NBHC.",
-        "roi": "La notification CPNP prend 2 à 3 semaines une fois le dossier complet (The Regulatory Company) — l'IA le prépare pendant que l'équipe reste sur la création.",
-        "flow": [
-          "Formule INCI lue",
-          "Allergènes et allégations vérifiés",
-          "Dossier PDF préparé",
-          "Votre toxicologue valide et déclare"
-        ]
-      },
-      "sport": {
-        "label": "Sport",
-        "name": "Rappels de cours + liste d'attente dynamique",
-        "benefit": "SMS de rappel 24h avant chaque cours. En cas d'annulation, la place libérée est proposée automatiquement aux inscrits en liste d'attente, dans l'ordre.",
-        "roi": "Un cours annulé ne reste plus à moitié vide — la place se réattribue seule.",
-        "flow": [
-          "Cours annulé détecté",
-          "Place proposée à la liste d'attente",
-          "Confirmation au 1er qui répond",
-          "Le cours reste plein"
-        ]
+      "vlogyz": {
+        "name": "Vlogyz",
+        "what": "Montage vidéo pour créateurs",
+        "status": "Liste d’attente",
+        "alt": "Image d’une vidéo de présentation de Vlogyz : quatre mots-clés détectés et leurs plans d’illustration"
       }
     },
-    "demoStage": {
-      "prev": "Précédent",
-      "next": "Suivant",
-      "stepsAriaLabel": "Étapes de la démonstration"
-    },
-    "demos": {
-      "garage": {
-        "ariaLabel": "Démonstration : IA téléphonique de prise de RDV pour garage",
-        "step1Title": "Un appel arrive, personne ne peut décrocher",
-        "step1Caption": "Vos mécanos sont sous le pont — le client tombe sur un renvoi d'appel activé, pas sur une messagerie.",
-        "step2Title": "L'IA comprend la demande et regarde votre planning",
-        "workflowLabels": [
-          "Appel entrant",
-          "Transcription vocale",
-          "L'IA comprend la demande",
-          "Vérifie le planning et propose un créneau"
-        ],
-        "conversation": [
-          {
-            "speaker": "ia",
-            "text": "Garage du Centre, bonjour."
-          },
-          {
-            "speaker": "client",
-            "text": "Un RDV pour une révision."
-          },
-          {
-            "speaker": "ia",
-            "text": "Jeudi 14h, ça vous va ?"
-          },
-          {
-            "speaker": "client",
-            "text": "Parfait."
-          }
-        ],
-        "step3Title": "Vous validez d'un clic",
-        "step3Caption": "Rien n'est écrit dans votre planning tant que vous n'avez pas validé — vous ajustez ou confirmez, jamais l'inverse.",
-        "validationCardTitle": "Nouveau RDV",
-        "validationLines": [
-          {
-            "label": "Client",
-            "value": "M. Dupont"
-          },
-          {
-            "label": "Motif",
-            "value": "Révision"
-          },
-          {
-            "label": "Créneau",
-            "value": "Jeudi 14h"
-          }
-        ],
-        "validateLabel": "Valider le RDV",
-        "confirmedLabel": "RDV confirmé ✓"
-      }
-    },
-    "premium": {
-      "validate": "Valider",
-      "hint": "La fiche attend votre validation — rien n'est envoyé sans elle.",
-      "ariaLabel": "Démonstration interactive, pilotable au clavier",
-      "steps": {
-        "garage": [
-          "L'appel arrive",
-          "L'assistant répond",
-          "Il comprend la demande",
-          "Il vérifie le planning",
-          "Il propose un créneau",
-          "Il rédige la fiche",
-          "Vous validez",
-          "Le résultat"
-        ],
-        "restaurant": [
-          "L'appel arrive",
-          "L'assistant répond",
-          "Il comprend la demande",
-          "Il vérifie le plan de salle",
-          "Il propose un horaire",
-          "Il enregistre la réservation",
-          "Vous validez",
-          "Le résultat"
-        ],
-        "coiffure": [
-          "L'appel arrive",
-          "L'assistant répond",
-          "Il comprend la demande",
-          "Il vérifie le planning",
-          "Il propose un créneau",
-          "Il rédige la fiche",
-          "Vous validez",
-          "Le résultat"
-        ],
-        "pharmacie": [
-          "Votre patientèle",
-          "Le critère d'éligibilité",
-          "L'IA parcourt la liste",
-          "Les patients éligibles",
-          "Une proposition",
-          "Vous choisissez",
-          "Vous validez",
-          "Le résultat"
-        ],
-        "opticien": [
-          "Votre fichier clients",
-          "Le critère de renouvellement",
-          "L'IA parcourt le fichier",
-          "Les équipements à renouveler",
-          "Rappels proposés",
-          "Vous choisissez qui contacter",
-          "Vous validez",
-          "Le résultat"
-        ],
-        "formation": [
-          "Vos preuves éparpillées",
-          "Les indicateurs",
-          "Chaque preuve trouve sa place",
-          "Le dossier se constitue",
-          "Ce qui manque encore",
-          "Vous complétez",
-          "Vous validez",
-          "Le résultat"
-        ],
-        "cosmetique": [
-          "La formule du produit",
-          "Les pièces du dossier",
-          "Le dossier s'assemble",
-          "Contrôle de conformité",
-          "Ce qui demande un arbitrage",
-          "Vous arbitrez",
-          "Vous validez",
-          "Le résultat"
-        ],
-        "btp": [
-          "La demande client",
-          "Le devis se remplit",
-          "Le total se calcule",
-          "Remise appliquée",
-          "Un brouillon, pas un envoi",
-          "Vous relisez",
-          "Vous validez",
-          "Le résultat"
-        ],
-        "sport": [
-          "Le planning des cours",
-          "Un cours complet",
-          "Les rappels partent",
-          "Une place se libère",
-          "Le suivant sur la liste",
-          "La proposition",
-          "Vous validez",
-          "Le résultat"
-        ]
-      }
+    "custom": {
+      "name": "Sur mesure",
+      "what": "L’outil construit autour de vos règles",
+      "status": "Un projet en cours"
     }
   },
   "howItWorks": {
-    "eyebrow": "COMMENT ÇA MARCHE",
-    "title": "Du diagnostic au résultat. Sans jargon.",
-    "subtitle": "Quatre étapes claires, sans surprise. C'est le parcours d'une automatisation sur mesure. Vous savez ce qui sera fait, quand, et combien ça coûte.",
-    "step1Number": "01",
+    "title": "Du premier échange à la livraison",
+    "subtitle": "Quatre étapes, chacune avec ce que vous avez en main à la fin.",
     "step1Title": "On comprend votre quotidien",
-    "step1Desc": "On identifie les tâches qui vous font perdre du temps, on évalue si l'IA peut aider.",
-    "step1Badge": "30 min · Gratuit",
-    "step2Number": "02",
-    "step2Title": "On conçoit votre solution",
-    "step2Desc": "On audite vos outils, la qualité de vos données, et on conçoit l'architecture du workflow. Vous savez exactement ce qui sera construit avant de signer.",
-    "step2Badge": "1-2 semaines",
-    "step3Number": "03",
+    "step1Desc": "Vous montrez ce qui se refait à la main. On vous dit si un outil peut le prendre en charge.",
+    "step1Badge": "premier échange",
+    "step2Title": "On conçoit votre outil",
+    "step2Desc": "On regarde vos données et vos logiciels, puis on écrit ce qui sera construit. Vous le validez avant que la construction commence.",
+    "step2Badge": "par écrit",
     "step3Title": "On construit et on teste sur vos vrais cas",
-    "step3Desc": "On construit le workflow, on calibre l'IA sur votre vocabulaire métier. Pas de prototype — un système qui tourne.",
-    "step3Badge": "2-5 semaines",
-    "step4Number": "04",
+    "step3Desc": "L’outil est réglé sur votre vocabulaire et vos règles, puis essayé sur vos vrais dossiers avant la livraison.",
+    "step3Badge": "sur vos vrais cas",
     "step4Title": "On livre, vous décidez de la suite",
-    "step4Desc": "Le build est testé et livré. Si vous voulez qu'on continue, l'accompagnement prend le relais — ce n'est jamais imposé.",
-    "step4Badge": "Livraison + accompagnement optionnel",
-    "illustrationAlt": "Une chaîne de quatre étapes posées sur un socle bordé d'or, reliées par un trajet doré en pointillé terminé par une flèche. 01 : un dossier ouvert à trois onglets, un crayon posé en travers. 02 : une planche a dessin inclinée sur deux pieds, une feuille dessus, une équerre. 03 : un boitier ouvert, une pièce dressée dedans, un tournevis et trois vis alignées devant. 04 : un porte-dossiers avec trois dossiers rangés debout, son arête avant soulignée d'or. Entre la deuxième et la troisième étape, une feuille dressée portant une bande dorée. Après la quatrième, le pointillé s'interrompt et reprend en un segment détaché.",
-    "legendeSignature": "avant de signer",
-    "labelSysteme": "un système qui tourne",
-    "labelOptionnel": "accompagnement optionnel"
+    "step4Desc": "L’outil est testé et livré. L’accompagnement ensuite est optionnel, jamais imposé.",
+    "step4Badge": "puis vous décidez",
+    "stepLabel": "Étape {n}",
+    "outLabel": "Ce que vous avez en main",
+    "step1Out": "Un avis net : un outil peut aider, ou non",
+    "step2Out": "Un document : ce qui sera construit, et à quel prix",
+    "step3Out": "L’outil, essayé sur vos propres dossiers",
+    "step4Out": "L’outil en service, et tout ce qui a été construit pour vous"
   },
   "products": {
-    "eyebrow": "NOS PRODUITS",
-    "title": "On ne fait pas que du conseil. On construit.",
-    "subtitle": "Nos SaaS prouvent qu'on sait construire des produits complets — de la conception au déploiement.",
+    "title": "Devizly est en production. Vlogyz arrive.",
+    "subtitle": "Deux logiciels qu’on conçoit et qu’on développe nous-mêmes. Les images viennent des produits ou de leur vidéo de présentation, pas d’une maquette redessinée : chaque légende dit ce qu’elle montre.",
     "devizlyName": "Devizly",
-    "devizlyDesc": "Plateforme de devis et factures propulsée par l'IA. Conforme Factur-X, signature électronique, encaissement Stripe.",
     "devizlyBadge": "En production",
-    "devizlyLink": "devizly.fr",
+    "devizlyLink": "Ouvrir devizly.fr",
     "vlogyzName": "Vlogyz",
-    "vlogyzDesc": "Plateforme de montage vidéo IA. Transcription, coupes intelligentes, sous-titres, motion design, score viralité.",
-    "vlogyzBadge": "Bientôt disponible",
-    "vlogyzLink": "vlogyz.com"
-  },
-  "pricing": {
-    "eyebrow": "TARIFS",
-    "title": "Transparent. Pas d'astérisque caché.",
-    "subtitle": "Chaque projet commence par un diagnostic gratuit de 30 minutes, sans engagement.",
-    "ctaButton": "Voir la grille complète et simuler votre prix →",
-    "footnote2": "Coûts d'infrastructure (n8n, Mistral) : 80-300€/mois, facturés par NBHC — obligatoire, contrairement à l'accompagnement.",
-    "footnote3": "L'accompagnement NBHC (mises à jour, sécurité, maintenance, formation) : 90 à 800 €/mois selon votre situation, versé à NBHC. Sans lui, personne ne surveille ni ne met à jour votre automatisation après la livraison."
-  },
-  "differentiators": {
-    "eyebrow": "POURQUOI NBHC",
-    "title": "Ce qui nous différencie.",
-    "block1Icon": "🇫🇷",
-    "block1Title": "Moteur IA souverain",
-    "block1Desc": "On construit sur Mistral, le modèle IA français, hébergé en UE. Les outils tiers connectés à votre activité restent les vôtres.",
-    "block2Icon": "🎯",
-    "block2Title": "Votre prix, pas une moyenne",
-    "block2Desc": "Le tarif dépend de ce que vous demandez précisément — pas d'une grille moyenne calquée sur d'autres clients. Taille, type d'automatisation, volume : ce sont ces critères qui fixent le prix.",
-    "block3Icon": "🔓",
-    "block3Title": "Vous êtes propriétaire",
-    "block3Desc": "Le workflow, les prompts, l'architecture — tout vous appartient. Si vous partez, vous gardez tout.",
-    "block4Icon": "🔍",
-    "block4Title": "La réglementation évolue, on la suit",
-    "block4Desc": "En secteur régulé, la veille réglementaire fait partie de l'accompagnement. Mises à jour et corrections suivent tant qu'il reste actif."
+    "vlogyzBadge": "Liste d’attente",
+    "vlogyzLink": "Rejoindre la liste d’attente",
+    "devizlyFor": "Devis et factures pour indépendants et artisans",
+    "vlogyzFor": "Montage vidéo pour créateurs de contenu",
+    "devizlySteps": [
+      "Vous décrivez la prestation en langage courant",
+      "Devizly rédige le devis, vous l’ajustez",
+      "Le client signe en ligne et règle par Stripe"
+    ],
+    "devizlyNote": "Les factures sortent au format Factur-X, un format de facture électronique.",
+    "vlogyzSteps": [
+      "Vous déposez le rush",
+      "Vlogyz transcrit, coupe les silences et pose les sous-titres",
+      "La vidéo sort au format vertical, avec b-roll et titres animés"
+    ],
+    "vlogyzNote": "Pas encore ouvert au public : la liste d’attente est sur vlogyz.com.",
+    "devizlyAlt1": "Écran « Nouveau devis » de Devizly : la prestation décrite en langage courant à gauche, les lignes du devis à droite",
+    "devizlyAlt2": "Le devis tel que le client le reçoit : lignes, total, boutons pour payer, accepter et signer",
+    "devizlyBar2": "Le devis, côté client",
+    "devizlyCaption": "Écrans réels de Devizly, avec un compte et des clients de démonstration.",
+    "vlogyzAlt1": "Image d’une vidéo de présentation de Vlogyz : quatre mots-clés détectés dans la voix, et le plan d’illustration choisi pour chacun",
+    "vlogyzBar1": "Vidéo de présentation de Vlogyz",
+    "vlogyzCaption": "Image extraite d’une vidéo de présentation de Vlogyz. L’application n’est pas encore ouverte au public.",
+    "devizlyBar1": "Devizly, nouveau devis"
   },
   "faq": {
-    "eyebrow": "FAQ",
-    "title": "Les questions qu'on nous pose.",
-    "subtitle": "Et si vous en avez d'autres, le diagnostic gratuit est fait pour ça.",
-    "q1": "Je n'y connais rien en IA, c'est grave ?",
-    "a1": "Pas du tout. C'est justement pour ça qu'on existe. On s'occupe de toute la partie technique. Vous, vous nous expliquez votre métier et ce qui vous prend du temps.",
-    "q2": "Combien de temps avant de voir les résultats ?",
-    "a2": "Entre 1 et 5 semaines selon la complexité. Une automatisation standardisée (Essentiel) est livrée en 1-2 semaines. Une automatisation sur mesure, intégrée à vos outils (Sur Mesure Léger), prend 2-5 semaines.",
-    "q3": "C'est quoi exactement un 'workflow' ?",
-    "a3": "Un enchaînement d'actions automatisées. Par exemple : un email arrive → l'IA le lit → le classe → génère une réponse → vous la soumet pour validation. Tout ça sans que vous leviez le petit doigt.",
-    "q4": "Et si ça ne marche pas ?",
-    "a4": "Le diagnostic gratuit sert justement à ça : on évalue ensemble si l'IA peut réellement aider dans votre cas. Si on pense que non, on vous le dit honnêtement.",
-    "q5": "Mes données sont en sécurité ?",
-    "a5": "Oui. On utilise Mistral, un modèle IA français, hébergé en UE, conformément au RGPD.",
-    "q6": "C'est quoi la différence avec ChatGPT ?",
-    "a6": "ChatGPT est un assistant généraliste. Nous, on construit des systèmes automatisés spécifiques à votre métier, connectés à vos outils, qui tournent 24/7 sans que vous ayez à ouvrir quoi que ce soit."
-  },
-  "ctaFinal": {
-    "title": "Prêt à automatiser ce qui vous prend du temps ?",
-    "subtitle": "30 minutes. Gratuit. Sans engagement. On regarde ensemble ce que l'IA peut changer dans votre quotidien.",
-    "button": "Réserver mon diagnostic gratuit →"
+    "title": "Les questions qu’on nous pose",
+    "subtitle": "Pour les autres, le premier échange est fait pour ça.",
+    "q1": "NBHC est une agence ou un éditeur de logiciels ?",
+    "a1": "Les deux. On développe nos propres produits : Devizly, déjà en production, et Vlogyz, pas encore ouvert. Et on construit des outils sur mesure pour des entreprises. Ce qu’on apprend sur nos produits sert aux outils sur mesure.",
+    "q2": "Qu’est-ce qu’un outil sur mesure, concrètement ?",
+    "a2": "Un logiciel construit autour de vos règles : vos tarifs, vos cas particuliers, votre façon de préparer un devis ou une facture. Il s’appuie sur vos données existantes et vous et votre équipe gardez la main sur chaque décision.",
+    "q3": "Combien ça coûte ?",
+    "a3": "Le premier échange est gratuit. Ensuite, le périmètre et le prix sont écrits avant de commencer : vous savez ce qui sera construit et ce que vous paierez.",
+    "q4": "À qui appartient l’outil une fois livré ?",
+    "a4": "À vous. Ce qu’on construit pour vous vous appartient, et vous le gardez si la collaboration s’arrête.",
+    "q5": "Et si un outil n’est pas la bonne réponse ?",
+    "a5": "On vous le dit au premier échange. Un tableur bien tenu ou un logiciel du marché suffit parfois, et dans ce cas on ne construit rien."
   },
   "contact": {
-    "eyebrow": "Diagnostic gratuit",
-    "title": "Votre projet",
-    "titleGold": "commence ici.",
-    "description": "30 minutes en visio. On identifie ce qui vous fait perdre du temps et on vous dit honnêtement si l'IA peut vous aider — sans jargon technique.",
-    "calendlyButton": "Réserver mon créneau →",
-    "calendlyAlt": "Préférez écrire ? contact@nbhc.fr",
-    "emailDirect": "Email direct",
+    "title": "Parlons de",
+    "titleGold": "votre outil",
+    "description": "30 minutes en visio. Vous montrez ce qui se refait à la main chez vous. On vous dit si un outil peut le prendre en charge, et si ce n’est pas le cas on vous le dit aussi.",
+    "calendlyButton": "Réserver un créneau",
+    "calendlyAlt": "Préférez écrire ? contact@nbhc.fr",
     "siren": "SIREN",
     "headquarters": "Siège"
   },
-  "globalBanner": {
-    "text": "🎯 Diagnostic gratuit — 30 min pour voir ce que l'IA changerait chez vous →",
-    "textShort": "🎯 Diagnostic gratuit — 30 min →",
-    "close": "Fermer"
-  },
   "footer": {
-    "tagline": "Studio IA & Automatisation · France",
+    "tagline": "Logiciels métier et outils sur mesure",
     "navTitle": "Navigation",
-    "howItWorks": "Comment ça marche",
+    "howItWorks": "Méthode",
     "sectors": "Pour qui",
-    "pricing": "Tarifs",
     "products": "Produits",
     "blog": "Blog",
     "faq": "FAQ",
     "contactTitle": "Contact",
-    "diagnostic": "Diagnostic gratuit",
+    "diagnostic": "Prendre rendez-vous",
     "email": "contact@nbhc.fr",
     "linkedin": "LinkedIn",
     "twitter": "X · @harounNbhc",
     "productsTitle": "Nos produits",
-    "devizly": "Devizly.fr",
+    "devizly": "Devizly",
     "vlogyz": "Vlogyz",
     "legal": "Mentions légales",
     "privacy": "Politique de confidentialité",
     "cgv": "CGV",
     "cgu": "CGU",
-    "copyright": "© 2026 SAS NBHC — SIREN 102 637 899 · 55 Rue Henri Clément, 71100 Saint-Rémy · Tous droits réservés"
-  },
-  "common": {
-    "loading": "Chargement...",
-    "readMore": "Lire plus",
-    "back": "Retour",
-    "bookDiagnostic": "Réserver mon diagnostic"
+    "copyright": "© 2026 SAS NBHC, SIREN 102 637 899 · 55 Rue Henri Clément, 71100 Saint-Rémy · Tous droits réservés",
+    "custom": "Sur mesure"
   },
   "automationFlows": {
     "sport": {
@@ -566,8 +157,7 @@
       ],
       "w0105": [
         "SMS envoyé après la séance, demande de note",
-        "Note reçue et analysée",
-        "Bonne note : lien direct vers l'avis Google",
+        "Note reçue",
         "Note basse : alerte pour un rappel personnel"
       ],
       "w0108": [
@@ -578,7 +168,7 @@
       "callBooking": {
         "callerLabel": "Appel entrant",
         "callerNumber": "06 XX XX XX XX",
-        "processingLabel": "L'IA vérifie les disponibilités du cours...",
+        "processingLabel": "L'IA vérifie les disponibilités du cours…",
         "cardAvailable": {
           "statusLabel": "Confirmé",
           "fields": [
@@ -633,10 +223,14 @@
             "text": "Parfait, renouvellement pris en compte pour le mois prochain."
           }
         ],
-        "inputPlaceholder": "Écrire un message...",
+        "inputPlaceholder": "Écrire un message…",
         "validateButtonLabel": "Valider le renouvellement",
         "validateCaption": "Vous validez chaque offre proposée avant l'envoi."
-      }
+      },
+      "rappelsSceneAlt": "Un haltère, une horloge, et deux trajets en pointillé doré qui partent de l'horloge : l'un vers une boîte d'envoi à fente dorée portant une enveloppe, l'autre vers une file de trois fiches d'inscrits au premier plan, la première porte une coche dorée, la place est reprise",
+      "rappelsLabelCours": "cours réservé : rappel la veille",
+      "rappelsLabelRappel": "le rappel part seul",
+      "rappelsLabelListe": "la place se replace"
     },
     "asso": {
       "w0106": [
@@ -674,7 +268,7 @@
             "text": "Merci, on vous confirme dès réception du règlement."
           }
         ],
-        "inputPlaceholder": "Écrire un message...",
+        "inputPlaceholder": "Écrire un message…",
         "validateButtonLabel": "Valider l'envoi",
         "validateCaption": "Le trésorier valide chaque message avant envoi."
       },
@@ -689,7 +283,7 @@
         "allergensTitle": "Pièce manquante",
         "allergensValue": "Certificat médical",
         "claimsTitle": "Statut",
-        "claimsValue": "Dossier incomplet — relance automatique envoyée",
+        "claimsValue": "Dossier incomplet : relance automatique envoyée",
         "statusLabel": "À valider par le bureau",
         "validationCaption": "Le bureau valide chaque dossier complet avant la reprise d'activité."
       }
@@ -697,7 +291,7 @@
     "garage": {
       "w0101": [
         "Appel non décroché (atelier occupé)",
-        "L'IA qualifie la demande (RDV, devis, urgence)",
+        "L'IA qualifie la demande (rendez-vous, devis, urgence)",
         "Créneau proposé depuis le planning réel",
         "Validée par vous avant confirmation au client"
       ],
@@ -712,9 +306,8 @@
         "SMS de rappel envoyé au bon moment"
       ],
       "w0108": [
-        "SMS envoyé après restitution du véhicule",
-        "Note reçue et analysée",
-        "Bonne note : lien direct vers l'avis Google",
+        "SMS envoyé après restitution du véhicule, demande de note",
+        "Note reçue",
         "Note basse : alerte pour un rappel personnel"
       ],
       "w0105": [
@@ -722,12 +315,20 @@
         "Délais surveillés automatiquement",
         "Relance automatique si l'expert tarde"
       ],
+      "rappelsSceneAlt": "Une petite voiture, une horloge dressée sur son pied, et un trajet en pointillé doré qui part de l'horloge et aboutit à une boîte d'envoi à fente allumée, une enveloppe dressée dessus",
+      "rappelsLabelVehicule": "véhicule suivi : kilométrage et dates",
+      "rappelsLabelEcheance": "l'échéance calculée d'avance",
+      "rappelsLabelRappel": "le rappel part au bon moment",
+      "telephoneSceneAlt": "Un téléphone fixe à douze touches, combiné posé sur son berceau, un trajet en pointillé doré qui monte vers un planning dressé sur deux pieds dont un créneau est doré et lumineux, et une fiche à trois lignes dressée sur son plot au premier plan",
+      "telephoneLabelAppel": "personne ne décroche : l'assistant répond",
+      "telephoneLabelCreneau": "un créneau réel de votre planning",
+      "telephoneLabelFiche": "la fiche de rappel : vous validez",
       "callBooking": {
         "callerLabel": "Appel entrant",
         "callerNumber": "06 XX XX XX XX",
-        "processingLabel": "L'IA vérifie le planning de l'atelier...",
+        "processingLabel": "L'IA vérifie le planning de l'atelier…",
         "cardAvailable": {
-          "statusLabel": "RDV confirmé",
+          "statusLabel": "rendez-vous confirmé",
           "fields": [
             {
               "label": "Nom",
@@ -760,7 +361,7 @@
             }
           ]
         },
-        "validationLabel": "Chaque RDV reste validé par vous avant confirmation au client"
+        "validationLabel": "Chaque rendez-vous reste validé par vous avant confirmation au client"
       },
       "rappelChat": {
         "contactName": "M. Petit",
@@ -780,7 +381,7 @@
             "text": "Parfait, un créneau vous sera proposé sous 48h."
           }
         ],
-        "inputPlaceholder": "Écrire un message...",
+        "inputPlaceholder": "Écrire un message…",
         "validateButtonLabel": "Valider le rappel",
         "validateCaption": "Vous gardez la main sur chaque rappel envoyé."
       }
@@ -825,7 +426,7 @@
         "validationCaption": "Vous ajustez et validez chaque devis avant envoi au client."
       },
       "relanceChat": {
-        "contactName": "Client — devis n°0342",
+        "contactName": "Client : devis n°0342",
         "contactSubtitle": "Devis envoyé, sans réponse",
         "bubbles": [
           {
@@ -842,10 +443,15 @@
             "text": "Pas de souci, on reste disponible."
           }
         ],
-        "inputPlaceholder": "Écrire un message...",
+        "inputPlaceholder": "Écrire un message…",
         "validateButtonLabel": "Valider le modèle de relance",
         "validateCaption": "Vous validez le modèle une fois, les relances partent ensuite seules."
-      }
+      },
+      "devisSceneAlt": "Un devis dressé sur son socle, reproduit en relief : en-tête de l'entreprise, objet du chantier, un bloc encadré de réserves placé AVANT le tableau, six lignes chiffrées et leurs totaux dont le TTC en doré, un encart de mentions légales, et un cadre de signature vide portant deux réglures à remplir, avec un casque de chantier posé à côté",
+      "devisLabelHypotheses": "l'automatisation rédige, réserves comprises",
+      "devisLabelTotal": "un total proposé, pas un prix",
+      "devisLabelSignature": "vous ajustez, puis vous signez",
+      "devisLabelMentions": "les mentions légales, assemblées"
     },
     "formation": {
       "w0107": [
@@ -866,7 +472,7 @@
         "Document signé archivé automatiquement (durée légale 6 ans)"
       ],
       "w0104": [
-        "Inscription confirmée (directe, OPCO ou CPF)",
+        "Inscription confirmée (directe, OPCO ou compte personnel de formation)",
         "Convocation générée avec mentions obligatoires et documents joints",
         "Envoi automatique au moins 2 semaines avant la session",
         "Modèle validé par vous ; alerte si session modifiée en urgence"
@@ -890,35 +496,29 @@
         "title": "Indicateurs Qualiopi",
         "items": [
           {
-            "label": "Indicateur 1 — Information des publics",
+            "label": "Indicateur 1 : Information des publics",
             "status": "ok"
           },
           {
-            "label": "Indicateur 8 — Adaptation pédagogique",
+            "label": "Indicateur 8 : Adaptation pédagogique",
             "status": "ok"
           },
           {
-            "label": "Indicateur 22 — Suivi post-formation",
+            "label": "Indicateur 22 : Suivi post-formation",
             "status": "missing",
             "note": "Questionnaire à 3 mois manquant"
           },
           {
-            "label": "Indicateur 30 — Traitement des réclamations",
+            "label": "Indicateur 30 : Traitement des réclamations",
             "status": "ok"
           }
         ],
         "okLabel": "Complet",
         "missingLabel": "Incomplet",
-        "validationLabel": "Vous jugez la suffisance des preuves avant l'audit — cet outil aide à documenter, il n'audite pas."
+        "validationLabel": "Vous jugez la suffisance des preuves avant l'audit : cet outil aide à documenter, il n'audite pas."
       }
     },
     "opticien": {
-      "wopt01": [
-        "Base clients croisée avec la date du dernier achat ou contrôle",
-        "Clients à échéance de renouvellement identifiés",
-        "SMS ou email personnalisé de rappel envoyé",
-        "Vous recevez le client en boutique pour l'examen et la vente"
-      ],
       "wopt02": [
         "Statut de fabrication suivi chez le façonnier",
         "Commande détectée comme prête",
@@ -931,58 +531,24 @@
         "Alerte de réassort générée pour la référence concernée",
         "Vous validez chaque commande de réassort"
       ],
-      "wopt04": [
-        "Dossier de prise en charge complémentaire suivi",
-        "Pièce manquante ou délai anormal détecté",
-        "Relance préparée pour la mutuelle ou le client",
-        "Vous validez et envoyez chaque relance"
-      ]
+      "commandeSceneAlt": "Un paquet au couvercle débordant marqué d'une coche dorée, une paire de lunettes posée sur son support, un trajet en pointillé doré du paquet vers une boîte d'envoi à fente dorée portant une enveloppe, et un sac à anses posé à côté",
+      "commandeLabelPrete": "commande prête, détectée chez le façonnier",
+      "commandeLabelSms": "le SMS part aussitôt",
+      "commandeLabelRetrait": "le client vient la chercher"
     },
     "pharmacie": {
-      "wph01": [
-        "Croisement périodique des données patients avec les critères BPM",
-        "Liste des patients potentiellement éligibles générée",
-        "Brouillon d'invitation préparé pour les patients choisis",
-        "Consentement écrit du patient requis, vous menez l'entretien et facturez"
-      ],
-      "wph04": [
-        "Détection des patients sous traitement chronique éligible",
-        "Rappel d'échéance d'entretien annuel préparé",
-        "Fiche de préparation pré-remplie",
-        "Consentement du patient requis, vous menez l'entretien et facturez"
-      ],
       "wph03": [
-        "Suivi du stock et des commandes en cours",
+        "Suivi du stock de l'officine",
         "Croisement avec les informations de rupture disponibles",
-        "Alerte générée avec proposition d'alternative",
+        "Alerte sur les références concernées",
         "Toute substitution reste une décision pharmaceutique validée par vous"
       ],
-      "wph06": [
-        "Retours de rejets tiers-payant importés chaque jour",
-        "Classification automatique par motif probable",
-        "Brouillon de courrier de contestation préparé",
-        "Vous validez et envoyez chaque contestation"
-      ],
       "wph05": [
-        "Document qualité produit (température, ronde, registre)",
-        "Classement automatique par registre concerné",
+        "Document qualité produit (température, ronde)",
+        "Classement automatique par type de document",
         "Tableau de bord des documents manquants",
         "Vous jugez la suffisance des preuves avant l'inspection"
-      ],
-      "docMockup": {
-        "title": "Fiche de préparation — entretien pharmaceutique",
-        "reference": "ENT-2024-0158",
-        "inciTitle": "Traitement concerné",
-        "inciTags": [
-          "Anticoagulant oral (AVK)"
-        ],
-        "allergensTitle": "Échéance",
-        "allergensValue": "Entretien annuel dû sous 30 jours",
-        "claimsTitle": "Consentement patient",
-        "claimsValue": "Consentement écrit requis avant tout entretien facturé",
-        "statusLabel": "À mener et facturer par vous",
-        "validationCaption": "Vous menez l'entretien ; la facturation passe par votre propre logiciel agréé, jamais par NBHC."
-      }
+      ]
     },
     "restaurant": {
       "iaTel": {
@@ -1018,14 +584,14 @@
             "text": "-15% appliqué, votre commande sera prête à 19h45"
           }
         ],
-        "inputPlaceholder": "Écrire un message...",
+        "inputPlaceholder": "Écrire un message…",
         "validateButtonLabel": "Valider la commande",
         "validateCaption": "Vous gardez la main sur chaque commande avant préparation."
       },
       "callBooking": {
         "callerLabel": "Appel entrant",
         "callerNumber": "06 XX XX XX XX",
-        "processingLabel": "L'IA vérifie les disponibilités...",
+        "processingLabel": "L'IA vérifie les disponibilités…",
         "cardAvailable": {
           "statusLabel": "Confirmé",
           "fields": [
@@ -1085,7 +651,7 @@
       "iaTel": {
         "trigger": "Appel entrant pendant une prestation",
         "process": "L'IA décroche et vérifie l'agenda",
-        "branchA": "Créneau disponible → RDV pris et confirmé",
+        "branchA": "Créneau disponible → rendez-vous pris et confirmé",
         "branchB": "Complet → un autre créneau est proposé",
         "confirmation": "SMS de confirmation envoyé à la cliente",
         "validation": "L'agenda reste visible et modifiable par le salon"
@@ -1093,7 +659,7 @@
       "callBooking": {
         "callerLabel": "Appel entrant",
         "callerNumber": "06 XX XX XX XX",
-        "processingLabel": "L'IA vérifie l'agenda...",
+        "processingLabel": "L'IA vérifie l'agenda…",
         "cardAvailable": {
           "statusLabel": "Confirmé",
           "fields": [
@@ -1133,9 +699,9 @@
       "relance": [
         "Base clientes connectée à WhatsApp Business",
         "Échéance du cycle de la cliente détectée (~6 semaines)",
-        "Rappel de RDV ou message de relance personnalisé envoyé",
+        "Rappel de rendez-vous ou message de relance personnalisé envoyé",
         "Remise fidélité ciblée proposée si pertinent",
-        "Le salon valide et prend le RDV"
+        "Le salon valide et prend le rendez-vous"
       ],
       "relanceChat": {
         "contactName": "Camille",
@@ -1155,14 +721,14 @@
             "text": "Jeudi 15h, c'est disponible ! -10% fidélité sur votre prochaine coloration"
           }
         ],
-        "inputPlaceholder": "Écrire un message...",
-        "validateButtonLabel": "Valider le RDV",
-        "validateCaption": "Le salon valide chaque RDV avant de le confirmer."
+        "inputPlaceholder": "Écrire un message…",
+        "validateButtonLabel": "Valider le rendez-vous",
+        "validateCaption": "Le salon valide chaque rendez-vous avant de le confirmer."
       },
       "ficheCliente": [
         "Formule technique enregistrée après chaque prestation",
         "Fiche cliente mise à jour automatiquement",
-        "Formule rappelée avant le RDV suivant",
+        "Formule rappelée avant le rendez-vous suivant",
         "La coiffeuse valide et ajuste si besoin"
       ],
       "carteCadeau": [
@@ -1172,7 +738,7 @@
         "Le salon garde la main sur chaque relance envoyée"
       ],
       "noshow": [
-        "RDV enregistré avec confirmation requise",
+        "rendez-vous enregistré avec confirmation requise",
         "Alerte si aucune réponse avant l'échéance",
         "Créneau libéré et reproposable à temps",
         "Le salon valide chaque créneau libéré"
@@ -1202,7 +768,7 @@
         "claimsTitle": "Allégations",
         "claimsValue": "2 à reformuler",
         "statusLabel": "Prêt pour validation toxicologue",
-        "validationCaption": "Le toxicologue valide et déclare — jamais NBHC."
+        "validationCaption": "Le toxicologue valide et déclare : jamais NBHC."
       },
       "syncStock": {
         "sourceA": "Vente enregistrée en boutique",
@@ -1263,208 +829,6 @@
       ]
     }
   },
-  "tarifs": {
-    "eyebrow": "Offre & tarification",
-    "h1": "Un prix qui dépend de ce qu'on construit. Un accompagnement qui dure.",
-    "intro": "Standardisé ou sur mesure : c'est ce qui fixe le prix du build. Répondez à quelques questions pour savoir où vous en êtes probablement — le chiffrage exact se fait toujours au diagnostic gratuit.",
-    "blocA": {
-      "title": "Ce qu'on construit",
-      "intro": "Le prix dépend d'une seule chose : votre automatisation est-elle déjà construite chez NBHC (standardisée), ou faut-il l'adapter à vos outils (sur mesure) ?",
-      "essentielBadge": "Point d'entrée",
-      "essentielTag": "Automatisation standardisée",
-      "essentielName": "Essentiel",
-      "essentielPrice": "De 200 € à 2 000 € HT",
-      "essentielPriceSub": "selon le nombre d'automatisations et le périmètre",
-      "essentielDesc": "Un workflow déjà construit chez NBHC, configuré pour vous, qui tourne sans se brancher à votre logiciel métier. À partir de 200 € pour une automatisation seule (ex. IA téléphonique).",
-      "essentielFeature1": "Diagnostic 30 min gratuit",
-      "essentielFeature2": "Workflow pré-construit, configuré pour votre activité",
-      "essentielFeature3": "Livré en 1-2 semaines — le workflow existe déjà, il n'y a qu'à le configurer",
-      "essentielFeature4": "Prise en main initiale incluse",
-      "surMesureLegerTag": "Automatisation sur mesure",
-      "surMesureLegerName": "Sur Mesure Léger",
-      "surMesureLegerPrice": "De 2 000 € à 4 000 € HT",
-      "surMesureLegerDesc": "Scripts métier et lecture/écriture dans votre logiciel de gestion existant (LGO, Pennylane, Lucca, etc.). On construit, on teste sur vos données.",
-      "surMesureLegerFeature1": "Tout Essentiel +",
-      "surMesureLegerFeature2": "Intégration à votre outil métier existant",
-      "surMesureLegerFeature3": "Tests sur 100-500 cas réels",
-      "surMesureLegerFeature4": "Dashboard de résultats transparent",
-      "surDevisBadge": "Projets complexes",
-      "surDevisTag": "Périmètre à cadrer",
-      "surDevisName": "Sur Devis",
-      "surDevisPrice": "Sur devis",
-      "surDevisDesc": "Les périmètres qu'on ne peut pas chiffrer depuis un formulaire : grande structure, ou architecture sur mesure qui touche plusieurs outils (multi-intégrations, ERP, SIRH, on-premise). On cadre ensemble, puis on chiffre.",
-      "surDevisFeature1": "Tout Sur Mesure Léger +",
-      "surDevisFeature2": "Cadrage approfondi (2-3h sessions)",
-      "surDevisFeature3": "Architecture documentée",
-      "surDevisFeature4": "Multi-workflows",
-      "surDevisFeature5": "Support prioritaire",
-      "surDevisFeeNote": "Sur les périmètres sur mesure : + 30 % du gain mesuré, plafonné à 2× le montant du build.",
-      "assoNote": "Association sportive (loi 1901) ? La gestion des inscriptions et certificats/licences — normalement en Sur Mesure Léger, à partir de 2 000 € HT — démarre à 1 000 € HT pour une association : un tarif solidaire pensé pour un bureau bénévole.",
-      "assoCondition": "Les automatisations plus simples (relance de cotisations, convocations) restent au tarif Essentiel standard, à partir de 200 € HT — pas besoin d'une réduction supplémentaire, elles sont déjà accessibles.",
-      "assoLink": "Voir l'offre association"
-    },
-    "blocB": {
-      "title": "Ce qu'on entretient",
-      "intro": "Un workflow livré n'est pas un workflow terminé. Quatre engagements, sans SLA chiffré ni promesse qu'on ne peut pas tenir.",
-      "pillar1Title": "Vos automatisations ne vieillissent pas",
-      "pillar1Text": "On surveille l'état de l'art des modèles et des outils. Quand une version plus performante existe pour l'un de vos workflows, on la teste — puis on la met à jour après votre validation. Quand une nouvelle automatisation devient pertinente pour votre métier, on vous la propose.",
-      "pillar2Title": "Sécurité et souveraineté",
-      "pillar2Text": "Vos données transitent par n8n, hébergé en Allemagne, et par l'IA Mistral, hébergée en Union européenne. Validation humaine sur chaque action engageante.",
-      "pillar3Title": "Maintenance",
-      "pillar3Text": "Quand un outil tiers change — un éditeur modifie son export, une API évolue — on corrige pour que le workflow continue de tourner. Une petite équipe, réactive, pas un centre d'appels 24/7.",
-      "pillar4Title": "Formation",
-      "pillar4Text": "La prise en main initiale est incluse dans le build. Si vos équipes évoluent, ou si de nouvelles automatisations arrivent, les formations ultérieures sont couvertes par l'accompagnement.",
-      "honestyIntro": "Deux lignes récurrentes, jamais confondues :",
-      "honestyInfra": "Infrastructure (n8n, Mistral) : 80-300 €/mois, facturés par NBHC. Obligatoire — c'est ce qui fait tourner le build, indépendamment de l'accompagnement, qui lui reste optionnel.",
-      "honestyAccompagnement": "Accompagnement NBHC (les 4 piliers ci-dessus) : le montant dépend de ce qui vous concerne réellement — taille de votre structure, nombre d'automatisations, standardisé ou sur mesure. En secteur régulé, la veille réglementaire est incluse.",
-      "legendRangeAmount": "De 90 € à 800 €/mois",
-      "legendRangeDesc": "Selon la taille de votre structure, le nombre d'automatisations, et si elles sont standardisées ou sur mesure.",
-      "legendSurDevisAmount": "Sur devis",
-      "legendSurDevisDesc": "50 salariés et plus."
-    },
-    "simulator": {
-      "title": "Le simulateur",
-      "intro": "Une orientation, pas un devis. Le chiffrage exact reste établi au diagnostic gratuit.",
-      "q1Legend": "1. Votre structure",
-      "sizeIndep": "Indépendant / micro",
-      "sizeTpe": "TPE (1-9 salariés)",
-      "sizePme": "PME (10-49)",
-      "size50plus": "50 et plus",
-      "q2Legend": "2. Votre secteur",
-      "sectorSport": "Salle de sport",
-      "sectorAsso": "Association sportive",
-      "sectorGarage": "Garage",
-      "sectorBtp": "BTP",
-      "sectorFormation": "Formation",
-      "sectorPharma": "Pharmacie",
-      "sectorResto": "Restaurant",
-      "sectorCoiffure": "Salon de coiffure",
-      "sectorCosmetique": "Marque cosmétique",
-      "sectorOpticien": "Magasin d'optique",
-      "sectorBoutique": "Boutique en ligne/physique",
-      "sectorImmobilier": "Immobilier",
-      "sectorAutre": "Autre",
-      "q3Legend": "3. Combien d'automatisations",
-      "automationsOne": "1",
-      "automationsTwoThree": "2 à 3",
-      "automationsFourPlus": "4 et plus",
-      "automationsDontKnow": "Je ne sais pas encore",
-      "q4Legend": "4. Standardisée ou sur mesure ?",
-      "q4Hint": "Standardisée = le workflow tourne côté NBHC sans se brancher à votre système (IA téléphonique, rappels SMS/WhatsApp, avis Google, relance no-show). Sur mesure = le workflow lit ou écrit dans votre logiciel métier (LGO, gestion, stock, devis).",
-      "typeStandard": "Standardisée",
-      "typeMesure": "Sur mesure",
-      "typeDontKnow": "Je ne sais pas",
-      "q5Legend": "5. Plusieurs établissements / sites ?",
-      "multiSiteNon": "Non",
-      "multiSiteOui": "Oui",
-      "accompagnementLegend": "Accompagnement NBHC",
-      "accompagnementLabel": "Inclure l'accompagnement NBHC",
-      "accompagnementSub": "Mises à jour après validation, sécurité/souveraineté, maintenance, formation. Décochez pour voir ce que ça change.",
-      "fallbackDontknowAutomationsBadge": "On regarde ensemble",
-      "fallbackDontknowAutomationsMessage": "« Je ne sais pas encore » est la réponse la plus fréquente — et la plus honnête. C'est exactement ce qu'on regarde ensemble en 30 minutes : on identifie ce qui vaut la peine d'être automatisé avant de parler palier ou prix.",
-      "fallbackDontknowTypeBadge": "On regarde ensemble",
-      "fallbackDontknowTypeMessage": "Standardisé ou sur mesure : ça dépend de vos outils actuels et de ce qu'ils permettent de connecter. C'est aussi une question qu'on tranche ensemble au diagnostic, pas avant.",
-      "fallbackAssoMesureMultipleBadge": "Offre asso — cadrage nécessaire",
-      "fallbackAssoMesureMultipleMessage": "Pour une association, plusieurs automatisations sur mesure représentent un investissement important. On ne veut pas annoncer un tarif standard par défaut à un club amateur : on regarde ensemble au diagnostic ce qui est réaliste pour votre budget.",
-      "tierEssentielBadge": "Palier recommandé : Essentiel",
-      "tierEssentielSingleMessage": "Une automatisation standardisée seule (ex. IA téléphonique) : le point d'entrée de la grille.",
-      "tierEssentielRangeMessage": "Plusieurs automatisations standardisées combinées : le prix dépend du nombre retenu et du périmètre coché.",
-      "tierSurMesureLegerBadge": "Palier recommandé : Sur Mesure Léger",
-      "tierSurMesureLegerSingleMessage": "Une automatisation construite spécifiquement pour vos outils (scripts métier, intégration logiciel de gestion).",
-      "tierSurMesureLegerRangeMessage": "Plusieurs automatisations sur mesure, avec intégration à vos outils métier.",
-      "tierSurMesureLegerAssoBadge": "Palier recommandé : Sur Mesure Léger (tarif solidaire)",
-      "tierSurMesureLegerAssoMessage": "Inscriptions + certificats/licences : une automatisation qui lit/écrit des documents de conformité, donc normalement Sur Mesure Léger — au tarif solidaire pour une association.",
-      "tierSurDevisBadge": "Palier recommandé : Sur Devis",
-      "tierSurDevisMessage50plus": "Votre périmètre (50 salariés et plus) dépasse le cadre standard. On définit ensemble l'architecture et le devis au diagnostic.",
-      "tierSurDevisMessageAutomations4plus": "Votre périmètre (4 automatisations sur mesure et plus) dépasse le cadre standard. On définit ensemble l'architecture et le devis au diagnostic.",
-      "tierSurDevisMessageMultiSitePme": "Votre périmètre (plusieurs sites en PME, en sur mesure) dépasse le cadre standard. On définit ensemble l'architecture et le devis au diagnostic.",
-      "priceEssentielSingle": "À partir de 200 € HT",
-      "priceEssentielRange": "De 200 € à 2 000 € HT",
-      "priceSurMesureLegerSingle": "À partir de 2 000 € HT",
-      "priceSurMesureLegerRange": "De 2 000 € à 4 000 € HT",
-      "priceSurMesureLegerAssoStruck": "2 000 € HT",
-      "priceSurMesureLegerAssoFinal": "1 000 € HT",
-      "priceSurDevis": "Sur devis",
-      "feeNote": "Performance fee : 30 % du gain mesuré, plafonné à 2× le montant du build.",
-      "multiSiteNote": "Plusieurs sites : le périmètre exact (déploiement mutualisé ou par site) est cadré ensemble au diagnostic.",
-      "featuresAsso1": "Inscriptions + certificats/licences (1 automatisation)",
-      "featuresAsso2": "Diagnostic 30 min gratuit, sans engagement",
-      "featuresAsso3": "Tarif solidaire sur une automatisation normalement en Sur Mesure Léger",
-      "accompagnementLinePrefix": "Accompagnement NBHC",
-      "accompagnementNotRetained": "Non retenu",
-      "infraLabel": "Infrastructure",
-      "infraSub": "n8n et Mistral ouverts et maintenus par NBHC. Les outils que vous possédez déjà restent les vôtres, hors de cette ligne.",
-      "infraValue": "80-300 €/mois",
-      "reasonStandard1": "1 automatisation standardisée",
-      "reasonPme": "PME (10-49 salariés)",
-      "reasonAutomations2to3": "2 à 3 automatisations standardisées",
-      "reasonVolume4plus": "4 automatisations standardisées et plus",
-      "reasonMesureSolo": "1 automatisation sur mesure",
-      "reasonMesure2to3": "2 à 3 automatisations sur mesure",
-      "reasonMesure4plus": "4 automatisations sur mesure et plus",
-      "reason50plus": "50 salariés et plus",
-      "lostTitle": "Sans accompagnement, ce que vous n'avez pas",
-      "lost1": "Pas de suivi ni d'ajustements après la livraison du build",
-      "lost2": "Pas de mise à jour des modèles ou des outils après leur sortie",
-      "lost3": "Pas de correction si un outil tiers change son export ou son API",
-      "lost4": "Pas de formation incluse au-delà de la prise en main initiale",
-      "lostRegulated": "Pas de veille réglementaire pour votre secteur",
-      "lostKept": "Vous gardez le build livré et l'infrastructure ci-dessus.",
-      "sectorRelevantTitle": "Pertinent pour votre secteur",
-      "sectorSuggestedTitle": "Automatisations suggérées pour votre secteur",
-      "sectorSuggestedNote": "Pas encore de page dédiée à ce secteur — ces pistes sont indicatives, à affiner ensemble au diagnostic.",
-      "sectorLinkPrefix": "Voir toutes les automatisations pour",
-      "disclaimer": "Estimation indicative — le chiffrage exact est établi au diagnostic gratuit.",
-      "ctaButton": "Réserver mon diagnostic gratuit — 30 min →",
-      "sectorLabelSport": "salles de sport",
-      "sectorLabelAsso": "associations sportives",
-      "sectorLabelGarage": "garages & carrosseries",
-      "sectorLabelBtp": "artisans & BTP",
-      "sectorLabelFormation": "organismes de formation",
-      "sectorLabelPharma": "officines de pharmacie",
-      "sectorLabelResto": "restaurants",
-      "sectorLabelCoiffure": "salons de coiffure",
-      "sectorLabelCosmetique": "marques de cosmétique & parfumerie",
-      "sectorLabelOpticien": "magasins d'optique",
-      "sectorLabelBoutique": "boutiques (en ligne et physiques)",
-      "sectorLabelImmobilier": "immobilier",
-      "sectorAutoSport1": "Rappels automatiques de cours + liste d'attente dynamique",
-      "sectorAutoSport2": "Prise de RDV intelligente qui décharge l'accueil",
-      "sectorAutoSport3": "Relance des abonnements à échéance + réactivation des inactifs",
-      "sectorAutoAsso1": "Gestion des inscriptions + certificats/licences (sur mesure)",
-      "sectorAutoAsso2": "Relance des cotisations impayées (standardisée)",
-      "sectorAutoAsso3": "Convocations et communication membres/parents (standardisée)",
-      "sectorAutoGarage1": "IA téléphonique après 3 sonneries + adaptation de planning",
-      "sectorAutoGarage2": "Relance automatique des devis non signés",
-      "sectorAutoGarage3": "Rappels intelligents révision, contrôle technique et entretien",
-      "sectorAutoBtp1": "Génération de devis assistée par IA (sur mesure)",
-      "sectorAutoBtp2": "Relance automatique des devis non signés (standardisée)",
-      "sectorAutoBtp3": "Facturation et relance des impayés (sur mesure)",
-      "sectorAutoFormation1": "Centralisation des preuves pour l'audit Qualiopi (sur mesure)",
-      "sectorAutoFormation2": "Suivi et relance des dossiers OPCO (sur mesure)",
-      "sectorAutoFormation3": "Convocations stagiaires (standardisée)",
-      "sectorAutoPharma1": "Détection des patients potentiellement éligibles au BPM (sur mesure)",
-      "sectorAutoPharma2": "Suivi des entretiens pharmaceutiques (sur mesure)",
-      "sectorAutoPharma3": "Alerte sur les ruptures d'approvisionnement (sur mesure)",
-      "sectorAutoResto1": "IA téléphonique de réservation",
-      "sectorAutoResto2": "WhatsApp commande + remise ciblée",
-      "sectorAutoResto3": "Rappel de réservation anti no-show",
-      "sectorAutoCoiffure1": "IA téléphonique de prise de RDV",
-      "sectorAutoCoiffure2": "Relance et rappel WhatsApp",
-      "sectorAutoCoiffure3": "Anti no-show",
-      "sectorAutoCosmetique1": "Dossier réglementaire CPNP/DIP préparé (sur mesure)",
-      "sectorAutoCosmetique2": "Suivi des échantillons envoyés aux influenceurs (standardisée)",
-      "sectorAutoOpticien1": "Détection et relance des clients à renouveler (sur mesure)",
-      "sectorAutoOpticien2": "Notification automatique \"commande prête\" (standardisée)",
-      "sectorAutoOpticien3": "Synchronisation du stock multi-boutiques (sur mesure)",
-      "sectorAutoBoutique1": "Synchro stock boutiques/e-shop (sur mesure)",
-      "sectorAutoBoutique2": "Synthèse des avis clients multi-plateformes (standardisée)",
-      "sectorAutoBoutique3": "Commandes B2B revendeurs (sur mesure)",
-      "sectorAutoImmobilier1": "Qualification et relance des leads entrants (formulaire, portails d'annonces)",
-      "sectorAutoImmobilier2": "Rappels et confirmation automatique des rendez-vous de visite",
-      "sectorAutoImmobilier3": "Diffusion multi-portails des annonces (SeLoger, LeBonCoin, etc.)"
-    }
-  },
   "logement": {
     "eyebrow": "Vidéo de logement",
     "title": "Vos photos deviennent une vidéo de présentation.",
@@ -1486,5 +850,117 @@
     "videoAriaVilla": "Vidéo de présentation d'une villa, réalisée à partir de photos",
     "typeStudio": "Studio",
     "videoAriaStudio": "Vidéo de présentation d'un studio, réalisée à partir de photos"
+  },
+  "custom": {
+    "title": "Une demande arrive. L’outil prépare le devis. Vous validez.",
+    "subtitle": "On construit un logiciel autour de vos règles : vos tarifs, vos cas particuliers, votre façon de chiffrer. L’outil fait le calcul que quelqu’un refait aujourd’hui à la main à chaque dossier.",
+    "cta": "Décrire votre cas",
+    "demo": {
+      "m1": "Bonjour, nous partons ",
+      "c1": "à deux, Marc et moi, du 4 au 12 mai 2027",
+      "m2": " : un circuit en trois étapes. Ma sœur Claire ",
+      "c2": "nous rejoint pour la dernière étape, du 8 au 12 mai",
+      "m3": ", et elle prendra ",
+      "c3": "une chambre seule",
+      "m4": ". Pouvez-vous nous préparer un devis ? Julie",
+      "tableLabel": "Qui paie quoi",
+      "colWho": "Voyageur",
+      "colNights": "Nuits",
+      "colRoom": "Chambre",
+      "r1": {
+        "who": "Julie",
+        "nights": "8 nuits",
+        "dates": "du 4 au 12 mai",
+        "room": "Double, partagée",
+        "source": "« à deux, Marc et moi »"
+      },
+      "r2": {
+        "who": "Marc",
+        "nights": "8 nuits",
+        "dates": "du 4 au 12 mai",
+        "room": "Double, partagée",
+        "source": "« à deux, Marc et moi »"
+      },
+      "r3": {
+        "who": "Claire",
+        "nights": "4 nuits",
+        "dates": "du 8 au 12 mai, dernière étape",
+        "room": "Individuelle",
+        "source": "« une chambre seule »"
+      },
+      "amountsShort": "Les montants viennent de votre grille."
+    },
+    "project": {
+      "eyebrow": "Projet en cours",
+      "title": "Un outil de devis sur mesure, pour une agence de voyage",
+      "text": "L’agence prépare des voyages à la carte : dans une même réservation, chacun ne paie pas la même chose. L’outil lira la demande du voyageur, établira qui paie quoi sur chaque étape du parcours, et laissera les prix à l’agence. L’exemple ci-dessus en montre le principe, avec des données fictives.",
+      "note": "L’outil n’est pas livré et l’agence n’est pas nommée : le projet est en cours. On dit ici où il en est, pas plus.",
+      "e1": {
+        "title": "Démonstration présentée à la direction",
+        "when": "Octobre 2026",
+        "text": "Construite sur des demandes fictives, pour montrer le principe avant tout engagement."
+      },
+      "e2": {
+        "title": "Cadrage",
+        "when": "En cours",
+        "text": "Les règles de prix de l’agence, ses données existantes, les cas qui lui coûtent le plus de temps."
+      },
+      "e3": {
+        "title": "Construction avec l’équipe de l’agence",
+        "when": "Prévue à partir de février 2027",
+        "text": "Sur place, avec ses conseillers et sur ses vrais dossiers."
+      },
+      "e4": {
+        "title": "Mise en service",
+        "when": "À venir",
+        "text": "Aucune date n’est annoncée tant que la construction n’a pas commencé."
+      }
+    },
+    "flow": {
+      "s1Title": "La demande arrive",
+      "s1From": "De : Julie",
+      "s1When": "Reçu ce matin",
+      "s2Title": "L’outil applique vos règles",
+      "rule1If": "Séjour partiel",
+      "rule1Then": "seules les nuits passées comptent",
+      "rule2If": "Chambre seule",
+      "rule2Then": "comptée à part des autres",
+      "rule3If": "Les prix",
+      "rule3Then": "ceux de votre grille, jamais inventés",
+      "s3Title": "Le devis est prêt à valider",
+      "validate": "Valider",
+      "caption": "Exemple fictif. Le même chemin vaut pour un chantier, une formation ou un abonnement.",
+      "replay": "Rejouer la démonstration"
+    },
+    "beforeTitle": "Aujourd’hui, à la main",
+    "afterTitle": "Avec l’outil",
+    "b1": "Le même calcul, refait à chaque dossier",
+    "b2": "Un tableur qu’une seule personne sait lire",
+    "b3": "Des informations recopiées du mail vers le logiciel",
+    "b4": "Un client qui attend pendant que le devis se refait",
+    "a1": "Le calcul est fait, vous le vérifiez",
+    "a2": "Les règles sont dans l’outil, lisibles par toute l’équipe",
+    "a3": "L’outil lit la demande telle qu’elle arrive",
+    "a4": "La réponse est prête à relire dès que la demande est lue"
+  },
+  "trust": {
+    "title": "On démarre, et on vous le dit",
+    "subtitle": "NBHC n’a pas encore de client livré en sur-mesure. Plutôt que de l’habiller, voici ce qui existe aujourd’hui, et ce qui vous protège si vous êtes parmi les premiers.",
+    "factsTitle": "Ce qui existe aujourd’hui",
+    "f1Title": "Un produit en production",
+    "f1Text": "Devizly est ouvert : vous pouvez l’essayer avant même de nous parler.",
+    "f1Link": "Essayer Devizly",
+    "f1Href": "https://devizly.fr",
+    "f2Title": "Un projet sur mesure en cours",
+    "f2Text": "Démonstration présentée, construction prévue à partir de février 2027.",
+    "f2Link": "Voir où il en est",
+    "f2Href": "#projet",
+    "guaranteesTitle": "Ce qui vous protège",
+    "g1Title": "Vous parlez à celui qui construit",
+    "g1Text": "Pas d’intermédiaire entre vous et la personne qui écrit le code.",
+    "g3Title": "Le périmètre et le prix sont écrits",
+    "g3Text": "Avant de commencer : ce qui sera construit, et ce que vous paierez.",
+    "g4Title": "Ce qui est construit vous appartient",
+    "g4Text": "Vous le gardez si la collaboration s’arrête."
   }
 }

@@ -12,7 +12,6 @@ export function organizationSchema() {
     "@id": `${SITE_URL}/#organization`,
     name: SITE_NAME,
     legalName: LEGAL_NAME,
-    alternateName: "NBHC Studio IA",
     url: SITE_URL,
     logo: {
       "@type": "ImageObject",
@@ -22,10 +21,8 @@ export function organizationSchema() {
     },
     image: OG_IMAGE,
     description:
-      "Studio IA français. Conception et opération d'agents IA et de systèmes d'automatisation sur mesure pour TPE, PME et indépendants.",
+      "NBHC conçoit et développe des logiciels, Devizly et Vlogyz, et des outils sur mesure pour les entreprises.",
     foundingDate: "2025",
-    taxID: "102637899",
-    vatID: "FR102637899",
     identifier: [
       { "@type": "PropertyValue", propertyID: "SIREN", value: "102637899" },
     ],
@@ -57,8 +54,8 @@ export function websiteSchema(locale: "fr" | "en") {
     name: SITE_NAME,
     description:
       locale === "fr"
-        ? "Studio IA français — agents IA et automatisation sur mesure."
-        : "French AI studio — custom AI agents and automation.",
+        ? "Logiciels métier et outils sur mesure."
+        : "Business software and custom tools.",
     publisher: { "@id": `${SITE_URL}/#organization` },
     inLanguage: locale === "fr" ? "fr-FR" : "en-US",
   };
@@ -73,9 +70,8 @@ export function professionalServiceSchema() {
     url: SITE_URL,
     image: OG_IMAGE,
     logo: LOGO_URL,
-    priceRange: "€€€",
     description:
-      "Studio IA & automatisation : agents IA sur mesure, SaaS métiers, conformité RGPD (données hébergées en Europe).",
+      "Logiciels métier (Devizly, Vlogyz) et outils sur mesure pour les entreprises.",
     address: { "@type": "PostalAddress", addressCountry: "FR" },
     areaServed: { "@type": "Country", name: "France" },
     email: "contact@nbhc.fr",
@@ -97,39 +93,21 @@ export function breadcrumbSchema(items: BreadcrumbItem[]) {
   };
 }
 
-type ServiceOffer = {
-  name: string;
-  price: string;
-  priceCurrency?: string;
-  description: string;
-  url: string;
-};
-
-export function serviceSchema(locale: "fr" | "en", offers: ServiceOffer[]) {
+/* Pas de prix sur le site pour l'instant, donc aucune offre dans le balisage. */
+export function serviceSchema(locale: "fr" | "en") {
   const isFr = locale === "fr";
   return {
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": `${SITE_URL}/${locale}/agentic-ai#service`,
-    serviceType: "Agentic AI as a Service",
-    name: isFr
-      ? "Agentic AI as a Service — agents IA sur mesure"
-      : "Agentic AI as a Service — custom AI agents",
+    serviceType: isFr ? "Outils sur mesure" : "Custom tools",
+    name: isFr ? "Outils sur mesure — NBHC" : "Custom tools — NBHC",
     description: isFr
-      ? "Conception, déploiement et opération d'équipes d'agents IA pour automatiser vos flux métier : comptabilité, devis, contenu, support client."
-      : "Design, deployment and operation of AI agent teams to automate your business workflows: accounting, quoting, content, customer support.",
+      ? "Un logiciel construit autour des règles d'une entreprise : ses tarifs, ses cas particuliers, sa façon de chiffrer."
+      : "Software built around a company's rules: its prices, its special cases, its way of quoting.",
     provider: { "@id": `${SITE_URL}/#organization` },
     areaServed: { "@type": "Country", name: "France" },
-    url: `${SITE_URL}/${locale}/agentic-ai`,
-    offers: offers.map((o) => ({
-      "@type": "Offer",
-      name: o.name,
-      price: o.price,
-      priceCurrency: o.priceCurrency ?? "EUR",
-      description: o.description,
-      url: o.url,
-      availability: "https://schema.org/InStock",
-    })),
+    url: `${SITE_URL}/${locale}#sur-mesure`,
   };
 }
 
