@@ -48,7 +48,7 @@ const contentFr: SectorContent = {
         "Un client qui contacte par mail, puis WhatsApp, puis SMS, puis rappelle pour ajouter un détail : sans un point central, on finit par perdre le fil de qui a dit quoi.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on peut construire pour vous",
+  automationsTitle: "Ce qu'on peut construire pour vous",
   automationsIntro:
     "On choisira avec vous 2 à 3 automatisations selon votre activité et vos outils actuels, jamais un système complexe qui vous ferait perdre plus de temps qu'il n'en ferait gagner.",
   automations: [
@@ -79,7 +79,7 @@ const contentFr: SectorContent = {
   ],
   geoTitle: "Une offre nationale",
   geoText:
-    "L'offre bâtiment s'adresse aux artisans et TPE du bâtiment partout en France : plomberie, électricité, peinture, menuiserie, maçonnerie et métiers connexes. Le diagnostic de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps, quel que soit votre secteur géographique.",
+    "L'offre bâtiment s'adresse aux artisans et TPE du bâtiment partout en France : plomberie, électricité, peinture, menuiserie, maçonnerie et métiers connexes. Le premier échange de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps, quel que soit votre secteur géographique.",
   faqTitle: "Questions fréquentes",
   faq: [
     {
@@ -100,8 +100,8 @@ const contentFr: SectorContent = {
   ],
   ctaText:
     "30 minutes pour identifier ce qui vous prend le plus de temps entre les devis, les relances et la facturation, et voir si une automatisation vaut le coup pour vous.",
-  ctaButton: "Réserver mon diagnostic gratuit",
-  diagnosticNote: "30 minutes, gratuit, sans engagement.",
+  ctaButton: "Réserver 30 minutes",
+  diagnosticNote: "30 minutes en visio, gratuit.",
   relatedSectorsTitle: "Les autres métiers",
   relatedSectors: [
     { label: "Salles de sport & instituts bien-être", href: "/fr/automatisation-salle-de-sport" },
@@ -145,7 +145,7 @@ const contentEn: SectorContent = {
         "A client who contacts you by email, then WhatsApp, then text, then calls to add a detail: without a central point, you end up losing track of who said what.",
     },
   ],
-  automationsTitle: "The automations we can build for you",
+  automationsTitle: "What we can build for you",
   automationsIntro:
     "We will pick 2-3 automations with you, based on your trade and current tools, never a complex system that would cost you more time than it would save.",
   automations: [
@@ -176,7 +176,7 @@ const contentEn: SectorContent = {
   ],
   geoTitle: "A nationwide offer",
   geoText:
-    "The construction offer is open to tradespeople and construction SMEs anywhere in France: plumbing, electrical, painting, carpentry, masonry and related trades. The 30-minute diagnostic identifies the specific tasks costing you the most time, whatever your region.",
+    "The construction offer is open to tradespeople and construction SMEs anywhere in France: plumbing, electrical, painting, carpentry, masonry and related trades. The first 30-minute call identifies the specific tasks costing you the most time, whatever your region.",
   faqTitle: "Frequently asked questions",
   faq: [
     {
@@ -197,8 +197,8 @@ const contentEn: SectorContent = {
   ],
   ctaText:
     "30 minutes to identify what's taking up the most of your time between quotes, follow-ups and invoicing, and see whether automation is worth it for you.",
-  ctaButton: "Book my free diagnostic",
-  diagnosticNote: "30 minutes, free, no commitment.",
+  ctaButton: "Book 30 minutes",
+  diagnosticNote: "30 minutes by video call, free.",
   relatedSectorsTitle: "Other trades",
   relatedSectors: [
     { label: "Gyms & wellness centers", href: "/en/automatisation-salle-de-sport" },

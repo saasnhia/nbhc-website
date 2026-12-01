@@ -46,7 +46,7 @@ const contentFr: SectorContent = {
         "Sans suivi dédié, un avis négatif reste sans réponse plusieurs jours, et un avis positif aussi.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on peut construire pour vous",
+  automationsTitle: "Ce qu'on peut construire pour vous",
   automationsIntro:
     "On choisira avec vous 3 à 5 automatisations selon votre profil (un seul point de vente ou plusieurs, avec ou sans service de réservation en ligne), progressivement.",
   automations: [
@@ -83,7 +83,7 @@ const contentFr: SectorContent = {
   ],
   geoTitle: "Partout en France",
   geoText:
-    "L'offre s'adresse à tout restaurant indépendant en France, quel que soit son format (bistrot, restaurant gastronomique, brasserie, restauration rapide avec service à table). Le diagnostic de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps, quel que soit votre secteur géographique.",
+    "L'offre s'adresse à tout restaurant indépendant en France, quel que soit son format (bistrot, restaurant gastronomique, brasserie, restauration rapide avec service à table). Le premier échange de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps, quel que soit votre secteur géographique.",
   faqTitle: "Questions fréquentes",
   faq: [
     {
@@ -104,8 +104,8 @@ const contentFr: SectorContent = {
   ],
   ctaText:
     "30 minutes pour identifier ce qui vous prend le plus de temps entre les appels ratés, les no-show et la relation client, et voir ce qu'une automatisation vous retirerait pendant le service.",
-  ctaButton: "Réserver mon diagnostic gratuit",
-  diagnosticNote: "30 minutes, gratuit, sans engagement.",
+  ctaButton: "Réserver 30 minutes",
+  diagnosticNote: "30 minutes en visio, gratuit.",
   relatedSectorsTitle: "Les autres métiers",
   relatedSectors: [
     { label: "Salons de coiffure", href: "/fr/automatisation-salon-de-coiffure" },
@@ -143,7 +143,7 @@ const contentEn: SectorContent = {
       description: "Without dedicated follow-up, a negative review goes unanswered for days, and so does a positive one.",
     },
   ],
-  automationsTitle: "The automations we can build for you",
+  automationsTitle: "What we can build for you",
   automationsIntro:
     "We will pick 3-5 automations with you, based on your profile (a single location or several, with or without an online booking tool), step by step.",
   automations: [
@@ -180,7 +180,7 @@ const contentEn: SectorContent = {
   ],
   geoTitle: "Anywhere in France",
   geoText:
-    "The offer is open to any independent restaurant in France, whatever its format (bistro, fine dining, brasserie, table-service fast-casual). The 30-minute diagnostic identifies the specific tasks costing you the most time, whatever your region.",
+    "The offer is open to any independent restaurant in France, whatever its format (bistro, fine dining, brasserie, table-service fast-casual). The first 30-minute call identifies the specific tasks costing you the most time, whatever your region.",
   faqTitle: "Frequently asked questions",
   faq: [
     {
@@ -200,8 +200,8 @@ const contentEn: SectorContent = {
   ],
   ctaText:
     "30 minutes to identify what's taking up the most of your time between missed calls, no-shows and customer relations, and see what automation would take off your plate during service.",
-  ctaButton: "Book my free diagnostic",
-  diagnosticNote: "30 minutes, free, no commitment.",
+  ctaButton: "Book 30 minutes",
+  diagnosticNote: "30 minutes by video call, free.",
   relatedSectorsTitle: "Other trades",
   relatedSectors: [
     { label: "Hair salons", href: "/en/automatisation-salon-de-coiffure" },

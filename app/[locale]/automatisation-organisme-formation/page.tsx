@@ -45,7 +45,7 @@ const contentFr: SectorContent = {
         "Un envoi individuel avec des mentions précises est requis pour chaque participant : la simple confirmation d'inscription ne suffit pas légalement.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on peut construire pour vous",
+  automationsTitle: "Ce qu'on peut construire pour vous",
   automationsIntro:
     "On choisira avec vous 3 à 4 automatisations selon votre volume et votre profil (indépendant, organisme généraliste, CFA), jamais un système qui demanderait plus de gestion qu'il n'en économiserait.",
   automations: [
@@ -76,7 +76,7 @@ const contentFr: SectorContent = {
   ],
   geoTitle: "Une offre nationale, adaptée à votre profil",
   geoText:
-    "L'offre s'adresse aux organismes de formation partout en France, quel que soit le profil : formateur indépendant, organisme généraliste ou centre de formation d'apprentis (CFA). On se connecte à l'outil métier que vous utilisez déjà (Digiforma, Dendreo, Ypareo ou autre) plutôt que d'en proposer un nouveau : l'automatisation complète votre organisation actuelle, elle ne la remplace pas. Le diagnostic de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps.",
+    "L'offre s'adresse aux organismes de formation partout en France, quel que soit le profil : formateur indépendant, organisme généraliste ou centre de formation d'apprentis (CFA). On se connecte à l'outil métier que vous utilisez déjà (Digiforma, Dendreo, Ypareo ou autre) plutôt que d'en proposer un nouveau : l'automatisation complète votre organisation actuelle, elle ne la remplace pas. Le premier échange de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps.",
   faqTitle: "Questions fréquentes",
   faq: [
     {
@@ -97,8 +97,8 @@ const contentFr: SectorContent = {
   ],
   ctaText:
     "30 minutes pour identifier ce qui vous prend le plus de temps entre l'administratif OPCO, l'émargement et la préparation d'audit, et décider si une automatisation se justifie pour vous.",
-  ctaButton: "Réserver mon diagnostic gratuit",
-  diagnosticNote: "30 minutes, gratuit, sans engagement.",
+  ctaButton: "Réserver 30 minutes",
+  diagnosticNote: "30 minutes en visio, gratuit.",
   relatedSectorsTitle: "Les autres métiers",
   relatedSectors: [
     { label: "Salles de sport & instituts bien-être", href: "/fr/automatisation-salle-de-sport" },
@@ -138,7 +138,7 @@ const contentEn: SectorContent = {
         "An individual notice with precise mandatory mentions is required for every participant: a simple enrollment confirmation isn't legally enough.",
     },
   ],
-  automationsTitle: "The automations we can build for you",
+  automationsTitle: "What we can build for you",
   automationsIntro:
     "We will pick 3-4 automations with you, based on your volume and profile (independent, general organization, CFA), never a system that would demand more management than it saves.",
   automations: [
@@ -169,7 +169,7 @@ const contentEn: SectorContent = {
   ],
   geoTitle: "A nationwide offer, adapted to your profile",
   geoText:
-    "This offer is open to training organizations anywhere in France, whatever the profile: independent trainer, general training organization or apprenticeship center (CFA). We connect to the tool you already use (Digiforma, Dendreo, Ypareo or other) rather than proposing a new one: automation completes your current setup, it doesn't replace it. The 30-minute diagnostic identifies the specific tasks costing you the most time.",
+    "This offer is open to training organizations anywhere in France, whatever the profile: independent trainer, general training organization or apprenticeship center (CFA). We connect to the tool you already use (Digiforma, Dendreo, Ypareo or other) rather than proposing a new one: automation completes your current setup, it doesn't replace it. The first 30-minute call identifies the specific tasks costing you the most time.",
   faqTitle: "Frequently asked questions",
   faq: [
     {
@@ -190,8 +190,8 @@ const contentEn: SectorContent = {
   ],
   ctaText:
     "30 minutes to identify what's taking up the most of your time between OPCO admin, attendance tracking and audit prep, and decide whether automation makes sense for you.",
-  ctaButton: "Book my free diagnostic",
-  diagnosticNote: "30 minutes, free, no commitment.",
+  ctaButton: "Book 30 minutes",
+  diagnosticNote: "30 minutes by video call, free.",
   relatedSectorsTitle: "Other trades",
   relatedSectors: [
     { label: "Gyms & wellness centers", href: "/en/automatisation-salle-de-sport" },

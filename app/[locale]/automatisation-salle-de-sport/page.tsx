@@ -51,7 +51,7 @@ const contentFr: SectorContent = {
         "Sans relance au bon moment, ni trop tôt, ni trop tard, un client en fin de forfait a toutes les chances de ne pas revenir de lui-même.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on peut construire pour vous",
+  automationsTitle: "Ce qu'on peut construire pour vous",
   automationsIntro:
     "On ne construira jamais l'ensemble des automatisations en même temps. On choisira avec vous 2 à 3 automatisations selon vos signaux réels (volume de cours, taille d'équipe, type d'activité), et on les construira avec vous.",
   automations: [
@@ -104,13 +104,13 @@ const contentFr: SectorContent = {
     {
       question: "On est une petite structure, est-ce que c'est fait pour nous ?",
       answer:
-        "Oui. On commence par une seule automatisation, pour la tester sans engager un gros budget. Le diagnostic de 30 minutes permet de voir concrètement ce qui vaut le coup pour votre taille de structure.",
+        "Oui. On commence par une seule automatisation, pour la tester sans engager un gros budget. Le premier échange de 30 minutes permet de voir concrètement ce qui vaut le coup pour votre taille de structure.",
     },
   ],
   ctaText:
     "30 minutes suffisent pour identifier où vous perdez du temps et de l'argent sur des tâches répétitives, et voir par où commencer, s'il y a lieu.",
-  ctaButton: "Réserver mon diagnostic gratuit",
-  diagnosticNote: "30 minutes, gratuit, sans engagement.",
+  ctaButton: "Réserver 30 minutes",
+  diagnosticNote: "30 minutes en visio, gratuit.",
   relatedSectorsTitle: "Les autres métiers",
   relatedSectors: [
     { label: "Associations sportives (loi 1901)", href: "/fr/automatisation-association-sportive" },
@@ -150,7 +150,7 @@ const contentEn: SectorContent = {
         "Without a well-timed follow-up, not too early, not too late, a client finishing a package has every chance of not coming back on their own.",
     },
   ],
-  automationsTitle: "The automations we can build for you",
+  automationsTitle: "What we can build for you",
   automationsIntro:
     "We will never build every automation at once. We will pick 2-3 automations with you, based on your real signals (class volume, team size, activity type), and build them with you.",
   automations: [
@@ -203,13 +203,13 @@ const contentEn: SectorContent = {
     {
       question: "We're a small structure, is this for us?",
       answer:
-        "Yes. We start with a single automation, so you can test it without committing a large budget. The 30-minute diagnostic shows concretely what's worth it for your size of structure.",
+        "Yes. We start with a single automation, so you can test it without committing a large budget. The first 30-minute call shows concretely what's worth it for your size of structure.",
     },
   ],
   ctaText:
     "30 minutes is enough to identify where you're losing time and money on repetitive tasks, and see where to start, if anywhere.",
-  ctaButton: "Book my free diagnostic",
-  diagnosticNote: "30 minutes, free, no commitment.",
+  ctaButton: "Book 30 minutes",
+  diagnosticNote: "30 minutes by video call, free.",
   relatedSectorsTitle: "Other trades",
   relatedSectors: [
     { label: "Sports associations (non-profit)", href: "/en/automatisation-association-sportive" },

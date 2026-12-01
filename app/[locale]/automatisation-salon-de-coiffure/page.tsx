@@ -44,7 +44,7 @@ const contentFr: SectorContent = {
       description: "Sans rappel automatique, un rendez-vous auquel la cliente ne vient pas immobilise un créneau qui aurait pu être repris.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on peut construire pour vous",
+  automationsTitle: "Ce qu'on peut construire pour vous",
   automationsIntro:
     "On choisira avec vous 3 à 5 automatisations selon votre profil (salon indépendant ou plusieurs coiffeuses, avec ou sans logiciel de prise de rendez-vous), une à la fois.",
   automations: [
@@ -81,7 +81,7 @@ const contentFr: SectorContent = {
   ],
   geoTitle: "Partout en France",
   geoText:
-    "L'offre s'adresse à tout salon de coiffure indépendant en France, quel que soit son format (salon seul, plusieurs coiffeuses, spécialisé coloration ou coupe). Le diagnostic de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps, quel que soit votre secteur géographique.",
+    "L'offre s'adresse à tout salon de coiffure indépendant en France, quel que soit son format (salon seul, plusieurs coiffeuses, spécialisé coloration ou coupe). Le premier échange de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps, quel que soit votre secteur géographique.",
   faqTitle: "Questions fréquentes",
   faq: [
     {
@@ -101,8 +101,8 @@ const contentFr: SectorContent = {
   ],
   ctaText:
     "30 minutes pour identifier ce qui vous prend le plus de temps entre les appels ratés, les relances et le suivi clientèle, et voir si une automatisation vous rendrait du temps entre deux clientes.",
-  ctaButton: "Réserver mon diagnostic gratuit",
-  diagnosticNote: "30 minutes, gratuit, sans engagement.",
+  ctaButton: "Réserver 30 minutes",
+  diagnosticNote: "30 minutes en visio, gratuit.",
   relatedSectorsTitle: "Les autres métiers",
   relatedSectors: [
     { label: "Restaurants", href: "/fr/automatisation-restaurant" },
@@ -139,7 +139,7 @@ const contentEn: SectorContent = {
       description: "Without an automatic reminder, an appointment the client doesn't show up for blocks a slot that could have been rebooked.",
     },
   ],
-  automationsTitle: "The automations we can build for you",
+  automationsTitle: "What we can build for you",
   automationsIntro:
     "We will pick 3-5 automations with you, based on your profile (independent salon or several hairdressers, with or without booking software), one at a time.",
   automations: [
@@ -176,7 +176,7 @@ const contentEn: SectorContent = {
   ],
   geoTitle: "Anywhere in France",
   geoText:
-    "The offer is open to any independent hair salon in France, whatever its format (solo salon, several hairdressers, color or cut specialist). The 30-minute diagnostic identifies the specific tasks costing you the most time, whatever your region.",
+    "The offer is open to any independent hair salon in France, whatever its format (solo salon, several hairdressers, color or cut specialist). The first 30-minute call identifies the specific tasks costing you the most time, whatever your region.",
   faqTitle: "Frequently asked questions",
   faq: [
     {
@@ -196,8 +196,8 @@ const contentEn: SectorContent = {
   ],
   ctaText:
     "30 minutes to identify what's taking up the most of your time between missed calls, follow-ups and client tracking, and see whether automation would give you back time between two clients.",
-  ctaButton: "Book my free diagnostic",
-  diagnosticNote: "30 minutes, free, no commitment.",
+  ctaButton: "Book 30 minutes",
+  diagnosticNote: "30 minutes by video call, free.",
   relatedSectorsTitle: "Other trades",
   relatedSectors: [
     { label: "Restaurants", href: "/en/automatisation-restaurant" },

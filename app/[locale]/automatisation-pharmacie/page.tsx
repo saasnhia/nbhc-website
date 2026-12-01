@@ -33,7 +33,7 @@ const contentFr: SectorContent = {
         "Registre de température, traçabilité, rondes qualité : une charge de compilation documentaire récurrente, comparable à la préparation d'un audit Qualiopi pour un organisme de formation.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on peut construire pour vous",
+  automationsTitle: "Ce qu'on peut construire pour vous",
   automationsIntro:
     "On choisira avec vous les automatisations utiles selon votre profil (titulaire seul, plusieurs pharmaciens, groupement), pas toutes à la fois.",
   automations: [
@@ -63,8 +63,8 @@ const contentFr: SectorContent = {
   ],
   ctaText:
     "30 minutes pour identifier ce qui vous prend le plus de temps entre les ruptures et la préparation qualité, et voir si une automatisation se justifie pour votre officine.",
-  ctaButton: "Réserver mon diagnostic gratuit",
-  diagnosticNote: "30 minutes, gratuit, sans engagement.",
+  ctaButton: "Réserver 30 minutes",
+  diagnosticNote: "30 minutes en visio, gratuit.",
   relatedSectorsTitle: "Les autres métiers",
   relatedSectors: [
     { label: "Organismes de formation", href: "/fr/automatisation-organisme-formation" },
@@ -94,7 +94,7 @@ const contentEn: SectorContent = {
         "Temperature logs, traceability, quality rounds: a recurring documentation burden, comparable to preparing a Qualiopi audit for a training organization.",
     },
   ],
-  automationsTitle: "The automations we can build for you",
+  automationsTitle: "What we can build for you",
   automationsIntro:
     "We will pick the useful automations with you, based on your profile (single pharmacist, several pharmacists, group), not all at the same time.",
   automations: [
@@ -124,8 +124,8 @@ const contentEn: SectorContent = {
   ],
   ctaText:
     "30 minutes to identify what's taking up the most of your time between shortages and quality preparation, and see whether automation makes sense for your pharmacy.",
-  ctaButton: "Book my free diagnostic",
-  diagnosticNote: "30 minutes, free, no commitment.",
+  ctaButton: "Book 30 minutes",
+  diagnosticNote: "30 minutes by video call, free.",
   relatedSectorsTitle: "Other trades",
   relatedSectors: [
     { label: "Training organizations", href: "/en/automatisation-organisme-formation" },

@@ -43,7 +43,7 @@ const contentFr: SectorContent = {
       description: "Sans outil dédié, les relances aux créateurs de contenu et les commandes des revendeurs s'accumulent en parallèle du e-commerce, au fil de l'eau.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on peut construire pour vous",
+  automationsTitle: "Ce qu'on peut construire pour vous",
   automationsIntro:
     "On choisira avec vous 3 à 5 automatisations selon votre profil (marque mono-canal ou multi-canal, avec ou sans réseau de revendeurs), une à une plutôt que toutes ensemble. Cette page est générique : elle ne repose sur aucune référence client nominative.",
   automations: [
@@ -80,7 +80,7 @@ const contentFr: SectorContent = {
   ],
   geoTitle: "Partout en France",
   geoText:
-    "L'offre s'adresse à toute marque de cosmétique ou de parfumerie en France, quel que soit son canal de distribution (boutiques en propre, e-shop, réseau de revendeurs, ou une combinaison des trois). Le diagnostic de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps.",
+    "L'offre s'adresse à toute marque de cosmétique ou de parfumerie en France, quel que soit son canal de distribution (boutiques en propre, e-shop, réseau de revendeurs, ou une combinaison des trois). Le premier échange de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps.",
   faqTitle: "Questions fréquentes",
   faq: [
     {
@@ -100,8 +100,8 @@ const contentFr: SectorContent = {
   ],
   ctaText:
     "30 minutes pour identifier ce qui vous prend le plus de temps entre la conformité réglementaire, la synchronisation du stock et le suivi des revendeurs, et voir ce qu'une automatisation changerait pour votre marque.",
-  ctaButton: "Réserver mon diagnostic gratuit",
-  diagnosticNote: "30 minutes, gratuit, sans engagement.",
+  ctaButton: "Réserver 30 minutes",
+  diagnosticNote: "30 minutes en visio, gratuit.",
   relatedSectorsTitle: "Les autres métiers",
   relatedSectors: [
     { label: "Salons de coiffure", href: "/fr/automatisation-salon-de-coiffure" },
@@ -137,7 +137,7 @@ const contentEn: SectorContent = {
       description: "Without a dedicated tool, follow-ups with content creators and reseller orders pile up alongside e-commerce, handled as they come.",
     },
   ],
-  automationsTitle: "The automations we can build for you",
+  automationsTitle: "What we can build for you",
   automationsIntro:
     "We will pick 3-5 automations with you, based on your profile (single-channel or multi-channel brand, with or without a reseller network), one at a time rather than all together. This page is generic: it relies on no named client reference.",
   automations: [
@@ -174,7 +174,7 @@ const contentEn: SectorContent = {
   ],
   geoTitle: "Anywhere in France",
   geoText:
-    "The offer is open to any cosmetics or fragrance brand in France, whatever its distribution channel (own stores, e-shop, reseller network, or a mix of the three). The 30-minute diagnostic identifies the specific tasks costing you the most time.",
+    "The offer is open to any cosmetics or fragrance brand in France, whatever its distribution channel (own stores, e-shop, reseller network, or a mix of the three). The first 30-minute call identifies the specific tasks costing you the most time.",
   faqTitle: "Frequently asked questions",
   faq: [
     {
@@ -193,8 +193,8 @@ const contentEn: SectorContent = {
   ],
   ctaText:
     "30 minutes to identify what's taking up the most of your time between regulatory compliance, stock sync and reseller tracking, and see what automation would change for your brand.",
-  ctaButton: "Book my free diagnostic",
-  diagnosticNote: "30 minutes, free, no commitment.",
+  ctaButton: "Book 30 minutes",
+  diagnosticNote: "30 minutes by video call, free.",
   relatedSectorsTitle: "Other trades",
   relatedSectors: [
     { label: "Hair salons", href: "/en/automatisation-salon-de-coiffure" },

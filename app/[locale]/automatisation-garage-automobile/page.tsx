@@ -42,7 +42,7 @@ const contentFr: SectorContent = {
         "Sans rappel systématique basé sur le kilométrage ou la date de la dernière intervention, une partie de la base client ne revient pas au bon moment.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on peut construire pour vous",
+  automationsTitle: "Ce qu'on peut construire pour vous",
   automationsIntro:
     "On choisira avec vous 2 à 3 automatisations selon votre volume d'appels, votre activité (mécanique, carrosserie, ou les deux) et vos outils déjà en place, jamais l'ensemble d'un coup.",
   automations: [
@@ -95,13 +95,13 @@ const contentFr: SectorContent = {
     {
       question: "Je suis seul dans mon garage, j'ai vraiment le temps de gérer ça en plus ?",
       answer:
-        "C'est l'inverse : une fois configurée, l'automatisation fera le travail répétitif. Vous validerez simplement les rendez-vous proposés et les cas particuliers. Le diagnostic de 30 minutes sert justement à évaluer ce qui est réaliste pour votre rythme.",
+        "C'est l'inverse : une fois configurée, l'automatisation fera le travail répétitif. Vous validerez simplement les rendez-vous proposés et les cas particuliers. Le premier échange de 30 minutes sert justement à évaluer ce qui est réaliste pour votre rythme.",
     },
   ],
   ctaText:
     "30 minutes pour évaluer combien d'appels, de devis ou de rappels d'entretien vous laissez filer aujourd'hui, et si une automatisation ciblée vaut le coup pour votre garage.",
-  ctaButton: "Réserver mon diagnostic gratuit",
-  diagnosticNote: "30 minutes, gratuit, sans engagement.",
+  ctaButton: "Réserver 30 minutes",
+  diagnosticNote: "30 minutes en visio, gratuit.",
   relatedSectorsTitle: "Les autres métiers",
   relatedSectors: [
     { label: "Salles de sport & instituts bien-être", href: "/fr/automatisation-salle-de-sport" },
@@ -136,7 +136,7 @@ const contentEn: SectorContent = {
         "Without a systematic reminder based on mileage or last service date, part of the customer base doesn't come back at the right time.",
     },
   ],
-  automationsTitle: "The automations we can build for you",
+  automationsTitle: "What we can build for you",
   automationsIntro:
     "We will pick 2-3 automations with you, based on your call volume, your activity (mechanical, body work, or both) and the tools you already use, never all at once.",
   automations: [
@@ -189,13 +189,13 @@ const contentEn: SectorContent = {
     {
       question: "I run my garage alone, do I really have time to manage this too?",
       answer:
-        "It's the opposite: once configured, the automation will do the repetitive work. You will simply approve proposed appointments and edge cases. The 30-minute diagnostic is exactly there to assess what's realistic for your pace.",
+        "It's the opposite: once configured, the automation will do the repetitive work. You will simply approve proposed appointments and edge cases. The first 30-minute call is exactly there to assess what's realistic for your pace.",
     },
   ],
   ctaText:
     "30 minutes to assess how many calls, quotes or service reminders you're currently letting slip, and whether a targeted automation is worth it for your garage.",
-  ctaButton: "Book my free diagnostic",
-  diagnosticNote: "30 minutes, free, no commitment.",
+  ctaButton: "Book 30 minutes",
+  diagnosticNote: "30 minutes by video call, free.",
   relatedSectorsTitle: "Other trades",
   relatedSectors: [
     { label: "Gyms & wellness centers", href: "/en/automatisation-salle-de-sport" },

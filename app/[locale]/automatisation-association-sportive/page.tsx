@@ -43,7 +43,7 @@ const contentFr: SectorContent = {
         "Les dirigeants d'association gèrent le club sur leur temps libre, en plus de leur activité professionnelle : le temps passé sur l'administratif est du temps qui ne va pas à l'encadrement sportif.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on peut construire pour vous",
+  automationsTitle: "Ce qu'on peut construire pour vous",
   automationsIntro:
     "Pensées pour un bureau bénévole, pas pour le service du personnel d'une entreprise : simples à valider, sans jargon technique à apprendre.",
   automations: [
@@ -74,7 +74,7 @@ const contentFr: SectorContent = {
     {
       question: "On est un petit club, on n'a clairement pas de budget pour ça.",
       answer:
-        "Le diagnostic de 30 minutes est gratuit : on regarde ensemble ce qui est réaliste pour votre budget avant de s'engager sur quoi que ce soit. Et si un tableur bien tenu suffit, on vous le dit.",
+        "Le premier échange de 30 minutes est gratuit : on regarde ensemble ce qui est réaliste pour votre budget avant de s'engager sur quoi que ce soit. Et si un tableur bien tenu suffit, on vous le dit.",
     },
     {
       question: "Notre trésorier n'est pas du tout technique, il va s'y retrouver ?",
@@ -89,8 +89,8 @@ const contentFr: SectorContent = {
   ],
   ctaText:
     "30 minutes pour voir ce qu'on peut automatiser dans la gestion de votre club, et ce qui est réaliste pour votre budget.",
-  ctaButton: "Réserver mon diagnostic gratuit",
-  diagnosticNote: "30 minutes, gratuit, sans engagement.",
+  ctaButton: "Réserver 30 minutes",
+  diagnosticNote: "30 minutes en visio, gratuit.",
   relatedSectorsTitle: "Les autres métiers",
   relatedSectors: [
     { label: "Salles de sport & instituts bien-être", href: "/fr/automatisation-salle-de-sport" },
@@ -130,7 +130,7 @@ const contentEn: SectorContent = {
         "Association leaders run the club on their free time, on top of their day job: time spent on admin work is time not spent coaching.",
     },
   ],
-  automationsTitle: "The automations we can build for you",
+  automationsTitle: "What we can build for you",
   automationsIntro:
     "Designed for a volunteer board, not a corporate HR department: simple to validate, no technical jargon to learn.",
   automations: [
@@ -161,7 +161,7 @@ const contentEn: SectorContent = {
     {
       question: "We're a small club, we clearly don't have the budget for this.",
       answer:
-        "The 30-minute diagnostic is free: we look together at what's realistic for your budget before committing to anything. And if a well-kept spreadsheet is enough, we tell you.",
+        "The first 30-minute call is free: we look together at what's realistic for your budget before committing to anything. And if a well-kept spreadsheet is enough, we tell you.",
     },
     {
       question: "Our treasurer isn't technical at all, will they manage?",
@@ -176,8 +176,8 @@ const contentEn: SectorContent = {
   ],
   ctaText:
     "30 minutes to see what can be automated in your club's management, and what is realistic for your budget.",
-  ctaButton: "Book my free diagnostic",
-  diagnosticNote: "30 minutes, free, no commitment.",
+  ctaButton: "Book 30 minutes",
+  diagnosticNote: "30 minutes by video call, free.",
   relatedSectorsTitle: "Other trades",
   relatedSectors: [
     { label: "Gyms & wellness centers", href: "/en/automatisation-salle-de-sport" },

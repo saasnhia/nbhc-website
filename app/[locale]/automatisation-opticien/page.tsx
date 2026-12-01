@@ -34,7 +34,7 @@ const contentFr: SectorContent = {
         "Sans synchronisation continue, une monture vendue en boutique A reste affichée disponible en boutique B : le client se déplace pour rien, ou le réassort part trop tard.",
     },
   ],
-  automationsTitle: "Les automatisations qu'on peut construire pour vous",
+  automationsTitle: "Ce qu'on peut construire pour vous",
   automationsIntro:
     "On choisira avec vous les automatisations utiles selon votre profil (boutique indépendante ou réseau multi-sites), en commençant par une seule.",
   automations: [
@@ -53,7 +53,7 @@ const contentFr: SectorContent = {
   ],
   geoTitle: "Une offre nationale, pensée pour les réseaux multi-boutiques",
   geoText:
-    "L'offre s'adresse à tout magasin d'optique en France, qu'il soit indépendant ou intégré à un réseau de plusieurs boutiques : la synchronisation de stock prend tout son sens à partir de 2 points de vente. Le diagnostic de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps.",
+    "L'offre s'adresse à tout magasin d'optique en France, qu'il soit indépendant ou intégré à un réseau de plusieurs boutiques : la synchronisation de stock prend tout son sens à partir de 2 points de vente. Le premier échange de 30 minutes permet d'identifier les tâches précises qui vous coûtent le plus de temps.",
   faqTitle: "Questions fréquentes",
   faq: [
     {
@@ -74,8 +74,8 @@ const contentFr: SectorContent = {
   ],
   ctaText:
     "30 minutes pour identifier ce qui vous prend le plus de temps entre le suivi des commandes et le stock multi-boutiques, et savoir si une automatisation vous ferait gagner du temps.",
-  ctaButton: "Réserver mon diagnostic gratuit",
-  diagnosticNote: "30 minutes, gratuit, sans engagement.",
+  ctaButton: "Réserver 30 minutes",
+  diagnosticNote: "30 minutes en visio, gratuit.",
   relatedSectorsTitle: "Les autres métiers",
   relatedSectors: [
     { label: "Marques de cosmétique & parfumerie", href: "/fr/automatisation-marque-cosmetique" },
@@ -105,7 +105,7 @@ const contentEn: SectorContent = {
         "Without continuous sync, a frame sold in store A still shows available in store B: the client travels for nothing, or restocking happens too late.",
     },
   ],
-  automationsTitle: "The automations we can build for you",
+  automationsTitle: "What we can build for you",
   automationsIntro:
     "We will pick the useful automations with you, based on your profile (independent store or multi-site network), starting with just one.",
   automations: [
@@ -124,7 +124,7 @@ const contentEn: SectorContent = {
   ],
   geoTitle: "A national offer, built for multi-store networks",
   geoText:
-    "The offer is open to any optical store in France, independent or part of a multi-store network: stock sync matters most from 2 locations on. The 30-minute diagnostic identifies the specific tasks costing you the most time.",
+    "The offer is open to any optical store in France, independent or part of a multi-store network: stock sync matters most from 2 locations on. The first 30-minute call identifies the specific tasks costing you the most time.",
   faqTitle: "Frequently asked questions",
   faq: [
     {
@@ -145,8 +145,8 @@ const contentEn: SectorContent = {
   ],
   ctaText:
     "30 minutes to identify what's taking up the most of your time between order tracking and multi-store stock, and find out whether automation would save you time.",
-  ctaButton: "Book my free diagnostic",
-  diagnosticNote: "30 minutes, free, no commitment.",
+  ctaButton: "Book 30 minutes",
+  diagnosticNote: "30 minutes by video call, free.",
   relatedSectorsTitle: "Other trades",
   relatedSectors: [
     { label: "Cosmetics & fragrance brands", href: "/en/automatisation-marque-cosmetique" },
