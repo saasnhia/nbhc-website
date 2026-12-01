@@ -196,8 +196,8 @@ export default function ChatMockup({
           style={{
             fontSize: 12,
             fontWeight: 600,
-            color: "#0a0a0b",
-            background: "var(--gold)",
+            color: "#fff",
+            background: "var(--encre)",
             padding: "7px 14px",
             borderRadius: 6,
           }}

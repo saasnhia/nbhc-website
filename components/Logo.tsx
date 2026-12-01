@@ -1,25 +1,14 @@
-'use client'
-interface LogoProps { variant?: 'nav' | 'footer' }
-export default function Logo({ variant = 'nav' }: LogoProps) {
+/* Le logo NBHC, inchangé : le carré or et le mot « NBHC » en Syne 800.
+   Le mot est vectorisé (chemins tirés de Syne, licence SIL OFL 1.1, graisse 800,
+   même taille et même position que l'ancien <text>) : le site n'a plus besoin
+   de charger Syne pour l'afficher, et le logo ne dépend plus d'une police. */
+interface LogoProps { variant?: "nav" | "footer"; couleur?: string }
+export default function Logo({ variant = "nav", couleur = "var(--encre)" }: LogoProps) {
+  const h = variant === "nav" ? 28 : 24;
   return (
-    <svg
-      width={variant === 'nav' ? 110 : 94}
-      height={variant === 'nav' ? 28 : 24}
-      viewBox="-2 0 110 28"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      overflow="visible"
-    >
-      <rect x="0" y="10" width="8" height="8"
-        rx="2" fill="#C4973A" />
-      <text
-        x="15"
-        y="23"
-        fontFamily="Syne, sans-serif"
-        fontWeight="800"
-        fontSize="20"
-        fill="#F0EDE6"
-      >NBHC</text>
+    <svg width={(h * 120) / 28} height={h} viewBox="-2 0 120 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NBHC">
+      <rect x="0" y="10" width="8" height="8" rx="2" fill="#C4973A" />
+      <path fill={couleur} d="M36.46 19.08 34.6 20.14V10.2H39.6V23H34.6L19.54 14.28L21.4 13.2V23H16.4V10.2H21.4ZM42.4 23V10.2H55Q58.88 10.2 60.72 10.96Q62.56 11.72 62.56 13.6Q62.56 14.8 61.77 15.44Q60.98 16.08 59.51 16.33Q58.04 16.58 55.98 16.64L56.14 16.48Q57.64 16.48 58.92 16.56Q60.2 16.64 61.16 16.92Q62.12 17.2 62.66 17.78Q63.2 18.36 63.2 19.38Q63.2 20.62 62.32 21.42Q61.44 22.22 59.82 22.61Q58.2 23 56 23ZM47.4 19.24H56Q57.06 19.24 57.53 19.04Q58 18.84 58 18.4Q58 18.1 57.79 17.92Q57.58 17.74 57.14 17.65Q56.7 17.56 56 17.56H47.4ZM47.4 15.64H55.16Q56.22 15.64 56.69 15.44Q57.16 15.24 57.16 14.8Q57.16 14.34 56.69 14.15Q56.22 13.96 55.16 13.96H47.4ZM69.48 14.62H83.56V18.42H69.48ZM83 10.2H88V23H83ZM65.2 10.2H70.2V23H65.2ZM114.5 17.66Q114.4 19.56 113.12 20.84Q111.84 22.12 109.35 22.76Q106.86 23.4 103.06 23.4Q100.16 23.4 97.86 23.09Q95.56 22.78 93.94 22.03Q92.32 21.28 91.46 19.98Q90.6 18.68 90.6 16.7Q90.6 14.72 91.46 13.39Q92.32 12.06 93.94 11.27Q95.56 10.48 97.86 10.14Q100.16 9.8 103.06 9.8Q106.86 9.8 109.36 10.49Q111.86 11.18 113.14 12.52Q114.42 13.86 114.52 15.78H109.32Q109.08 15.14 108.44 14.65Q107.8 14.16 106.52 13.88Q105.24 13.6 103.06 13.6Q100.5 13.6 98.9 13.91Q97.3 14.22 96.56 14.9Q95.82 15.58 95.82 16.7Q95.82 17.72 96.56 18.36Q97.3 19 98.9 19.3Q100.5 19.6 103.06 19.6Q105.24 19.6 106.51 19.34Q107.78 19.08 108.42 18.63Q109.06 18.18 109.3 17.66Z" />
     </svg>
-  )
+  );
 }

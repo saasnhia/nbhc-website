@@ -1,6 +1,6 @@
 // cache-bust v2 — force Vercel rebuild + CDN invalidation
 import type { Metadata, Viewport } from "next";
-import { Syne, DM_Sans } from "next/font/google";
+import { Fraunces, Geist } from "next/font/google";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
@@ -14,23 +14,24 @@ import {
   professionalServiceSchema,
 } from "../../lib/schema";
 
-const syne = Syne({
-  variable: "--font-syne",
+/* Polices sous licence SIL OFL 1.1, téléchargées au build et servies par le
+   site (next/font) : aucune requête vers un service tiers. */
+const fraunces = Fraunces({
+  variable: "--font-titre",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  axes: ["opsz"],
   display: "swap",
 });
 
-const dmSans = DM_Sans({
-  variable: "--font-dm-sans",
+const geist = Geist({
+  variable: "--font-texte",
   subsets: ["latin"],
-  weight: ["300", "400", "500"],
   display: "swap",
 });
 
 export const viewport: Viewport = {
-  themeColor: "#09090b",
-  colorScheme: "dark",
+  themeColor: "#FBFBFA",
+  colorScheme: "light",
 };
 
 export function generateStaticParams() {
@@ -134,7 +135,7 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   return (
-    <html lang={locale} className={`${syne.variable} ${dmSans.variable}`}>
+    <html lang={locale} className={`${fraunces.variable} ${geist.variable}`}>
       <body>
         <JsonLd
           data={[

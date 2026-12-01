@@ -526,18 +526,7 @@ export default function SectorPageContent({
             href={CALENDLY_URL}
             target="_blank"
             rel="noopener noreferrer"
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: 8,
-              fontSize: 15,
-              fontWeight: 500,
-              padding: "14px 28px",
-              borderRadius: 6,
-              textDecoration: "none",
-              background: "var(--gold)",
-              color: "#0a0a0b",
-            }}
+            className="bouton"
           >
             {content.ctaButton}
           </a>

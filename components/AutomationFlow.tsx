@@ -403,7 +403,7 @@ function TravelingPulse({ stepCount }: { stepCount: number }) {
     width: 7,
     height: 7,
     borderRadius: "50%",
-    background: "var(--gold)",
+    background: "var(--encre)",
     boxShadow: PULSE_GLOW,
   };
   return (

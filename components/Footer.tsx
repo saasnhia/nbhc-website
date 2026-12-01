@@ -1,100 +1,75 @@
-import { useTranslations, useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { Link } from "../i18n/navigation";
 import Logo from "./Logo";
+import { CALENDLY_URL, METIERS } from "../lib/metiers";
 
-const CALENDLY_URL = "https://calendly.com/saasnhia/30min";
-
-type Lien = { href: string; label: string; external?: boolean };
-
-const CLASSE_LIEN =
-  "text-[13px] no-underline transition-colors duration-150 hover:text-[var(--text)]";
+type Lien = { href: string; label: string; externe?: boolean };
 
 function Colonne({ titre, liens }: { titre: string; liens: Lien[] }) {
   return (
-    <div className="flex flex-col gap-3">
-      <div style={{ fontSize: 13, color: "var(--text)", marginBottom: 4 }}>{titre}</div>
-      {liens.map((l) => (
-        <a
-          key={l.label}
-          href={l.href}
-          target={l.external ? "_blank" : undefined}
-          rel={l.external ? "noopener noreferrer" : undefined}
-          className={CLASSE_LIEN}
-          style={{ color: "var(--text-muted)" }}
-        >
-          {l.label}
-        </a>
-      ))}
+    <div>
+      <h2 className="t-legende" style={{ fontWeight: 600, color: "var(--encre)", marginBottom: 12 }}>{titre}</h2>
+      <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 4 }}>
+        {liens.map((l) => (
+          <li key={l.href + l.label}>
+            {l.externe || l.href.startsWith("mailto:") ? (
+              <a href={l.href} target={l.externe ? "_blank" : undefined} rel={l.externe ? "noopener noreferrer" : undefined} className="inline-flex items-center" style={{ minHeight: 36, color: "var(--doux)", fontSize: "0.9375rem", textDecoration: "none" }}>
+                {l.label}
+              </a>
+            ) : (
+              <Link href={l.href} className="inline-flex items-center" style={{ minHeight: 36, color: "var(--doux)", fontSize: "0.9375rem", textDecoration: "none" }}>
+                {l.label}
+              </Link>
+            )}
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
 
 export default function Footer() {
   const t = useTranslations("footer");
+  const td = useTranslations("da");
   const locale = useLocale();
+  const fr = locale === "fr";
 
-  const navLinks: Lien[] = [
-    { href: `/${locale}#produits`, label: t("products") },
-    { href: `/${locale}#sur-mesure`, label: t("custom") },
-    { href: `/${locale}#comment-ca-marche`, label: t("howItWorks") },
-    { href: `/${locale}#faq`, label: t("faq") },
-    { href: `/${locale}/blog`, label: t("blog") },
+  const produits: Lien[] = [
+    { href: "/devizly", label: "Devizly" },
+    { href: "/vlogyz", label: "Vlogyz" },
+    { href: "/sur-mesure", label: td("nav.surMesure") },
   ];
-
-  const productLinks: Lien[] = [
-    { href: "https://devizly.fr", label: t("devizly"), external: true },
-    { href: "https://vlogyz.com", label: t("vlogyz"), external: true },
+  const nbhc: Lien[] = [
+    { href: "/methode", label: td("nav.methode") },
+    { href: "/blog", label: td("nav.blog") },
+    { href: "/faq", label: td("nav.faq") },
+    { href: "/contact", label: t("contactTitle") },
+    { href: CALENDLY_URL, label: td("commun.cta"), externe: true },
+    { href: "mailto:contact@nbhc.fr", label: "contact@nbhc.fr" },
+    { href: "https://www.linkedin.com/company/nbhc", label: t("linkedin"), externe: true },
   ];
-
-  const contactLinks: Lien[] = [
-    { href: CALENDLY_URL, label: t("diagnostic"), external: true },
-    { href: "mailto:contact@nbhc.fr", label: t("email") },
-    { href: "https://www.linkedin.com/company/nbhc", label: t("linkedin"), external: true },
-    { href: "https://x.com/harounNbhc", label: t("twitter"), external: true },
-  ];
-
-  const legalLinks: Lien[] = [
-    { href: `/${locale}/mentions-legales`, label: t("legal") },
-    { href: `/${locale}/politique-confidentialite`, label: t("privacy") },
-    { href: `/${locale}/cgv`, label: t("cgv") },
-    { href: `/${locale}/cgu`, label: t("cgu") },
+  const metiers: Lien[] = METIERS.map((m) => ({ href: `/${m.slug}`, label: fr ? m.fr : m.en }));
+  const legal: Lien[] = [
+    { href: "/mentions-legales", label: t("legal") },
+    { href: "/politique-confidentialite", label: t("privacy") },
+    { href: "/cgv", label: t("cgv") },
+    { href: "/cgu", label: t("cgu") },
   ];
 
   return (
-    <footer style={{ borderTop: "1px solid var(--border)", background: "var(--surface)" }}>
-      <div
-        className="grid gap-10 py-14 px-10 max-[900px]:px-5 max-[900px]:py-10 max-[900px]:gap-8 grid-cols-[1.5fr_1fr_1fr_1fr] max-[900px]:grid-cols-2 max-[520px]:grid-cols-1"
-        style={{ maxWidth: 1200, margin: "0 auto" }}
-      >
-        <div className="flex flex-col gap-3 max-[900px]:col-span-full">
-          <Logo variant="footer" />
-          <div className="text-[13px]" style={{ color: "var(--text-muted)", lineHeight: 1.5 }}>
-            {t("tagline")}
+    <footer style={{ borderTop: "1px solid var(--ligne)", background: "var(--papier)" }}>
+      <div className="conteneur" style={{ paddingTop: 56, paddingBottom: 40 }}>
+        <div className="grid gap-10 min-[900px]:grid-cols-[1.3fr_1fr_1fr_1.2fr_1fr]">
+          <div>
+            <Logo variant="footer" />
+            <p className="t-legende" style={{ marginTop: 12, maxWidth: "24em" }}>{td("pied.tagline")}</p>
           </div>
+          <Colonne titre={td("pied.produits")} liens={produits} />
+          <Colonne titre={td("pied.entreprise")} liens={nbhc} />
+          <Colonne titre={td("pied.metiers")} liens={metiers} />
+          <Colonne titre={td("pied.legal")} liens={legal} />
         </div>
-        <Colonne titre={t("navTitle")} liens={navLinks} />
-        <Colonne titre={t("productsTitle")} liens={productLinks} />
-        <Colonne titre={t("contactTitle")} liens={contactLinks} />
-      </div>
-
-      <div className="px-10 max-[900px]:px-5" style={{ maxWidth: 1200, margin: "0 auto" }}>
-        <div
-          className="flex flex-wrap items-center gap-x-4 gap-y-2"
-          style={{ paddingTop: 16, borderTop: "1px solid var(--border)", fontSize: 12 }}
-        >
-          {legalLinks.map((l) => (
-            <a
-              key={l.label}
-              href={l.href}
-              className="no-underline transition-colors duration-150 hover:text-[var(--text)]"
-              style={{ color: "var(--text-muted)" }}
-            >
-              {l.label}
-            </a>
-          ))}
-        </div>
-        <div className="text-xs py-5" style={{ color: "var(--text-muted)" }}>
-          {t("copyright")}
-        </div>
+        <p className="t-legende" style={{ marginTop: 40 }}>{t("copyright")}</p>
       </div>
     </footer>
   );
