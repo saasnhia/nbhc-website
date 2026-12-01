@@ -1,4 +1,4 @@
-# NBHC — Logiciels métier et outils sur mesure
+# NBHC : logiciels métier et outils sur mesure
 
 > NBHC (SAS, SIREN 102 637 899, Saint-Rémy, France) conçoit et développe
 des logiciels. Deux produits lui appartiennent : Devizly et Vlogyz.
@@ -7,13 +7,13 @@ entreprises dont le métier ne rentre dans aucun logiciel du marché.
 
 ## Produits
 
-- [Devizly](https://devizly.fr) — en production. Devis et factures pour
-indépendants et artisans : la prestation est décrite en langage courant,
-Devizly rédige le devis, le client le signe en ligne et règle par Stripe.
-Les factures sortent au format Factur-X.
-- [Vlogyz](https://vlogyz.com) — bientôt disponible. Montage vidéo pour
-créateurs de contenu : transcription, coupe des silences, sous-titres
-synchronisés, b-roll et titres animés, au format vertical.
+- [Devizly](https://devizly.fr), ouvert au public. La facturation intelligente
+pour agences, freelances et entreprises : la prestation est décrite en langage
+courant, Devizly rédige le devis, le client le signe en ligne et règle l'acompte
+par Stripe, la facture suit au format Factur-X. Page : https://www.nbhc.fr/fr/devizly
+- [Vlogyz](https://vlogyz.com), pas encore ouvert (liste d'attente). Le montage
+des vidéos parlées, préparé par l'IA : transcription, coupe des silences,
+sous-titres, format vertical. Page : https://www.nbhc.fr/fr/vlogyz
 ## Outils sur mesure
 
 Un outil sur mesure est un logiciel construit autour des règles d'une
@@ -28,8 +28,7 @@ l'entreprise, jamais de l'outil.
 décision.
 
 Premier échange de 30 minutes, gratuit. Le périmètre et le prix sont
-écrits avant de commencer. Ce qui est construit pour un client lui
-appartient.
+écrits avant de commencer.
 
 ## Projet sur mesure en cours
 
@@ -38,9 +37,9 @@ nommée tant que le projet n'est pas terminé. Démonstration présentée ;
 construction prévue à partir de février 2027. L'outil
 n'est pas livré.
 
-## Automatisations par métier
+## Par métier
 
-Des pages décrivent des automatisations par secteur d'activité :
+Des pages décrivent ce qu'un outil pourrait faire dans dix métiers :
 
 - https://www.nbhc.fr/fr/automatisation-salle-de-sport
 - https://www.nbhc.fr/fr/automatisation-association-sportive
@@ -62,7 +61,9 @@ Des pages décrivent des automatisations par secteur d'activité :
 
 ## Pages principales
 
-- https://www.nbhc.fr/fr — Accueil : produits, sur mesure, méthode
-- https://www.nbhc.fr/fr/contact — Premier échange de 30 minutes
+- https://www.nbhc.fr/fr : accueil
+- https://www.nbhc.fr/fr/sur-mesure : le sur-mesure et le projet en cours
+- https://www.nbhc.fr/fr/methode : la méthode en quatre étapes
+- https://www.nbhc.fr/fr/contact : premier échange de 30 minutes
 - https://www.nbhc.fr/fr/faq
 - https://www.nbhc.fr/fr/blog

@@ -24,7 +24,9 @@
   --surface: var(--table);
   --card: var(--feuille);
   --card-hover: #F4F4F1;
-  --gold: var(--or);
+  /* L'ancien --gold servait surtout de couleur de TEXTE : sur papier, il
+     prend l'or foncé (contraste ≥ 5:1). Le carré du logo reste #C4973A. */
+  --gold: var(--or-texte);
   --gold-light: var(--or-texte);
   --gold-dim: rgba(196, 151, 58, 0.14);
   --gold-border: rgba(196, 151, 58, 0.45);
