@@ -43,7 +43,7 @@ function BookingCard({ card }: { card: BookingCardData }) {
       <span
         style={{
           display: "inline-block",
-          fontSize: 9.5,
+          fontSize: 11,
           fontWeight: 700,
           letterSpacing: 0.3,
           textTransform: "uppercase",
@@ -110,7 +110,7 @@ export default function CallBookingMockup({
         </div>
         <div className="min-w-0 flex-1">
           <div style={{ fontSize: 13, fontWeight: 600, color: "var(--text)" }}>{content.callerLabel}</div>
-          <div style={{ fontSize: 10.5, color: "var(--text-dim)" }}>{content.callerNumber}</div>
+          <div style={{ fontSize: 11, color: "var(--text-dim)" }}>{content.callerNumber}</div>
         </div>
         <span
           className="shrink-0"

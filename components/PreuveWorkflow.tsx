@@ -71,7 +71,7 @@ function Temps({ titre, children }: { titre: string; children: React.ReactNode }
     <div style={{ marginTop: 14 }}>
       <div
         style={{
-          fontSize: 10,
+          fontSize: 11,
           fontWeight: 700,
           letterSpacing: 1.4,
           textTransform: "uppercase",

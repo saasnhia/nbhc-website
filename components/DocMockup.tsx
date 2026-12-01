@@ -30,7 +30,7 @@ function FieldBlock({ label, children }: { label: string; children: ReactNode })
     <div style={{ padding: "10px 0" }}>
       <div
         style={{
-          fontSize: 9.5,
+          fontSize: 11,
           fontWeight: 700,
           letterSpacing: 0.4,
           textTransform: "uppercase",
@@ -89,7 +89,7 @@ export default function DocMockup({
         <span
           className="shrink-0"
           style={{
-            fontSize: 9.5,
+            fontSize: 11,
             fontWeight: 600,
             color: "var(--text-dim)",
             border: "1px solid var(--border)",
@@ -109,7 +109,7 @@ export default function DocMockup({
               <span
                 key={i}
                 style={{
-                  fontSize: 10.5,
+                  fontSize: 11,
                   color: "var(--text-muted)",
                   background: "rgba(255,255,255,0.05)",
                   border: "1px solid var(--border)",
@@ -150,7 +150,7 @@ export default function DocMockup({
           <ValidationIcon />
           <span style={{ fontSize: 12, fontWeight: 600 }}>{content.statusLabel}</span>
         </div>
-        <p style={{ fontSize: 10.5, color: "var(--gold-light)", margin: "6px 0 0", lineHeight: 1.5 }}>
+        <p style={{ fontSize: 11, color: "var(--gold-light)", margin: "6px 0 0", lineHeight: 1.5 }}>
           {content.validationCaption}
         </p>
       </div>

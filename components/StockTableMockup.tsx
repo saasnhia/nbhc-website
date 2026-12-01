@@ -55,16 +55,16 @@ export default function StockTableMockup({
 
       {/* Column labels */}
       <div className="grid" style={{ gridTemplateColumns: GRID_COLS, gap: 6, padding: "10px 14px 2px" }}>
-        <span style={{ fontSize: 9, fontWeight: 700, letterSpacing: 0.3, textTransform: "uppercase", color: "var(--text-dim)" }}>
+        <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: 0.3, textTransform: "uppercase", color: "var(--text-dim)" }}>
           {content.columns.product}
         </span>
-        <span style={{ fontSize: 9, fontWeight: 700, letterSpacing: 0.3, textTransform: "uppercase", color: "var(--text-dim)", textAlign: "right" }}>
+        <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: 0.3, textTransform: "uppercase", color: "var(--text-dim)", textAlign: "right" }}>
           {content.columns.boutique}
         </span>
-        <span style={{ fontSize: 9, fontWeight: 700, letterSpacing: 0.3, textTransform: "uppercase", color: "var(--text-dim)", textAlign: "right" }}>
+        <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: 0.3, textTransform: "uppercase", color: "var(--text-dim)", textAlign: "right" }}>
           {content.columns.eshop}
         </span>
-        <span style={{ fontSize: 9, fontWeight: 700, letterSpacing: 0.3, textTransform: "uppercase", color: "var(--text-dim)", textAlign: "right" }}>
+        <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: 0.3, textTransform: "uppercase", color: "var(--text-dim)", textAlign: "right" }}>
           {content.columns.global}
         </span>
       </div>
@@ -107,7 +107,7 @@ export default function StockTableMockup({
               </span>
             </div>
             {r.alert && (
-              <div style={{ fontSize: 10, color: "var(--gold-light)", padding: "3px 8px 0", textAlign: "right" }}>
+              <div style={{ fontSize: 11, color: "var(--gold-light)", padding: "3px 8px 0", textAlign: "right" }}>
                 {content.restockLabel}
               </div>
             )}

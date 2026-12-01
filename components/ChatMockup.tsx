@@ -100,7 +100,7 @@ export default function ChatMockup({
         </div>
         <div className="min-w-0">
           <div style={{ fontSize: 13, fontWeight: 600, color: "var(--text)" }}>{content.contactName}</div>
-          <div style={{ fontSize: 10.5, color: "var(--text-dim)" }}>{content.contactSubtitle}</div>
+          <div style={{ fontSize: 11, color: "var(--text-dim)" }}>{content.contactSubtitle}</div>
         </div>
       </div>
 
@@ -117,7 +117,7 @@ export default function ChatMockup({
               {b.tag && (
                 <span
                   style={{
-                    fontSize: 9.5,
+                    fontSize: 11,
                     fontWeight: 700,
                     letterSpacing: 0.4,
                     textTransform: "uppercase",
@@ -205,7 +205,7 @@ export default function ChatMockup({
           <ValidationIcon />
           {content.validateButtonLabel}
         </div>
-        <p style={{ fontSize: 10.5, color: "var(--gold-light)", margin: "8px 0 0", lineHeight: 1.5 }}>
+        <p style={{ fontSize: 11, color: "var(--gold-light)", margin: "8px 0 0", lineHeight: 1.5 }}>
           {content.validateCaption}
         </p>
       </div>

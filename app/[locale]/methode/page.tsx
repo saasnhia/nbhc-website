@@ -48,7 +48,7 @@ export default async function PageMethode({ params }: { params: Promise<{ locale
           </div>
         </section>
 
-        <section className="section section-table" aria-label={t("schema")} style={{ paddingTop: 48, paddingBottom: 48 }}>
+        <section className="section section-table" data-visuel="schema" aria-label={t("schema")} style={{ paddingTop: 48, paddingBottom: 48 }}>
           <div className="conteneur">
             <ol className="grid gap-4 min-[600px]:grid-cols-2 min-[900px]:grid-cols-4" style={{ listStyle: "none", padding: 0, margin: 0 }}>
               {n4.map((n) => (

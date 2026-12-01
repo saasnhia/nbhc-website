@@ -35,20 +35,23 @@ export default function Film({ nom, description, pause, lire, vertical = true, e
     if (!v || !c) return;
     const reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const eco = (navigator as NavigatorEco).connection?.saveData === true;
-    if (reduit || eco) arretVoulu.current = true;
+    const sobre = reduit || eco;
+    if (sobre) arretVoulu.current = true;
     const telephone = vertical && window.matchMedia("(max-width: 899px)").matches;
     const src = `/da/${nom}-${telephone ? "916" : "169"}.mp4`;
 
     const io = new IntersectionObserver(
       ([e]) => {
         if (e.isIntersecting) {
+          // Mouvement réduit ou économiseur de données : rien ne se charge sans un clic.
+          if (sobre && !v.getAttribute("src")) return;
           if (!v.getAttribute("src")) { v.setAttribute("src", src); v.load(); }
           if (!arretVoulu.current) v.play().catch(() => {});
         } else {
           v.pause();
         }
       },
-      { rootMargin: "50% 0px" }
+      { rootMargin: "0px 0px 160px 0px" }
     );
     io.observe(c);
     const surLecture = () => { setJoue(true); setVisible(true); };

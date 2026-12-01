@@ -80,7 +80,7 @@ export default function ChecklistMockup({
                 <span
                   className="inline-flex items-center gap-1 shrink-0"
                   style={{
-                    fontSize: 9.5,
+                    fontSize: 11,
                     fontWeight: 700,
                     letterSpacing: 0.3,
                     textTransform: "uppercase",
@@ -92,7 +92,7 @@ export default function ChecklistMockup({
                 </span>
               </div>
               {item.note && (
-                <div style={{ fontSize: 10, color: "var(--gold-light)", padding: "3px 10px 0" }}>
+                <div style={{ fontSize: 11, color: "var(--gold-light)", padding: "3px 10px 0" }}>
                   {item.note}
                 </div>
               )}
