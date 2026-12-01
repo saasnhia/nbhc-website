@@ -37,17 +37,17 @@ export async function generateMetadata({
     openGraph: {
       title,
       description,
-      url: `https://nbhc.fr/${locale}/automatisation-salle-de-sport`,
+      url: `https://www.nbhc.fr/${locale}/automatisation-salle-de-sport`,
       type: "website",
       siteName: "NBHC",
       locale: isFr ? "fr_FR" : "en_US",
-      images: [{ url: "https://nbhc.fr/og-image.png", width: 1200, height: 630, alt: "NBHC — Automatisation salle de sport" }],
+      images: [{ url: "https://www.nbhc.fr/og-image.png", width: 1200, height: 630, alt: "NBHC — Automatisation salle de sport" }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: ["https://nbhc.fr/og-image.png"],
+      images: ["https://www.nbhc.fr/og-image.png"],
     },
   };
 }

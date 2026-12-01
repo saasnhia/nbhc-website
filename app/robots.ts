@@ -25,7 +25,7 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "cohere-ai", allow: "/" },
       { userAgent: "MistralAI-User", allow: "/" },
     ],
-    sitemap: "https://nbhc.fr/sitemap.xml",
-    host: "https://nbhc.fr",
+    sitemap: "https://www.nbhc.fr/sitemap.xml",
+    host: "https://www.nbhc.fr",
   };
 }

@@ -146,9 +146,9 @@ export default function FAQPage() {
           breadcrumbSchema([
             {
               name: locale === "en" ? "Home" : "Accueil",
-              url: `https://nbhc.fr/${locale}`,
+              url: `https://www.nbhc.fr/${locale}`,
             },
-            { name: "FAQ", url: `https://nbhc.fr/${locale}/faq` },
+            { name: "FAQ", url: `https://www.nbhc.fr/${locale}/faq` },
           ]),
         ]}
       />

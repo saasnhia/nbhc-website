@@ -221,7 +221,7 @@ export default async function Page({
   setRequestLocale(locale);
   const isFr = locale === "fr";
   const baseContent = isFr ? contentFr : contentEn;
-  const pageUrl = `https://nbhc.fr/${locale}/automatisation-artisan-btp`;
+  const pageUrl = `https://www.nbhc.fr/${locale}/automatisation-artisan-btp`;
 
   const t = await getTranslations({ locale, namespace: "automationFlows.btp" });
   const content: SectorContent = {
@@ -326,7 +326,7 @@ export default async function Page({
         data={[
           serviceSchema(locale as "fr" | "en"),
           breadcrumbSchema([
-            { name: isFr ? "Accueil" : "Home", url: `https://nbhc.fr/${locale}` },
+            { name: isFr ? "Accueil" : "Home", url: `https://www.nbhc.fr/${locale}` },
             {
               name: isFr ? "Artisans & BTP" : "Tradespeople & construction",
               url: pageUrl,

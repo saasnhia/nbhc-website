@@ -216,7 +216,7 @@ export default async function Page({
   setRequestLocale(locale);
   const isFr = locale === "fr";
   const baseContent = isFr ? contentFr : contentEn;
-  const pageUrl = `https://nbhc.fr/${locale}/automatisation-salon-de-coiffure`;
+  const pageUrl = `https://www.nbhc.fr/${locale}/automatisation-salon-de-coiffure`;
 
   const t = await getTranslations({ locale, namespace: "automationFlows.salonCoiffure" });
 
@@ -258,7 +258,7 @@ export default async function Page({
         data={[
           serviceSchema(locale as "fr" | "en"),
           breadcrumbSchema([
-            { name: isFr ? "Accueil" : "Home", url: `https://nbhc.fr/${locale}` },
+            { name: isFr ? "Accueil" : "Home", url: `https://www.nbhc.fr/${locale}` },
             { name: isFr ? "Salons de coiffure" : "Hair salons", url: pageUrl },
           ]),
           faqPageSchema(content.faq ?? []),

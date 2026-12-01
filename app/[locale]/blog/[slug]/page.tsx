@@ -185,20 +185,20 @@ export async function generateMetadata({
     openGraph: {
       title: post.title,
       description: post.description,
-      url: `https://nbhc.fr/${locale}/blog/${slug}`,
+      url: `https://www.nbhc.fr/${locale}/blog/${slug}`,
       type: "article",
       siteName: "NBHC",
       locale: isFr ? "fr_FR" : "en_US",
       publishedTime: post.date,
       authors: ["NBHC"],
       tags: post.tags,
-      images: [{ url: "https://nbhc.fr/og-image.png", width: 1200, height: 630, alt: post.title }],
+      images: [{ url: "https://www.nbhc.fr/og-image.png", width: 1200, height: 630, alt: post.title }],
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.description,
-      images: ["https://nbhc.fr/og-image.png"],
+      images: ["https://www.nbhc.fr/og-image.png"],
     },
   };
 }
@@ -215,9 +215,9 @@ export default async function BlogPostPage({
     /<a href="\/(?!fr\/|en\/)([^"]*)"([^>]*?) target="_blank" rel="noopener noreferrer">/g,
     `<a href="/${locale}/$1"$2>`
   );
-  const postUrl = `https://nbhc.fr/${locale}/blog/${slug}`;
-  const blogIndexUrl = `https://nbhc.fr/${locale}/blog`;
-  const homeUrl = `https://nbhc.fr/${locale}`;
+  const postUrl = `https://www.nbhc.fr/${locale}/blog/${slug}`;
+  const blogIndexUrl = `https://www.nbhc.fr/${locale}/blog`;
+  const homeUrl = `https://www.nbhc.fr/${locale}`;
 
   return (
     <>

@@ -42,15 +42,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   return pages.flatMap((p) =>
     locales.map((locale) => ({
-      url: `https://nbhc.fr/${locale}${p.path}`,
+      url: `https://www.nbhc.fr/${locale}${p.path}`,
       lastModified: now,
       changeFrequency: p.changeFrequency,
       priority: p.priority,
       alternates: {
         languages: {
-          "fr-FR": `https://nbhc.fr/fr${p.path}`,
-          "en-US": `https://nbhc.fr/en${p.path}`,
-          "x-default": `https://nbhc.fr/fr${p.path}`,
+          "fr-FR": `https://www.nbhc.fr/fr${p.path}`,
+          "en-US": `https://www.nbhc.fr/en${p.path}`,
+          "x-default": `https://www.nbhc.fr/fr${p.path}`,
         },
       },
     }))

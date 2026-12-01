@@ -220,7 +220,7 @@ export default async function Page({
   setRequestLocale(locale);
   const isFr = locale === "fr";
   const baseContent = isFr ? contentFr : contentEn;
-  const pageUrl = `https://nbhc.fr/${locale}/automatisation-restaurant`;
+  const pageUrl = `https://www.nbhc.fr/${locale}/automatisation-restaurant`;
 
   const t = await getTranslations({ locale, namespace: "automationFlows.restaurant" });
 
@@ -255,7 +255,7 @@ export default async function Page({
         data={[
           serviceSchema(locale as "fr" | "en"),
           breadcrumbSchema([
-            { name: isFr ? "Accueil" : "Home", url: `https://nbhc.fr/${locale}` },
+            { name: isFr ? "Accueil" : "Home", url: `https://www.nbhc.fr/${locale}` },
             { name: isFr ? "Restaurants" : "Restaurants", url: pageUrl },
           ]),
           faqPageSchema(content.faq ?? []),

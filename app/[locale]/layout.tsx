@@ -61,10 +61,10 @@ export async function generateMetadata({
     openGraph: {
       title,
       description,
-      url: `https://nbhc.fr/${locale}`,
+      url: `https://www.nbhc.fr/${locale}`,
       images: [
         {
-          url: "https://nbhc.fr/og-image.png",
+          url: "https://www.nbhc.fr/og-image.png",
           width: 1200,
           height: 630,
           alt: isFr ? "NBHC — Logiciels métier et outils sur mesure" : "NBHC — Business software and custom tools",
@@ -78,7 +78,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: ["https://nbhc.fr/og-image.png"],
+      images: ["https://www.nbhc.fr/og-image.png"],
     },
     icons: {
       icon: [
@@ -103,15 +103,15 @@ export async function generateMetadata({
       },
     },
     alternates: {
-      canonical: `https://nbhc.fr/${locale}`,
+      canonical: `https://www.nbhc.fr/${locale}`,
       languages: {
-        "fr-FR": "https://nbhc.fr/fr",
-        "en-US": "https://nbhc.fr/en",
-        "x-default": "https://nbhc.fr/fr",
+        "fr-FR": "https://www.nbhc.fr/fr",
+        "en-US": "https://www.nbhc.fr/en",
+        "x-default": "https://www.nbhc.fr/fr",
       },
     },
-    metadataBase: new URL("https://nbhc.fr"),
-    authors: [{ name: "NBHC", url: "https://nbhc.fr" }],
+    metadataBase: new URL("https://www.nbhc.fr"),
+    authors: [{ name: "NBHC", url: "https://www.nbhc.fr" }],
     creator: "NBHC",
     publisher: "NBHC",
     category: "technology",

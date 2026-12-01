@@ -213,7 +213,7 @@ export default async function Page({
   setRequestLocale(locale);
   const isFr = locale === "fr";
   const baseContent = isFr ? contentFr : contentEn;
-  const pageUrl = `https://nbhc.fr/${locale}/automatisation-marque-cosmetique`;
+  const pageUrl = `https://www.nbhc.fr/${locale}/automatisation-marque-cosmetique`;
 
   const t = await getTranslations({ locale, namespace: "automationFlows.marqueCosmetique" });
 
@@ -248,7 +248,7 @@ export default async function Page({
         data={[
           serviceSchema(locale as "fr" | "en"),
           breadcrumbSchema([
-            { name: isFr ? "Accueil" : "Home", url: `https://nbhc.fr/${locale}` },
+            { name: isFr ? "Accueil" : "Home", url: `https://www.nbhc.fr/${locale}` },
             { name: isFr ? "Marques de cosmétique & parfumerie" : "Cosmetics & fragrance brands", url: pageUrl },
           ]),
           faqPageSchema(content.faq ?? []),

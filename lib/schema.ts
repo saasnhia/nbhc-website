@@ -1,4 +1,4 @@
-const SITE_URL = "https://nbhc.fr";
+const SITE_URL = "https://www.nbhc.fr";
 const SITE_NAME = "NBHC";
 const LEGAL_NAME = "SAS NBHC";
 const LOGO_URL = `${SITE_URL}/logo.png`;

@@ -22,7 +22,7 @@ export default async function Home({
   const { locale } = await params;
   setRequestLocale(locale);
 
-  const homeUrl = `https://nbhc.fr/${locale}`;
+  const homeUrl = `https://www.nbhc.fr/${locale}`;
   const isFr = locale === "fr";
   const tFaq = await getTranslations({ locale, namespace: "faq" });
 
@@ -38,11 +38,11 @@ export default async function Home({
       ? "NBHC conçoit et développe des logiciels, Devizly et Vlogyz, et des outils sur mesure pour les entreprises."
       : "NBHC designs and develops software, Devizly and Vlogyz, and custom tools for companies.",
     inLanguage: isFr ? "fr-FR" : "en-US",
-    isPartOf: { "@id": "https://nbhc.fr/#website" },
-    about: { "@id": "https://nbhc.fr/#organization" },
+    isPartOf: { "@id": "https://www.nbhc.fr/#website" },
+    about: { "@id": "https://www.nbhc.fr/#organization" },
     primaryImageOfPage: {
       "@type": "ImageObject",
-      url: "https://nbhc.fr/og-image.png",
+      url: "https://www.nbhc.fr/og-image.png",
     },
   };
 

@@ -42,27 +42,27 @@ n'est pas livré.
 
 Des pages décrivent des automatisations par secteur d'activité :
 
-- https://nbhc.fr/fr/automatisation-salle-de-sport
-- https://nbhc.fr/fr/automatisation-association-sportive
-- https://nbhc.fr/fr/automatisation-garage-automobile
-- https://nbhc.fr/fr/automatisation-artisan-btp
-- https://nbhc.fr/fr/automatisation-organisme-formation
-- https://nbhc.fr/fr/automatisation-pharmacie
-- https://nbhc.fr/fr/automatisation-salon-de-coiffure
-- https://nbhc.fr/fr/automatisation-marque-cosmetique
-- https://nbhc.fr/fr/automatisation-restaurant
-- https://nbhc.fr/fr/automatisation-opticien
+- https://www.nbhc.fr/fr/automatisation-salle-de-sport
+- https://www.nbhc.fr/fr/automatisation-association-sportive
+- https://www.nbhc.fr/fr/automatisation-garage-automobile
+- https://www.nbhc.fr/fr/automatisation-artisan-btp
+- https://www.nbhc.fr/fr/automatisation-organisme-formation
+- https://www.nbhc.fr/fr/automatisation-pharmacie
+- https://www.nbhc.fr/fr/automatisation-salon-de-coiffure
+- https://www.nbhc.fr/fr/automatisation-marque-cosmetique
+- https://www.nbhc.fr/fr/automatisation-restaurant
+- https://www.nbhc.fr/fr/automatisation-opticien
 
 ## Contact
 
-- Site : https://nbhc.fr
+- Site : https://www.nbhc.fr
 - Email : contact@nbhc.fr
 - Fondateur : Nhia (Haroun CHIKH)
 - LinkedIn : https://www.linkedin.com/company/nbhc
 
 ## Pages principales
 
-- https://nbhc.fr/fr — Accueil : produits, sur mesure, méthode
-- https://nbhc.fr/fr/contact — Premier échange de 30 minutes
-- https://nbhc.fr/fr/faq
-- https://nbhc.fr/fr/blog
+- https://www.nbhc.fr/fr — Accueil : produits, sur mesure, méthode
+- https://www.nbhc.fr/fr/contact — Premier échange de 30 minutes
+- https://www.nbhc.fr/fr/faq
+- https://www.nbhc.fr/fr/blog
