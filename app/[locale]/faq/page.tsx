@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useLocale } from "next-intl";
 import Nav from "../../../components/Nav";
 import Footer from "../../../components/Footer";
+import VisuelDemo from "../../../components/da/VisuelDemo";
 import JsonLd from "../../../components/JsonLd";
 import { faqPageSchema, breadcrumbSchema } from "../../../lib/schema";
 
@@ -153,6 +154,7 @@ export default function FAQPage() {
         ]}
       />
     </main>
+    <VisuelDemo sorte="devizly" fr={locale !== "en"} />
     <Footer />
     </>
   );

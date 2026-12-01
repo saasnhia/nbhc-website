@@ -5,6 +5,7 @@ import matter from "gray-matter";
 import { notFound } from "next/navigation";
 import Nav from "../../../../components/Nav";
 import Footer from "../../../../components/Footer";
+import VisuelDemo from "../../../../components/da/VisuelDemo";
 import JsonLd from "../../../../components/JsonLd";
 import {
   blogPostingSchema,
@@ -306,6 +307,7 @@ export default async function BlogPostPage({
         ]}
       />
     </main>
+    <VisuelDemo sorte={slug === "devis-automatique-artisans" ? "devizly" : slug === "montage-video-ia-createurs" ? "vlogyz" : "projet"} fr={locale !== "en"} />
     <Footer />
     </>
   );

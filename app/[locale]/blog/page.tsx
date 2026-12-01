@@ -5,6 +5,7 @@ import matter from "gray-matter";
 import Link from "next/link";
 import Nav from "../../../components/Nav";
 import Footer from "../../../components/Footer";
+import VisuelDemo from "../../../components/da/VisuelDemo";
 import { localeCanonical } from "../../../lib/schema";
 
 export async function generateMetadata({
@@ -207,6 +208,7 @@ export default async function BlogPage({
         ))}
       </div>
     </main>
+    <VisuelDemo sorte="projet" fr={locale !== "en"} />
     <Footer />
     </>
   );
