@@ -4,6 +4,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import Film from "@/components/da/Film";
+import Telephone3D from "@/components/da/Telephone3D";
 import { breadcrumbSchema } from "@/lib/schema";
 import { metaPage } from "@/lib/meta";
 
@@ -20,6 +21,10 @@ export default async function PageVlogyz({ params }: { params: Promise<{ locale:
   const t = await getTranslations({ locale, namespace: "da.vlogyz" });
   const tc = await getTranslations({ locale, namespace: "da.commun" });
   const etapes = [1, 2, 3, 4] as const;
+  const ecrans = (["karaoke", "word_highlight", "dynamic_island", "bilingual"] as const).map((s) => ({
+    src: `/da/3d/vlogyz-${s}-600.webp`,
+    alt: t("t3Alt", { style: s }),
+  }));
 
   return (
     <>
@@ -46,14 +51,19 @@ export default async function PageVlogyz({ params }: { params: Promise<{ locale:
         <section className="section section-table" aria-labelledby="etapes">
           <div className="conteneur">
             <h2 id="etapes" className="t-titre">{t("etapesTitre")}</h2>
-            <ol className="grid gap-0 min-[900px]:grid-cols-4 min-[900px]:gap-6" style={{ listStyle: "none", padding: 0, margin: "32px 0 0" }}>
-              {etapes.map((n) => (
-                <li key={n} style={{ borderTop: "2px solid var(--encre)", padding: "16px 0 20px" }}>
-                  <h3 style={{ fontWeight: 600, fontSize: "1.125rem" }}>{t(`v${n}Titre`)}</h3>
-                  <p style={{ marginTop: 6, color: "var(--doux)" }}>{t(`v${n}Texte`)}</p>
-                </li>
-              ))}
-            </ol>
+            <div style={{ marginTop: 40 }}>
+              <Telephone3D ecrans={ecrans} legende={t("t3Legende")}>
+                <ol style={{ listStyle: "none", padding: 0, margin: 0 }}>
+                  {etapes.map((n, i) => (
+                    <li key={n} className="d3-etape">
+                      <p className="t-legende" style={{ fontWeight: 600, color: "var(--or-texte)" }}>{i + 1} / 4</p>
+                      <h3 className="t-sous-titre" style={{ marginTop: 6, fontSize: "1.5rem" }}>{t(`v${n}Titre`)}</h3>
+                      <p style={{ marginTop: 8, color: "var(--doux)", fontSize: "1.0625rem", maxWidth: "32em" }}>{t(`v${n}Texte`)}</p>
+                    </li>
+                  ))}
+                </ol>
+              </Telephone3D>
+            </div>
           </div>
         </section>
 

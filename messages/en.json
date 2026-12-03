@@ -759,7 +759,8 @@
       "menu": "Open the menu",
       "fermer": "Close the menu",
       "accueil": "NBHC, home",
-      "principale": "Main navigation"
+      "principale": "Main navigation",
+      "guide": "The guide"
     },
     "accueil": {
       "titre": "We build the software that prepares what you redo by hand. You sign off.",
@@ -767,7 +768,7 @@
       "cta2": "Try Devizly, no account needed",
       "heroLegende": "Demonstration. Devizly, from description to quote: the interface and the document are real, the agency and its client are made up.",
       "heroFilm": "Demonstration film: a service is described in Devizly, then the quote appears line by line up to the total.",
-      "offresTitre": "Two products, and yours",
+      "offresTitre": "Our products, and yours",
       "devizlyEtat": "Open, on devizly.fr",
       "devizlyPhrase": "Smart invoicing for agencies, freelancers and businesses.",
       "devizlyTexte": "You describe the job, the quote is drafted. Your client signs it and pays the deposit online. The invoice follows.",
@@ -806,7 +807,14 @@
       "metiersTitre": "What a tool could do in your trade",
       "metiersChapeau": "Ten trades described, with what we would build first.",
       "appelTitre": "Show us what gets redone by hand.",
-      "appelTexte": "30 minutes by video call. If a tool can take it on, we tell you. If not, we tell you too."
+      "appelTexte": "30 minutes by video call. If a tool can take it on, we tell you. If not, we tell you too.",
+      "d3Alt": "A signed quote produced by Devizly, seen in 3D, turning towards you then moving in on the signature box.",
+      "guideEtat": "In preparation",
+      "guideNom": "The guide",
+      "guidePhrase": "Applying directly, with Claude and Claude Code.",
+      "guideTexte": "A method to write to one company at a time, on a verified fact from its page. Not on sale yet. An independent guide, not affiliated with Anthropic.",
+      "guideLien": "See the guide",
+      "guideLegende": "Made-up example. A step of the guide, in French, on a fictional applicant and workshop."
     },
     "devizly": {
       "metaTitre": "Devizly: smart invoicing for agencies, freelancers and businesses",
@@ -846,7 +854,8 @@
       "pourquoiSource": "Source: impots.gouv.fr, « À partir de quand suis-je concerné par la réforme de la facturation ? », page updated 16/01/2026, read 01/12/2026.",
       "pourquoiUrl": "https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation",
       "appelTitre": "Try it on your own job.",
-      "appelTexte": "The demo runs on devizly.fr, without creating an account."
+      "appelTexte": "The demo runs on devizly.fr, without creating an account.",
+      "d3Alt": "A Devizly quote in 3D: the sheet stands up and its lines appear, it is seen from three quarters, from the side, signed, then it turns over onto the invoice marked paid."
     },
     "vlogyz": {
       "metaTitre": "Vlogyz: your talking-head videos, edited by AI",
@@ -868,7 +877,9 @@
       "v4Texte": "The video will come out ready for a phone.",
       "statut": "Vlogyz is not open to the public yet. The waitlist is on vlogyz.com.",
       "appelTitre": "Be told when it opens.",
-      "appelTexte": "Sign-up happens on vlogyz.com."
+      "appelTexte": "Sign-up happens on vlogyz.com.",
+      "t3Legende": "Demonstration. The phone is drawn; its screen shows real renders from Vlogyz's subtitle engine, on a made-up sentence and a neutral background.",
+      "t3Alt": "A drawn phone; on screen, the made-up French sentence “Aujourd'hui, on prépare une pâte” subtitled in Vlogyz's “{style}” style"
     },
     "surMesure": {
       "metaTitre": "Custom software for small companies, and the project under way",
@@ -931,6 +942,48 @@
       "entreprise": "NBHC",
       "metiers": "Trades",
       "legal": "Legal"
+    },
+    "guide": {
+      "metaTitre": "The guide: applying directly, with Claude and Claude Code",
+      "metaDescription": "A guide in preparation at NBHC: a method to write to one company at a time, on a verified fact from its page, with Claude and Claude Code. Independent guide, not affiliated with Anthropic.",
+      "etat": "In preparation",
+      "titre": "The guide: applying directly, with Claude and Claude Code.",
+      "chapeau": "A method to write to one company at a time, on a verified fact from its page. Claude writes the instructions, Claude Code searches, sorts and checks. You read it over, and you are the one who sends.",
+      "independant": "Independent guide, not affiliated with Anthropic. “Claude” and “Claude Code” name the tools it uses.",
+      "statut": "The guide is not on sale yet: no price and no opening date for now.",
+      "heroAlt": "A step of the guide: two quotes from a company page, one found word for word, the other refused",
+      "heroLegende": "Made-up example. A screenshot of the guide, in French: the workshop and the applicant are fictional.",
+      "piecesTitre": "One sheet, which becomes each piece of the method",
+      "piecesChapeau": "The guide follows a single application, from the first sentence to the follow-up. At each step, the piece in hand.",
+      "piecesLegende": "Made-up example. Screenshots of the guide, in French: the applicant, Camille Exemple, and the companies are fictional.",
+      "p1Titre": "Say what you are looking for",
+      "p1Texte": "A few sentences, as to someone helping you. Claude asks its questions before writing anything.",
+      "p1Alt": "An exchange between Camille, a made-up applicant, and Claude, who asks about her travel time",
+      "p2Titre": "Have the instructions written",
+      "p2Texte": "Claude writes the instructions for Claude Code. The rules come first: only addresses the company has published, no guessed address.",
+      "p2Alt": "The instructions written by Claude: a company search, published addresses only",
+      "p3Titre": "Search",
+      "p3Texte": "Claude Code reads your context, then the company pages, one by one, and writes the records.",
+      "p3Alt": "The lines of a Claude Code session: reading the context, then made-up company pages",
+      "p4Titre": "Sort",
+      "p4Texte": "One record per company, with a level from A to C and its reasons. Those left out keep their reason.",
+      "p4Alt": "Four records of made-up companies, rated A or C, two left out with their reason",
+      "p5Titre": "Check a fact",
+      "p5Texte": "A quote passes only if it appears word for word on the company page. The other is refused, with its reason.",
+      "p5Alt": "Two quotes from a made-up company page: one found, the other refused",
+      "p6Titre": "Write the email and the CV",
+      "p6Texte": "The email opens on the verified fact. The CV keeps its base, with one paragraph written for the company.",
+      "p6Alt": "A made-up application email quoting the workshop's page",
+      "p7Titre": "Follow up",
+      "p7Texte": "A single follow-up per company, prepared as a draft. You read it over and send it yourself.",
+      "p7Alt": "A made-up follow-up, prepared as a draft",
+      "origineTitre": "Where the method comes from",
+      "origineTexte": "From a first internship search, done with Claude in claude.ai, before the corrections that produced this method. Its figures are those of that first search, not a promise: 194 first emails, 16 human replies, 4 interviews.",
+      "origineSource": "Source: sent mailbox read in read-only mode on 12/10/2026, in the guide's working folder.",
+      "erreursTexte": "It also left mistakes: many emails, often alike, and inaccurate sentences about the applicant in some of them. The guide starts from there.",
+      "vousTitre": "What stays with you",
+      "vousTexte": "Reading each email and sending it yourself. The guide prepares drafts; nothing goes out on its own.",
+      "prerequis": "You will need a Claude plan that includes Claude Code: the free plan does not (claude.com/pricing, read on 24/11/2026). The method has only been used on Windows 11."
     }
   }
 }

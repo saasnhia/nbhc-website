@@ -4,7 +4,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import Film from "@/components/da/Film";
-import Recit from "@/components/da/Recit";
+import Devis3D from "@/components/da/Devis3D";
 import { LienSec } from "@/components/da/Blocs";
 import { breadcrumbSchema } from "@/lib/schema";
 import { metaPage } from "@/lib/meta";
@@ -72,31 +72,21 @@ export default async function PageDevizly({ params }: { params: Promise<{ locale
           <div className="conteneur">
             <h2 id="parcours" className="t-titre">{t("parcoursTitre")}</h2>
             <div style={{ marginTop: 40 }}>
-              <Recit>
-                <div className="recit-visuel">
-                  <div className="vues">
-                    {etapes.map((e, i) => (
-                      <div key={e.img} data-vue={i} className={e.ecran ? "ecran" : "doc"} style={{ alignSelf: "start" }}>
-                        <img src={e.img} width={e.w} height={e.h} alt={e.alt} loading="lazy" decoding="async" />
-                      </div>
-                    ))}
-                  </div>
-                  <p className="t-legende" style={{ marginTop: 10 }}>{t("parcoursLegende")}</p>
-                </div>
+              <Devis3D alt={t("d3Alt")} legende={t("parcoursLegende")}>
                 <ol style={{ listStyle: "none", padding: 0, margin: 0 }}>
                   {etapes.map((e, i) => (
-                    <li key={e.titre} className="recit-etape" style={{ padding: "8px 0 32px" }}>
+                    <li key={e.titre} className="d3-etape">
                       <p className="t-legende" style={{ fontWeight: 600, color: "var(--or-texte)" }}>{i + 1} / 4</p>
                       <h3 className="t-sous-titre" style={{ marginTop: 6, fontSize: "1.5rem" }}>{e.titre}</h3>
                       <p style={{ marginTop: 8, color: "var(--doux)", fontSize: "1.0625rem", maxWidth: "32em" }}>{e.texte}</p>
-                      <figure className="recit-mobile" style={{ margin: "16px 0 0" }}>
+                      <figure className="d3-mobile" style={{ margin: "16px 0 0" }}>
                         <div className={e.ecran ? "ecran" : "doc"}><img src={e.img} width={e.w} height={e.h} alt={e.alt} loading="lazy" decoding="async" /></div>
                         <figcaption className="t-legende" style={{ marginTop: 8 }}>{tc("demo")}</figcaption>
                       </figure>
                     </li>
                   ))}
                 </ol>
-              </Recit>
+              </Devis3D>
             </div>
           </div>
         </section>

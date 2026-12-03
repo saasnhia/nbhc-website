@@ -759,7 +759,8 @@
       "menu": "Ouvrir le menu",
       "fermer": "Fermer le menu",
       "accueil": "NBHC, accueil",
-      "principale": "Navigation principale"
+      "principale": "Navigation principale",
+      "guide": "Le guide"
     },
     "accueil": {
       "titre": "On construit le logiciel qui prépare ce que vous refaites à la main. Vous validez.",
@@ -767,7 +768,7 @@
       "cta2": "Essayer Devizly sans compte",
       "heroLegende": "Démonstration. Devizly, de la description au devis : l'interface et le document sont réels, l'agence et son client sont inventés.",
       "heroFilm": "Film de démonstration : une prestation est décrite dans Devizly, puis le devis apparaît ligne par ligne jusqu'au total.",
-      "offresTitre": "Deux produits, et le vôtre",
+      "offresTitre": "Nos produits, et le vôtre",
       "devizlyEtat": "Ouvert, sur devizly.fr",
       "devizlyPhrase": "La facturation intelligente pour agences, freelances et entreprises.",
       "devizlyTexte": "Vous décrivez la prestation, le devis est rédigé. Votre client le signe et règle l'acompte en ligne. La facture suit.",
@@ -806,7 +807,14 @@
       "metiersTitre": "Ce qu'un outil pourrait faire dans votre métier",
       "metiersChapeau": "Dix métiers décrits, avec ce qu'on construirait en premier.",
       "appelTitre": "Montrez-nous ce qui se refait à la main.",
-      "appelTexte": "30 minutes en visio. Si un outil peut le prendre en charge, on vous le dit. Sinon, on vous le dit aussi."
+      "appelTexte": "30 minutes en visio. Si un outil peut le prendre en charge, on vous le dit. Sinon, on vous le dit aussi.",
+      "d3Alt": "Un devis signé produit par Devizly, vu en volume, qui se tourne vers vous puis s'approche de l'encadré de signature.",
+      "guideEtat": "En préparation",
+      "guideNom": "Le guide",
+      "guidePhrase": "Candidater directement, avec Claude et Claude Code.",
+      "guideTexte": "Une méthode pour écrire à une entreprise à la fois, sur un fait vérifié de sa page. Pas encore en vente. Guide indépendant, sans lien avec Anthropic.",
+      "guideLien": "Voir le guide",
+      "guideLegende": "Exemple inventé. Une étape du guide, sur une candidate et un atelier fictifs."
     },
     "devizly": {
       "metaTitre": "Devizly : la facturation intelligente pour agences, freelances et entreprises",
@@ -846,7 +854,8 @@
       "pourquoiSource": "Source : impots.gouv.fr, « À partir de quand suis-je concerné par la réforme de la facturation ? », page modifiée le 16/01/2026, lue le 01/12/2026.",
       "appelTitre": "Essayez-le sur votre propre prestation.",
       "appelTexte": "La démonstration se fait sur devizly.fr, sans créer de compte.",
-      "pourquoiUrl": "https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation"
+      "pourquoiUrl": "https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation",
+      "d3Alt": "Un devis Devizly en volume : la feuille se redresse et ses lignes apparaissent, on la voit de trois quarts, de côté, signée, puis elle se retourne sur la facture marquée payée."
     },
     "vlogyz": {
       "metaTitre": "Vlogyz : le montage de vos vidéos parlées, préparé par l'IA",
@@ -868,7 +877,9 @@
       "v4Texte": "La vidéo sortira prête pour un téléphone.",
       "statut": "Vlogyz n'est pas encore ouvert au public. La liste d'attente est sur vlogyz.com.",
       "appelTitre": "Être prévenu à l'ouverture.",
-      "appelTexte": "L'inscription se fait sur vlogyz.com."
+      "appelTexte": "L'inscription se fait sur vlogyz.com.",
+      "t3Legende": "Démonstration. Le téléphone est dessiné ; son écran montre de vrais rendus du moteur de sous-titres de Vlogyz, sur une phrase inventée et un fond neutre.",
+      "t3Alt": "Un téléphone dessiné ; à l'écran, la phrase inventée « Aujourd'hui, on prépare une pâte » sous-titrée dans le style « {style} » de Vlogyz"
     },
     "surMesure": {
       "metaTitre": "Logiciel sur mesure pour TPE et PME, et le projet en cours",
@@ -931,6 +942,48 @@
       "entreprise": "NBHC",
       "metiers": "Métiers",
       "legal": "Informations légales"
+    },
+    "guide": {
+      "metaTitre": "Le guide : candidater directement, avec Claude et Claude Code",
+      "metaDescription": "Un guide en préparation chez NBHC : une méthode pour écrire à une entreprise à la fois, sur un fait vérifié de sa page, avec Claude et Claude Code. Guide indépendant, sans lien avec Anthropic.",
+      "etat": "En préparation",
+      "titre": "Le guide : candidater directement, avec Claude et Claude Code.",
+      "chapeau": "Une méthode pour écrire à une entreprise à la fois, sur un fait vérifié de sa page. Claude écrit la consigne, Claude Code cherche, trie et vérifie. Vous relisez, et c'est vous qui envoyez.",
+      "independant": "Guide indépendant, sans lien avec Anthropic. « Claude » et « Claude Code » désignent ici les outils qu'il emploie.",
+      "statut": "Le guide n'est pas encore en vente : ni prix ni date d'ouverture pour l'instant.",
+      "heroAlt": "Une étape du guide : deux citations d'une page d'entreprise, l'une retrouvée mot pour mot, l'autre refusée",
+      "heroLegende": "Exemple inventé. Une capture du guide : l'atelier et la candidate sont fictifs.",
+      "piecesTitre": "Une feuille, qui devient chaque pièce de la méthode",
+      "piecesChapeau": "Le guide suit une même candidature, de la première phrase à la relance. À chaque étape, la pièce qu'on a en main.",
+      "piecesLegende": "Exemple inventé. Captures du guide : la candidate, Camille Exemple, et les entreprises sont fictives.",
+      "p1Titre": "Raconter ce que vous cherchez",
+      "p1Texte": "Quelques phrases, comme à quelqu'un qui aide. Claude pose ses questions avant d'écrire quoi que ce soit.",
+      "p1Alt": "Un échange entre Camille, candidate inventée, et Claude, qui lui demande son temps de trajet",
+      "p2Titre": "Faire écrire la consigne",
+      "p2Texte": "Claude écrit la consigne pour Claude Code. Les règles passent d'abord : seulement les adresses publiées par l'entreprise, aucune adresse devinée.",
+      "p2Alt": "La consigne écrite par Claude : recherche d'entreprises, adresses publiées seulement",
+      "p3Titre": "Chercher",
+      "p3Texte": "Claude Code lit votre contexte, puis les pages des entreprises, une à une, et écrit les fiches.",
+      "p3Alt": "Les lignes d'une session de Claude Code : lecture du contexte, puis des pages d'entreprises inventées",
+      "p4Titre": "Trier",
+      "p4Texte": "Une fiche par entreprise, avec un niveau de A à C et ses raisons. Celles qui sortent de la liste gardent leur motif.",
+      "p4Alt": "Quatre fiches d'entreprises inventées, classées A ou C, deux écartées avec leur motif",
+      "p5Titre": "Vérifier un fait",
+      "p5Texte": "Une citation ne passe que si elle figure mot pour mot sur la page de l'entreprise. L'autre est refusée, avec sa raison.",
+      "p5Alt": "Deux citations d'une page d'entreprise inventée : l'une retrouvée, l'autre refusée",
+      "p6Titre": "Écrire le mail et le CV",
+      "p6Texte": "Le mail s'ouvre sur le fait vérifié. Le CV garde sa base, avec un paragraphe écrit pour l'entreprise.",
+      "p6Alt": "Un mail de candidature inventé, qui cite la page de l'atelier",
+      "p7Titre": "Suivre et relancer",
+      "p7Texte": "Une seule relance par entreprise, préparée en brouillon. Vous la relisez et l'envoyez vous-même.",
+      "p7Alt": "Une relance inventée, préparée en brouillon",
+      "origineTitre": "D'où vient la méthode",
+      "origineTexte": "D'une première recherche de stage, faite avec Claude dans claude.ai, avant les corrections qui ont donné cette méthode. Ses chiffres sont ceux de cette première recherche, pas une promesse : 194 premiers envois, 16 réponses humaines, 4 entretiens.",
+      "origineSource": "Source : boîte d'envoi relevée en lecture seule le 12/10/2026, dans le dossier de travail du guide.",
+      "erreursTexte": "Elle a aussi laissé des erreurs : beaucoup d'envois, souvent semblables, et des phrases inexactes sur le candidat dans une partie des mails. Le guide part de là.",
+      "vousTitre": "Ce qui reste à vous",
+      "vousTexte": "Relire chaque mail et l'envoyer vous-même. Le guide prépare des brouillons ; rien ne part tout seul.",
+      "prerequis": "Il faudra un abonnement Claude qui comprend Claude Code : l'offre gratuite ne le comprend pas (claude.com/pricing, lu le 24/11/2026). La méthode n'a été employée que sous Windows 11."
     }
   }
 }

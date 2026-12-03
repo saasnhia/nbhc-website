@@ -12,6 +12,7 @@ const pages: PageDef[] = [
   { path: "", changeFrequency: "weekly", priority: 1 },
   { path: "/devizly", changeFrequency: "monthly", priority: 0.9 },
   { path: "/vlogyz", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/guide", changeFrequency: "monthly", priority: 0.7 },
   { path: "/sur-mesure", changeFrequency: "monthly", priority: 0.9 },
   { path: "/methode", changeFrequency: "monthly", priority: 0.8 },
   { path: "/automatisation-salle-de-sport", changeFrequency: "monthly", priority: 0.9 },
