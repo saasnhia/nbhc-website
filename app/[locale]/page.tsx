@@ -49,7 +49,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <Nav />
       <main style={{ paddingTop: 64 }}>
         {/* 1. La position, et le produit au centre */}
-        <section className="section hero-ambiance" style={{ paddingTop: 40 }}>
+        <section className="section" style={{ paddingTop: 40 }}>
           <div className="conteneur grid items-center gap-10 min-[900px]:grid-cols-[1.05fr_1fr] min-[900px]:gap-14">
             <div className="hero-texte">
               <h1 className="t-display">{t("titre")}</h1>

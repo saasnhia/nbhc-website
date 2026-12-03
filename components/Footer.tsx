@@ -64,7 +64,6 @@ export default function Footer() {
           <div>
             <Logo variant="footer" />
             <p className="t-legende" style={{ marginTop: 12, maxWidth: "24em" }}>{td("pied.tagline")}</p>
-            <p className="t-legende" style={{ marginTop: 8, maxWidth: "24em" }}>{td("pied.ia")}</p>
           </div>
           <Colonne titre={td("pied.produits")} liens={produits} />
           <Colonne titre={td("pied.entreprise")} liens={nbhc} />
