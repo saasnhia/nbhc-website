@@ -14,7 +14,7 @@ import { useEffect, useRef } from "react";
 type Cle = {
   p: number;   // position dans le récit, de 0 à 1
   rx: number; ry: number; rz: number; // rotation de la « caméra », en degrés
-  s: number;   // échelle (≥ 2,1 pour un gros plan : texte ≥ 12 px à 900 px de haut)
+  s: number;   // échelle (1,9 en gros plan : la largeur utile tient dans le cadre, corps de 9 pt ≈ 12,6 px)
   fx: number; fy: number; // point visé sur la feuille (fractions de la page A4)
   rev: number;  // lignes du devis révélées (0 à 1)
   sig: number;  // le devis signé remplace l'envoyé (0 à 1)
@@ -24,9 +24,9 @@ type Cle = {
 
 // Points visés, relevés sur la page A4 rendue (fractions de largeur et de hauteur).
 const CENTRE = { fx: 0.5, fy: 0.5 };
-const LIGNES = { fx: 0.4, fy: 0.46 };
-const TOTAL = { fx: 0.74, fy: 0.62 };
-const SIGNATURE = { fx: 0.34, fy: 0.77 };
+const LIGNES = { fx: 0.52, fy: 0.46 };
+const TOTAL = { fx: 0.6, fy: 0.6 };
+const SIGNATURE = { fx: 0.5, fy: 0.71 };
 const PAYEE = { fx: 0.5, fy: 0.79 };
 
 const base = { rx: 0, ry: 0, rz: 0, s: 1, ...CENTRE, rev: 1, sig: 0, flip: 0, desc: 0 };
@@ -37,18 +37,18 @@ const CLES: Cle[] = [
   { ...base, p: 0.18, rx: 30, rz: -4, s: 0.92, rev: 0.05, desc: 0 },
   // 2. Le devis se rédige : elle se redresse, les lignes apparaissent, puis gros plans.
   { ...base, p: 0.24, rev: 0.15 },
-  { ...base, p: 0.33, s: 2.2, ...LIGNES, rev: 1 },
-  { ...base, p: 0.42, s: 2.3, ...TOTAL },
+  { ...base, p: 0.33, s: 1.6, ...LIGNES, rev: 1 },
+  { ...base, p: 0.42, s: 1.9, ...TOTAL },
   // 3. Envoyé, puis signé : trois quarts gauche, la tranche (de côté), trois quarts droite.
   { ...base, p: 0.5, ry: -34, rx: 6, s: 0.92 },
   { ...base, p: 0.56, ry: -86, s: 0.9 },
   { ...base, p: 0.6, ry: -86, s: 0.9, sig: 1 },
   { ...base, p: 0.66, ry: 30, rx: 4, s: 0.92, sig: 1 },
-  { ...base, p: 0.74, s: 2.2, ...SIGNATURE, sig: 1 },
+  { ...base, p: 0.74, s: 1.6, ...SIGNATURE, sig: 1 },
   // 4. La facture suit : le devis se retourne (on voit son dos) et découvre la facture payée.
   { ...base, p: 0.8, s: 0.9, sig: 1, ry: 8 },
   { ...base, p: 0.88, s: 0.86, sig: 1, flip: 180, ry: 8 },
-  { ...base, p: 1.0, s: 2.1, ...PAYEE, sig: 1, flip: 180 },
+  { ...base, p: 1.0, s: 1.9, ...PAYEE, sig: 1, flip: 180 },
 ];
 
 // Facteur de mise en page (voir .d3-camera dans globals.css).
@@ -60,8 +60,8 @@ const doux = (t: number) => t * t * (3 - 2 * t);
 const APERCU: Cle[] = [
   { ...base, p: 0.0, ry: 32, rx: 10, rz: -4, s: 0.9, sig: 1 },
   { ...base, p: 0.45, sig: 1 },
-  { ...base, p: 0.85, s: 2.5, ...SIGNATURE, sig: 1 },
-  { ...base, p: 1.0, s: 2.5, ...SIGNATURE, sig: 1 },
+  { ...base, p: 0.85, s: 1.8, ...SIGNATURE, sig: 1 },
+  { ...base, p: 1.0, s: 1.8, ...SIGNATURE, sig: 1 },
 ];
 
 function etat(p: number, CLES: Cle[]): Cle {

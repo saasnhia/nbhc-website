@@ -877,9 +877,7 @@
       "v4Texte": "La vidéo sortira prête pour un téléphone.",
       "statut": "Vlogyz n'est pas encore ouvert au public. La liste d'attente est sur vlogyz.com.",
       "appelTitre": "Être prévenu à l'ouverture.",
-      "appelTexte": "L'inscription se fait sur vlogyz.com.",
-      "t3Legende": "Démonstration. Le téléphone est dessiné ; son écran montre de vrais rendus du moteur de sous-titres de Vlogyz, sur une phrase inventée et un fond neutre.",
-      "t3Alt": "Un téléphone dessiné ; à l'écran, la phrase inventée « Aujourd'hui, on prépare une pâte » sous-titrée dans le style « {style} » de Vlogyz"
+      "appelTexte": "L'inscription se fait sur vlogyz.com."
     },
     "surMesure": {
       "metaTitre": "Logiciel sur mesure pour TPE et PME, et le projet en cours",

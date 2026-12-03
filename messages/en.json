@@ -877,9 +877,7 @@
       "v4Texte": "The video will come out ready for a phone.",
       "statut": "Vlogyz is not open to the public yet. The waitlist is on vlogyz.com.",
       "appelTitre": "Be told when it opens.",
-      "appelTexte": "Sign-up happens on vlogyz.com.",
-      "t3Legende": "Demonstration. The phone is drawn; its screen shows real renders from Vlogyz's subtitle engine, on a made-up sentence and a neutral background.",
-      "t3Alt": "A drawn phone; on screen, the made-up French sentence “Aujourd'hui, on prépare une pâte” subtitled in Vlogyz's “{style}” style"
+      "appelTexte": "Sign-up happens on vlogyz.com."
     },
     "surMesure": {
       "metaTitre": "Custom software for small companies, and the project under way",
