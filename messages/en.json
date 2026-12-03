@@ -759,8 +759,7 @@
       "menu": "Open the menu",
       "fermer": "Close the menu",
       "accueil": "NBHC, home",
-      "principale": "Main navigation",
-      "guide": "The guide"
+      "principale": "Main navigation"
     },
     "accueil": {
       "titre": "We build the software that prepares what you redo by hand. You sign off.",
@@ -808,13 +807,7 @@
       "metiersChapeau": "Ten trades described, with what we would build first.",
       "appelTitre": "Show us what gets redone by hand.",
       "appelTexte": "30 minutes by video call. If a tool can take it on, we tell you. If not, we tell you too.",
-      "d3Alt": "A signed quote produced by Devizly, seen in 3D, turning towards you then moving in on the signature box.",
-      "guideEtat": "In preparation",
-      "guideNom": "The guide",
-      "guidePhrase": "Applying directly, with Claude and Claude Code.",
-      "guideTexte": "A method to write to one company at a time, on a verified fact from its page. Not on sale yet. An independent guide, not affiliated with Anthropic.",
-      "guideLien": "See the guide",
-      "guideLegende": "Made-up example. A step of the guide, in French, on a fictional applicant and workshop."
+      "d3Alt": "A signed quote produced by Devizly, seen in 3D, turning towards you then moving in on the signature box."
     },
     "devizly": {
       "metaTitre": "Devizly: smart invoicing for agencies, freelancers and businesses",
@@ -939,11 +932,14 @@
       "produits": "Products",
       "entreprise": "NBHC",
       "metiers": "Trades",
-      "legal": "Legal"
+      "legal": "Legal",
+      "guide": "The guide, for students (in preparation)"
     },
     "guide": {
       "metaTitre": "The guide: applying directly, with Claude and Claude Code",
-      "metaDescription": "A guide in preparation at NBHC: a method to write to one company at a time, on a verified fact from its page, with Claude and Claude Code. Independent guide, not affiliated with Anthropic.",
+      "metaDescription": "For students looking for an internship or a work-study placement: a method, in preparation, to write to one company at a time, on a verified fact from its page, with Claude and Claude Code. Independent guide, not affiliated with Anthropic.",
+      "public": "For students looking for an internship or a work-study placement.",
+      "pourquoi": "NBHC publishes this guide. It follows the principle shown on our home page: the tool prepares, you read it over and you decide.",
       "etat": "In preparation",
       "titre": "The guide: applying directly, with Claude and Claude Code.",
       "chapeau": "A method to write to one company at a time, on a verified fact from its page. Claude writes the instructions, Claude Code searches, sorts and checks. You read it over, and you are the one who sends.",
@@ -951,7 +947,7 @@
       "statut": "The guide is not on sale yet: no price and no opening date for now.",
       "heroAlt": "A step of the guide: two quotes from a company page, one found word for word, the other refused",
       "heroLegende": "Made-up example. A screenshot of the guide, in French: the workshop and the applicant are fictional.",
-      "piecesTitre": "One sheet, which becomes each piece of the method",
+      "piecesTitre": "Seven pieces, from the first sentence to the follow-up",
       "piecesChapeau": "The guide follows a single application, from the first sentence to the follow-up. At each step, the piece in hand.",
       "piecesLegende": "Made-up example. Screenshots of the guide, in French: the applicant, Camille Exemple, and the companies are fictional.",
       "p1Titre": "Say what you are looking for",
@@ -975,13 +971,9 @@
       "p7Titre": "Follow up",
       "p7Texte": "A single follow-up per company, prepared as a draft. You read it over and send it yourself.",
       "p7Alt": "A made-up follow-up, prepared as a draft",
-      "origineTitre": "Where the method comes from",
-      "origineTexte": "From a first internship search, done with Claude in claude.ai, before the corrections that produced this method. Its figures are those of that first search, not a promise: 194 first emails, 16 human replies, 4 interviews.",
-      "origineSource": "Source: sent mailbox read in read-only mode on 12/10/2026, in the guide's working folder.",
-      "erreursTexte": "It also left mistakes: many emails, often alike, and inaccurate sentences about the applicant in some of them. The guide starts from there.",
       "vousTitre": "What stays with you",
       "vousTexte": "Reading each email and sending it yourself. The guide prepares drafts; nothing goes out on its own.",
-      "prerequis": "You will need a Claude plan that includes Claude Code: the free plan does not (claude.com/pricing, read on 24/11/2026). The method has only been used on Windows 11."
+      "prerequis": "You will need a Claude plan that includes Claude Code: the free plan does not (claude.com/pricing, read on 03/12/2026). The method has only been used on Windows 11."
     }
   }
 }

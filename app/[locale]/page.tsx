@@ -112,19 +112,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 <div style={{ marginTop: 12 }}><LienSec href="/sur-mesure">{t("surMesureLien")}</LienSec></div>
               </article>
             </div>
-            <article className="grid items-center gap-8 min-[900px]:grid-cols-[1fr_1.1fr] min-[900px]:gap-14" style={{ marginTop: 56, paddingTop: 40, borderTop: "1px solid var(--ligne-forte)" }}>
-              <div>
-                <p className="etat">{t("guideEtat")}</p>
-                <h3 className="t-sous-titre" style={{ marginTop: 10, fontSize: "1.5rem", fontFamily: "var(--font-titre)", fontWeight: 560 }}>{t("guideNom")}</h3>
-                <p style={{ marginTop: 6, fontWeight: 600 }}>{t("guidePhrase")}</p>
-                <p style={{ marginTop: 6, color: "var(--doux)" }}>{t("guideTexte")}</p>
-                <div style={{ marginTop: 12 }}><LienSec href="/guide">{t("guideLien")}</LienSec></div>
-              </div>
-              <figure style={{ margin: 0 }}>
-                <img className="gros-plan" src="/da/guide/piece-5-grand.webp" width={541} height={256} alt={fr ? "Une étape du guide : deux citations d'une page d'entreprise, l'une retrouvée mot pour mot, l'autre refusée" : "A step of the guide: two quotes from a company page, one found word for word, the other refused"} loading="lazy" decoding="async" />
-                <figcaption className="t-legende" style={{ marginTop: 10 }}>{t("guideLegende")}</figcaption>
-              </figure>
-            </article>
           </div>
         </section>
 

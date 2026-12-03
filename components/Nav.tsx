@@ -45,7 +45,6 @@ export default function Nav() {
   const liens = [
     { href: "/devizly", label: t("devizly") },
     { href: "/vlogyz", label: t("vlogyz") },
-    { href: "/guide", label: t("guide") },
     { href: "/sur-mesure", label: t("surMesure") },
     { href: "/methode", label: t("methode") },
     { href: "/#metiers", label: t("metiers") },

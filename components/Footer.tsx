@@ -37,8 +37,8 @@ export default function Footer() {
   const produits: Lien[] = [
     { href: "/devizly", label: "Devizly" },
     { href: "/vlogyz", label: "Vlogyz" },
-    { href: "/guide", label: td("nav.guide") },
     { href: "/sur-mesure", label: td("nav.surMesure") },
+    { href: "/guide", label: td("pied.guide") },
   ];
   const nbhc: Lien[] = [
     { href: "/methode", label: td("nav.methode") },
