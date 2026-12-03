@@ -107,3 +107,13 @@ fichiers, jamais au niveau global.
 chaque fois. **Pathspec explicite, jamais `git add -A`.**
 **Rien en production n8n sans GO.**
 **Un agent ne juge jamais son propre travail.**
+
+## Décisions du fondateur du 03/12/2026 (chantier DA, branche `da/refonte-2026`)
+
+Elles complètent ce fichier ; le détail est dans `C:\finpilote\outil-stage\nbhc-da\REGLES_AGENTS.md`.
+
+- **G1 (03/12/2026) — le guide entre sur nbhc.fr** (section d'accueil + page FR/EN), à la place d'internbullet. Il garde les règles de son propre `CLAUDE.md` : **son nom n'est pas choisi** (jamais « Nom à choisir » en public, on le décrit) ; « Claude » seulement pour décrire, avec « Guide indépendant, sans lien avec Anthropic » ; « en préparation », **ni prix ni lien d'achat** ; chiffres seulement depuis `GUIDE_METHODE.md`, ceux de la première recherche présentés comme tels ; le stage jamais attribué à Claude Code, aucun taux ; **aucun visage**, ni nom, ni ville, ni pays du narrateur ; visuels = captures existantes du guide (jeu fictif Camille Exemple, Léa Martin).
+- **G2 (03/12/2026) — images générées (Higgsfield) pour l'ambiance seulement** : fonds, textures, mouvement abstrait. **Jamais** une interface, un document, du texte, un chiffre, une personne, un visage, un client, un logo, un lieu identifiable, ni un « résultat » ; jamais présentées comme une capture.
+- **G3 (03/12/2026) — effet « waouh » permis** (héros, récit au scroll, 3D) **dans les budgets** : Lighthouse mobile perf ≥ 95, a11y et BP 100, CLS 0 ; vidéos ≤ 2 Mo ; mouvement réduit = version fixe complète. Ce qui ne tient pas sur téléphone reste sur ordinateur.
+- **G4 (03/12/2026) — plan 3D** : le vrai PDF Devizly rendu à 4x comme texture, **jamais redessiné ni généré**. Plan : `outil-stage\nbhc-da\PIPELINE_3D.md`.
+- **G5 (03/12/2026) — l'état des produits ne change pas** : Devizly ouvert (aucun prix ici), Vlogyz en liste d'attente, Worthifast sans trace, le projet de l'agence au futur et inventé, « NBHC n'a pas encore de client livré en sur-mesure ».
