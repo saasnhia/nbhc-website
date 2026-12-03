@@ -49,7 +49,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         {/* 1. La position, et le produit au centre */}
         <section className="section" style={{ paddingTop: 40 }}>
           <div className="conteneur grid items-center gap-10 min-[900px]:grid-cols-[1.05fr_1fr] min-[900px]:gap-14">
-            <div>
+            <div className="hero-texte">
               <h1 className="t-display">{t("titre")}</h1>
               <p className="t-chapeau" style={{ marginTop: 20 }}>{t("chapeau")}</p>
               <div className="flex flex-wrap items-center gap-x-6 gap-y-2" style={{ marginTop: 28 }}>
@@ -57,6 +57,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 <LienSec href="https://devizly.fr/demo" externe>{t("cta2")}</LienSec>
               </div>
               <p className="t-legende" style={{ marginTop: 10 }}>{tc("ctaNote")}</p>
+              <figure className="hero-apercu" style={{ margin: 0 }}>
+                <img src="/da/devizly-total.webp" width={960} height={340} alt={fr ? "Le total d'un devis produit par Devizly : 7 080,00 € TTC" : "The total of a quote produced by Devizly: €7,080.00 incl. VAT"} loading="lazy" decoding="async" />
+                <figcaption className="t-legende" style={{ marginTop: 6 }}>{tc("demo")} {fr ? "Un devis Devizly, client inventé." : "A Devizly quote, made-up client."}</figcaption>
+              </figure>
             </div>
             <figure style={{ margin: 0 }}>
               <Film nom="F1" description={t("heroFilm")} pause={tc("pause")} lire={tc("lire")} eager />

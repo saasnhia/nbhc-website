@@ -279,3 +279,13 @@ button:focus-visible,
 
 /* Gros plan : une capture lisible, coins à 10 px, sans plateau sous 900 px. */
 .gros-plan { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--ligne); background: var(--feuille); }
+
+/* Premier écran sur téléphone : le titre, l'appel et un gros plan réel, petit ;
+   le film commence juste sous la ligne de flottaison (le texte reste l'élément
+   le plus grand du premier écran). Au-dessus de 900 px, rien ne change. */
+@media (max-width: 899px) {
+  .hero-texte { min-height: calc(100svh - 104px); display: flex; flex-direction: column; }
+  .hero-apercu { margin-top: auto; padding-top: 24px; }
+  .hero-apercu img { width: 100%; max-width: 300px; height: auto; border-radius: 8px; border: 1px solid var(--ligne); background: #fff; }
+}
+@media (min-width: 900px) { .hero-apercu { display: none; } }

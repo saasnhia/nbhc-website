@@ -27,7 +27,7 @@ export default async function PageVlogyz({ params }: { params: Promise<{ locale:
       <main style={{ paddingTop: 64 }}>
         <section className="section" style={{ paddingTop: 40 }}>
           <div className="conteneur grid items-center gap-10 min-[900px]:grid-cols-[1fr_1fr] min-[900px]:gap-14">
-            <div>
+            <div className="hero-texte">
               <p className="etat">{t("etat")}</p>
               <h1 className="t-display" style={{ marginTop: 14 }}>{t("titre")}</h1>
               <p className="t-chapeau" style={{ marginTop: 20 }}>{t("chapeau")}</p>

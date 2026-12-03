@@ -40,25 +40,36 @@ export default function Film({ nom, description, pause, lire, vertical = true, e
     const telephone = vertical && window.matchMedia("(max-width: 899px)").matches;
     const src = `/da/${nom}-${telephone ? "916" : "169"}.mp4`;
 
+    /* Aucune vidéo ne se charge avant que la page soit chargée et l'affiche
+       peinte : l'affiche reste l'élément le plus grand, et le film ne retarde
+       rien (LCP). Ensuite seulement, la vidéo suit l'approche de l'écran. */
+    let pret = false;
+    let aVue = false;
+    const lancer = () => {
+      if (sobre && !v.getAttribute("src")) return;
+      if (!v.getAttribute("src")) { v.setAttribute("src", src); v.load(); }
+      if (!arretVoulu.current) v.play().catch(() => {});
+    };
     const io = new IntersectionObserver(
       ([e]) => {
-        if (e.isIntersecting) {
-          // Mouvement réduit ou économiseur de données : rien ne se charge sans un clic.
-          if (sobre && !v.getAttribute("src")) return;
-          if (!v.getAttribute("src")) { v.setAttribute("src", src); v.load(); }
-          if (!arretVoulu.current) v.play().catch(() => {});
-        } else {
-          v.pause();
-        }
+        aVue = e.isIntersecting;
+        if (e.isIntersecting) { if (pret) lancer(); }
+        else v.pause();
       },
       { rootMargin: "0px 0px 160px 0px" }
     );
     io.observe(c);
+    let minuteur = 0;
+    const armer = () => { minuteur = window.setTimeout(() => { pret = true; if (aVue) lancer(); }, 1500); };
+    if (document.readyState === "complete") armer();
+    else window.addEventListener("load", armer, { once: true });
     const surLecture = () => { setJoue(true); setVisible(true); };
     const surPause = () => setJoue(false);
     v.addEventListener("playing", surLecture);
     v.addEventListener("pause", surPause);
     return () => {
+      window.clearTimeout(minuteur);
+      window.removeEventListener("load", armer);
       io.disconnect();
       v.removeEventListener("playing", surLecture);
       v.removeEventListener("pause", surPause);

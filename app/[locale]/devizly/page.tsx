@@ -48,12 +48,18 @@ export default async function PageDevizly({ params }: { params: Promise<{ locale
       <main style={{ paddingTop: 64 }}>
         <section className="section" style={{ paddingTop: 40 }}>
           <div className="conteneur">
+            <div className="hero-texte">
             <p className="etat">{t("etat")}</p>
             <h1 className="t-display" style={{ marginTop: 14, maxWidth: "16em" }}>{t("titre")}</h1>
             <p className="t-chapeau" style={{ marginTop: 20 }}>{t("chapeau")}</p>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2" style={{ marginTop: 28 }}>
               <a href="https://devizly.fr/demo" target="_blank" rel="noopener noreferrer" className="bouton">{t("cta")}</a>
               <LienSec href="https://devizly.fr" externe>{t("cta2")}</LienSec>
+            </div>
+            <figure className="hero-apercu" style={{ margin: 0 }}>
+              <img src="/da/devizly-total.webp" width={960} height={340} alt={fr ? "Le total d'un devis produit par Devizly : 7 080,00 € TTC" : "The total of a quote produced by Devizly: €7,080.00 incl. VAT"} loading="lazy" decoding="async" />
+              <figcaption className="t-legende" style={{ marginTop: 6 }}>{tc("demo")} {fr ? "Un devis Devizly, client inventé." : "A Devizly quote, made-up client."}</figcaption>
+            </figure>
             </div>
             <figure style={{ margin: "40px 0 0" }}>
               <Film nom="F1" description={t("film1")} pause={tc("pause")} lire={tc("lire")} eager />
