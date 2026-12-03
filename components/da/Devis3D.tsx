@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { K, etat, cadrer, lumieres, eclairer, ombrer, type Camera } from "./volume";
 
 /* LE DEVIS EN 3D (pilote du plan 3D, 03/12/2026).
    L'objet est une vraie sortie de Devizly : le PDF du devis DEV-0042, rendu à
@@ -9,13 +10,10 @@ import { useEffect, useRef } from "react";
    quarts, de côté (l'épaisseur), de dos et de dessus sont de vraies vues.
    Le mouvement est du CSS 3D piloté par la position de défilement : aucun
    moteur 3D, aucune bibliothèque. Sous 900 px ou en mouvement réduit, rien ne
-   bouge : la page montre l'image finale fixe et les gros plans, lisibles. */
+   bouge : la page montre l'image finale fixe et les gros plans, lisibles.
+   Lumière, ombre de contact et épaisseur (H3) : voir volume.ts. */
 
-type Cle = {
-  p: number;   // position dans le récit, de 0 à 1
-  rx: number; ry: number; rz: number; // rotation de la « caméra », en degrés
-  s: number;   // échelle (1,9 en gros plan : la largeur utile tient dans le cadre, corps de 9 pt ≈ 12,6 px)
-  fx: number; fy: number; // point visé sur la feuille (fractions de la page A4)
+type Cle = Camera & {
   rev: number;  // lignes du devis révélées (0 à 1)
   sig: number;  // le devis signé remplace l'envoyé (0 à 1)
   flip: number; // le devis se retourne et découvre la facture (0 à 180)
@@ -40,10 +38,10 @@ const CLES: Cle[] = [
   { ...base, p: 0.33, s: 1.6, ...LIGNES, rev: 1 },
   { ...base, p: 0.42, s: 1.9, ...TOTAL },
   // 3. Envoyé, puis signé : trois quarts gauche, la tranche (de côté), trois quarts droite.
-  { ...base, p: 0.5, ry: -34, rx: 6, s: 0.92 },
+  { ...base, p: 0.5, ry: -42, rx: 8, rz: -2, s: 0.92 },
   { ...base, p: 0.56, ry: -86, s: 0.9 },
   { ...base, p: 0.6, ry: -86, s: 0.9, sig: 1 },
-  { ...base, p: 0.66, ry: 30, rx: 4, s: 0.92, sig: 1 },
+  { ...base, p: 0.66, ry: 38, rx: 6, rz: 2, s: 0.92, sig: 1 },
   { ...base, p: 0.74, s: 1.6, ...SIGNATURE, sig: 1 },
   // 4. La facture suit : le devis se retourne (on voit son dos) et découvre la facture payée.
   { ...base, p: 0.8, s: 0.9, sig: 1, ry: 8 },
@@ -51,33 +49,13 @@ const CLES: Cle[] = [
   { ...base, p: 1.0, s: 1.9, ...PAYEE, sig: 1, flip: 180 },
 ];
 
-// Facteur de mise en page (voir .d3-camera dans globals.css).
-const K = 2.5;
-
-const doux = (t: number) => t * t * (3 - 2 * t);
-
 // Accueil : trois quarts droite, puis de face, puis gros plan sur la signature.
 const APERCU: Cle[] = [
-  { ...base, p: 0.0, ry: 32, rx: 10, rz: -4, s: 0.9, sig: 1 },
+  { ...base, p: 0.0, ry: 40, rx: 12, rz: -4, s: 0.9, sig: 1 },
   { ...base, p: 0.45, sig: 1 },
   { ...base, p: 0.85, s: 1.8, ...SIGNATURE, sig: 1 },
   { ...base, p: 1.0, s: 1.8, ...SIGNATURE, sig: 1 },
 ];
-
-function etat(p: number, CLES: Cle[]): Cle {
-  if (p <= CLES[0].p) return CLES[0];
-  for (let i = 1; i < CLES.length; i++) {
-    const b = CLES[i];
-    if (p <= b.p) {
-      const a = CLES[i - 1];
-      const t = doux((p - a.p) / (b.p - a.p));
-      const o = { ...b };
-      (Object.keys(b) as (keyof Cle)[]).forEach((k) => { o[k] = a[k] + (b[k] - a[k]) * t; });
-      return o;
-    }
-  }
-  return CLES[CLES.length - 1];
-}
 
 type Props = {
   alt: string;           // décrit ce que montre l'objet, pour les lecteurs d'écran
@@ -108,6 +86,8 @@ export default function Devis3D({ alt, legende, apercu = false, children }: Prop
     const cache = sc.querySelector<HTMLElement>(".d3-cache");
     const desc = sc.querySelector<HTMLElement>(".d3-desc");
     const facture = sc.querySelector<HTMLElement>(".d3-facture");
+    const lum = lumieres(sc);
+    const eclaires = [...lum.ombrage, ...lum.ombrageDos, ...lum.reflet, lum.ombre];
 
     const poser = () => {
       raf = 0;
@@ -119,11 +99,12 @@ export default function Devis3D({ alt, legende, apercu = false, children }: Prop
         ? Math.min(1, Math.max(0, (vh - b.top) / (vh + b.height * 0.4)))
         : Math.min(1, Math.max(0, -b.top / Math.max(1, b.height - vh)));
       const e = etat(p, apercu ? APERCU : CLES);
-      const fh = feuille.offsetHeight;
-      const fw = fh / 1.4146;
-      const tx = (0.5 - e.fx) * fw * (e.s / K), ty = (0.5 - e.fy) * fh * (e.s / K);
-      camera.style.transform = `translate(-50%, -50%) translate3d(${tx.toFixed(1)}px, ${ty.toFixed(1)}px, 0) scale(${(e.s / K).toFixed(4)}) rotateX(${e.rx.toFixed(2)}deg) rotateY(${e.ry.toFixed(2)}deg) rotateZ(${e.rz.toFixed(2)}deg)`;
-      devis.style.transform = `translateZ(${(e.flip > 0 ? 2 + e.flip / 6 : 2).toFixed(1)}px) rotateY(${(-e.flip).toFixed(1)}deg)`;
+      const { tx, ty } = cadrer(camera, feuille, 1.4146, e);
+      devis.style.transform = `translateZ(${(e.flip > 0 ? 7 + e.flip / 5 : 7).toFixed(1)}px) rotateY(${(-e.flip).toFixed(1)}deg)`;
+      // faces, dans l'ordre du DOM : la facture (dessous), puis le devis (qui se retourne)
+      eclairer(lum, apercu ? 0 : 1, e.rx, e.ry - e.flip);
+      if (!apercu) eclairer(lum, 0, e.rx, e.ry);
+      ombrer(lum, e, tx, ty);
       if (signe) signe.style.opacity = e.sig.toFixed(3);
       if (cache) cache.style.transform = `scaleY(${(1 - e.rev).toFixed(3)})`;
       if (desc) desc.style.opacity = e.desc.toFixed(3);
@@ -140,7 +121,7 @@ export default function Devis3D({ alt, legende, apercu = false, children }: Prop
         window.removeEventListener("scroll", demander);
         window.removeEventListener("resize", demander);
         sc.removeAttribute("data-anime");
-        [camera, devis, signe, cache, desc, facture].forEach((el) => el?.removeAttribute("style"));
+        [camera, devis, signe, cache, desc, facture, ...eclaires].forEach((el) => el?.removeAttribute("style"));
       }
     };
     brancher();
@@ -157,7 +138,7 @@ export default function Devis3D({ alt, legende, apercu = false, children }: Prop
   const feuille = (classe: string, faces: React.ReactNode) => (
     <div className={`d3-feuille ${classe}`}>
       {faces}
-      <div className="d3-dos" />
+      <div className="d3-dos"><span className="v-ombrage-dos" /></div>
       <div className="d3-tranche d3-haut" />
       <div className="d3-tranche d3-bas" />
       <div className="d3-tranche d3-gauche" />
@@ -169,13 +150,20 @@ export default function Devis3D({ alt, legende, apercu = false, children }: Prop
     <div ref={racine} className={apercu ? "d3 d3-apercu" : "d3"}>
       <figure className="d3-figure" style={{ margin: 0 }}>
         <div ref={scene} className="d3-scene" role="img" aria-label={alt}>
+          <span className="v-ombre" aria-hidden="true" />
           <div className="d3-camera">
-            {!apercu && feuille("d3-facture", <img className="d3-recto" {...IMG("facture-payee")} sizes={sizes} width={900} height={1273} alt="" loading="lazy" decoding="async" />)}
+            {!apercu && feuille("d3-facture", (
+              <div className="d3-recto">
+                <img {...IMG("facture-payee")} sizes={sizes} width={900} height={1273} alt="" loading="lazy" decoding="async" />
+                <span className="v-ombrage" /><span className="v-reflet" />
+              </div>
+            ))}
             {feuille("d3-devis", (
               <div className="d3-recto">
                 {!apercu && <img {...IMG("devis-envoye")} sizes={sizes} width={900} height={1273} alt="" loading="lazy" decoding="async" />}
                 <img className="d3-signe" {...IMG("devis-signe")} sizes={sizes} width={900} height={1273} alt="" loading="lazy" decoding="async" />
                 {!apercu && <span className="d3-cache" />}
+                <span className="v-ombrage" /><span className="v-reflet" />
               </div>
             ))}
           </div>

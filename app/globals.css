@@ -290,28 +290,37 @@ button:focus-visible,
 }
 @media (min-width: 900px) { .hero-apercu { display: none; } }
 
-/* ─── Le devis en 3D (pilote du plan 3D, 03/12/2026) ───────────────────────
+/* ─── Le devis en 3D (pilote du plan 3D, 03/12/2026 ; H3 : lumière, ombre, épaisseur) ──
    Une vraie feuille : recto (le PDF réel rendu à 4x), verso, quatre tranches
-   de 3 px. CSS 3D seulement ; le script ne pose que des transformations. */
-.d3-scene { position: relative; height: min(78vh, 720px); perspective: 1800px; overflow: hidden; border-radius: 20px; background: var(--papier); border: 1px solid var(--ligne); }
+   de 10 px (4 px à l'écran). CSS 3D seulement ; le script ne pose que des
+   transformations et des opacités. Moteur commun : components/da/volume.ts. */
+.d3-scene { position: relative; height: min(78vh, 720px); perspective: 1200px; overflow: hidden; border-radius: 20px; background: var(--papier); border: 1px solid var(--ligne); }
 .d3-apercu .d3-scene { height: 520px; }
 /* La feuille est mise en page à 2,5 fois sa taille et réduite par l'échelle :
    les gros plans restent nets (une couche agrandie serait floue). */
-.d3-camera { position: absolute; left: 50%; top: 50%; height: 215%; aspect-ratio: 1 / 1.4146; transform-style: preserve-3d; transform: translate(-50%, -50%) scale(0.4); }
+.d3-camera { position: absolute; left: 50%; top: 50%; height: 215%; aspect-ratio: var(--ratio, 1 / 1.4146); transform-style: preserve-3d; transform: translate(-50%, -50%) scale(0.4); }
 .d3-feuille { position: absolute; inset: 0; transform-style: preserve-3d; }
-.d3-devis { transform: translateZ(2px); transform-origin: 0 50%; }
-.d3-facture { transform: translateZ(-2px); }
-.d3-recto, .d3-dos { position: absolute; inset: 0; backface-visibility: hidden; border-radius: 2px; }
-.d3-recto { background: var(--feuille); transform: translateZ(1.5px); box-shadow: var(--ombre-papier); overflow: hidden; }
+.d3-devis { transform: translateZ(7px); transform-origin: 0 50%; }
+.d3-facture { transform: translateZ(-7px); }
+.d3-recto, .d3-dos { position: absolute; inset: 0; backface-visibility: hidden; border-radius: 2px; overflow: hidden; }
+.d3-recto { background: var(--feuille); transform: translateZ(5px); box-shadow: var(--ombre-papier); }
 .d3-recto img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.d3-dos { background: #F4F4F1; transform: rotateY(180deg) translateZ(1.5px); }
-.d3-tranche { position: absolute; background: #E2E2DC; }
-.d3-haut, .d3-bas { left: 0; width: 100%; height: 3px; transform: rotateX(90deg); }
-.d3-haut { top: -1.5px; }
-.d3-bas { top: calc(100% - 1.5px); }
-.d3-gauche, .d3-droite { top: 0; height: 100%; width: 3px; transform: rotateY(90deg); }
-.d3-gauche { left: -1.5px; }
-.d3-droite { left: calc(100% - 1.5px); }
+.d3-dos { background: #F4F4F1; transform: rotateY(180deg) translateZ(5px); }
+.d3-tranche { position: absolute; background: linear-gradient(#EDECE7, #D3D0C7); }
+.d3-haut, .d3-bas { left: 0; width: 100%; height: 10px; transform: rotateX(90deg); }
+.d3-haut { top: -5px; }
+.d3-bas { top: calc(100% - 5px); }
+.d3-gauche, .d3-droite { top: 0; height: 100%; width: 10px; transform: rotateY(90deg); background: linear-gradient(90deg, #EDECE7, #CFCBC1 50%, #E4E2DB); }
+.d3-gauche { left: -5px; }
+.d3-droite { left: calc(100% - 5px); }
+/* La lumière (H3) : l'ombrage de la face tournée hors de la lumière, un reflet
+   qui glisse avec la rotation, et l'ombre de contact projetée sur le fond. */
+.v-ombrage, .v-ombrage-dos, .v-reflet, .v-ombre { position: absolute; pointer-events: none; opacity: 0; }
+.v-ombrage, .v-ombrage-dos { inset: 0; background: linear-gradient(100deg, rgba(22, 23, 26, 0.55), rgb(22, 23, 26) 95%); }
+.v-reflet { top: 0; bottom: 0; left: -50%; width: 200%; background: linear-gradient(105deg, rgba(255, 255, 255, 0) 38%, rgba(255, 252, 244, 0.5) 46%, rgba(255, 255, 255, 0.8) 50%, rgba(255, 252, 244, 0.5) 54%, rgba(255, 255, 255, 0) 62%); }
+.v-ombre { left: 50%; top: 50%; height: 215%; aspect-ratio: var(--ratio, 1 / 1.4146); border-radius: 4%; background: radial-gradient(closest-side, rgba(22, 23, 26, 0.34), rgba(22, 23, 26, 0.16) 62%, rgba(22, 23, 26, 0)); transform: translate(-50%, -50%) scale(0.4); }
+.d3-scene:not([data-anime]) .v-ombre { display: none; }
+.d3-scene[data-anime] .v-ombre, .d3-scene[data-anime] .v-reflet { will-change: transform, opacity; }
 .d3-cache { position: absolute; left: 3%; right: 3%; top: 36.4%; height: 30.2%; background: var(--feuille); transform-origin: 50% 100%; }
 .d3-desc { position: absolute; top: 5%; left: 50%; width: min(72%, 520px); transform: translateX(-50%); box-shadow: 0 24px 48px -28px rgba(22, 23, 26, .45); }
 .d3-desc img { display: block; width: 100%; height: auto; }
@@ -352,3 +361,9 @@ button:focus-visible,
   .feuille-guide [data-vue]:not([data-actif]) { transform: rotateY(-62deg) translateX(-12px); }
 }
 
+
+/* Une pile de feuilles en volume (H3, H4, 03/12/2026) : le guide et le projet
+   de l'agence. Chaque feuille tourne comme une page, autour de son bord gauche. */
+.v-pages .d3-feuille { transform-origin: 0 50%; }
+.v-pages .d3-scene:not([data-anime]) .d3-feuille:not(:first-child) { display: none; }
+.v-pages .d3-scene { background: var(--papier); }
