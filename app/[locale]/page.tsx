@@ -4,7 +4,8 @@ import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import Film from "@/components/da/Film";
-import Recit from "@/components/da/Recit";
+import Pages3D from "@/components/da/Pages3D";
+import { MAIL, FORMULAIRE, MANQUE, clesProjet } from "@/components/da/projet3d";
 import Devis3D from "@/components/da/Devis3D";
 import { Appel, Confiance, LienSec } from "@/components/da/Blocs";
 import { Link } from "@/i18n/navigation";
@@ -121,29 +122,26 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <h2 id="recit" className="t-titre" style={{ maxWidth: "18em" }}>{t("recitTitre")}</h2>
             <p className="t-chapeau" style={{ marginTop: 14 }}>{t("recitChapeau")}</p>
             <div style={{ marginTop: 40 }}>
-              <Recit>
-                <div className="recit-visuel">
-                  <div className="vues">
-                    {etapes.map((e, i) => (
-                      <img key={e.img} data-vue={i} className="gros-plan" src={e.img} width={e.w} height={e.h} alt={e.alt} loading="lazy" decoding="async" style={{ maxHeight: "72vh", objectFit: "contain", objectPosition: "top" }} />
-                    ))}
-                  </div>
-                  <p className="t-legende" style={{ marginTop: 10 }}>{t("recitLegende")}</p>
-                </div>
+              <Pages3D
+                feuilles={[MAIL, FORMULAIRE, MANQUE]}
+                cles={clesProjet(["mail", "formulaire", "manque"])}
+                alt={fr ? "Trois captures de la démonstration, sur une demande inventée, posées comme des feuilles : le message de la cliente, le formulaire rempli, puis la liste des valeurs de prix qui manquent" : "Three screenshots of the demonstration, on a made-up request, laid out as sheets: the client's message, the filled-in form, then the list of missing price values"}
+                legende={t("recitLegende")}
+              >
                 <ol style={{ listStyle: "none", padding: 0, margin: 0 }}>
                   {etapes.map((e, i) => (
-                    <li key={e.titre} className="recit-etape" style={{ padding: "8px 0 32px" }}>
+                    <li key={e.titre} className="d3-etape">
                       <p className="t-legende" style={{ fontWeight: 600, color: "var(--or-texte)" }}>{i + 1} / 3</p>
                       <h3 className="t-sous-titre" style={{ marginTop: 6, fontSize: "1.5rem" }}>{e.titre}</h3>
                       <p style={{ marginTop: 8, color: "var(--doux)", fontSize: "1.0625rem", maxWidth: "32em" }}>{e.texte}</p>
-                      <figure className="recit-mobile" style={{ margin: "16px 0 0" }}>
+                      <figure className="d3-mobile" style={{ margin: "16px 0 0" }}>
                         <img className="gros-plan" src={e.img} width={e.w} height={e.h} alt={e.alt} loading="lazy" decoding="async" />
                         <figcaption className="t-legende" style={{ marginTop: 8 }}>{tc("invente")}</figcaption>
                       </figure>
                     </li>
                   ))}
                 </ol>
-              </Recit>
+              </Pages3D>
             </div>
             <div style={{ marginTop: 8 }}><LienSec href="/sur-mesure">{t("recitLien")}</LienSec></div>
           </div>
