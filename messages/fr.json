@@ -833,7 +833,7 @@
       "p4Titre": "La facture suit",
       "p4Texte": "Elle est tirée du devis, au format Factur-X, et marquée payée quand le règlement arrive.",
       "p4Alt": "Une facture marquée payée",
-      "parcoursLegende": "Démonstration. Documents réellement produits par Devizly, sur une agence et un client inventés.",
+      "parcoursLegende": "Démonstration. Documents réellement produits par Devizly, sur une agence et un client inventés. Le fond, derrière la feuille, est une image générée.",
       "fonctionsTitre": "Ce que Devizly fait aujourd'hui",
       "f1": "Devis rédigé à partir d'une description",
       "f2": "Envoi par lien, lecture par le client",
@@ -929,6 +929,7 @@
     },
     "pied": {
       "tagline": "Logiciels métier et outils sur mesure pour les TPE et PME.",
+      "ia": "Les fonds d'ambiance de l'accueil et du devis en volume sont des images générées par IA (Higgsfield). Les produits sont montrés par des captures et des sorties réelles.",
       "produits": "Produits",
       "entreprise": "NBHC",
       "metiers": "Métiers",

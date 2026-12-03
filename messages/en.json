@@ -833,7 +833,7 @@
       "p4Titre": "The invoice follows",
       "p4Texte": "It is drawn from the quote, in Factur-X format, and marked paid when payment arrives.",
       "p4Alt": "An invoice marked paid",
-      "parcoursLegende": "Demonstration. Documents actually produced by Devizly, for a made-up agency and client.",
+      "parcoursLegende": "Demonstration. Documents actually produced by Devizly, for a made-up agency and client. The background behind the sheet is a generated image.",
       "fonctionsTitre": "What Devizly does today",
       "f1": "Quote drafted from a description",
       "f2": "Sent by link, read by the client",
@@ -929,6 +929,7 @@
     },
     "pied": {
       "tagline": "Business software and custom tools for small and medium companies.",
+      "ia": "The ambient backgrounds of the home page and of the 3D quote are AI-generated images (Higgsfield). The products are shown through real screenshots and outputs.",
       "produits": "Products",
       "entreprise": "NBHC",
       "metiers": "Trades",

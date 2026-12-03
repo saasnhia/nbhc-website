@@ -28,6 +28,15 @@ export default function Nav() {
     return () => window.removeEventListener("scroll", f);
   }, []);
 
+  // Fonds d'ambiance (H2, 03/12/2026) : images générées par Higgsfield, servies
+  // avec leur manifeste C2PA. Ordinateur seulement, posés après le chargement.
+  useEffect(() => {
+    if (!window.matchMedia("(min-width: 900px)").matches) return;
+    const poser = () => document.documentElement.classList.add("ambiance");
+    if (document.readyState === "complete") poser();
+    else { window.addEventListener("load", poser, { once: true }); return () => window.removeEventListener("load", poser); }
+  }, []);
+
   useEffect(() => {
     if (ouvert) {
       etaitOuvert.current = true;
