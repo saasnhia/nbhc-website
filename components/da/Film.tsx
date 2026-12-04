@@ -10,6 +10,10 @@ import { useEffect, useRef, useState } from "react";
    - Mouvement réduit ou économiseur de données : pas de lecture automatique,
      l'affiche reste et le bouton propose « Lire ».
    - Aucun texte n'est incrusté dans les films : la légende est en HTML, à côté.
+     Une exception, F4 (Vlogyz) : ses sous-titres sont incrustés, parce que pour
+     un produit de sous-titres ils sont le sujet du film. Depuis le 04/12/2026,
+     F4 est un extrait d'un vrai montage fait avec l'IA (pas par Vlogyz), sans
+     visage ni voix ; sa légende HTML le dit.
    - `vertical` : 9:16 sous 900 px (cadrage pensé pour le téléphone), 16:9 au-delà. */
 type Props = {
   nom: "F1" | "F2" | "F4" | "F5";
