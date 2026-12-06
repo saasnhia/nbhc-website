@@ -22,8 +22,8 @@ export default function VisuelDemo({ sorte, fr }: { sorte: Sorte; fr: boolean })
               <div style={{ marginTop: 12 }}><LienSec href="/devizly">{ta("devizlyLien")}</LienSec></div>
             </div>
             <figure style={{ margin: 0 }}>
-              <div className="doc"><img src="/da/devizly-lignes.webp" width={1140} height={620} alt={fr ? "Les lignes d'un devis produit par Devizly" : "The lines of a quote produced by Devizly"} loading="lazy" decoding="async" /></div>
-              <figcaption className="t-legende" style={{ marginTop: 8 }}>{tc("demo")} {fr ? "Sortie réelle de Devizly, agence et client inventés." : "A real Devizly output, made-up agency and client."}</figcaption>
+              <div className="doc"><img src="/da/devizly-lignes.webp" width={1140} height={620} alt={fr ? "Les lignes d'un devis, mis en page par le modèle de Devizly" : "The lines of a quote, laid out by Devizly's template"} loading="lazy" decoding="async" /></div>
+              <figcaption className="t-legende" style={{ marginTop: 8 }}>{tc("demo")} {fr ? "Rendu par le modèle réel de Devizly ; prestations, agence et client inventés." : "Rendered by Devizly's real template; made-up services, agency and client."}</figcaption>
             </figure>
           </>
         )}
@@ -48,7 +48,7 @@ export default function VisuelDemo({ sorte, fr }: { sorte: Sorte; fr: boolean })
               <div style={{ marginTop: 12 }}><LienSec href="/vlogyz">{ta("vlogyzLien")}</LienSec></div>
             </div>
             <figure style={{ margin: 0 }}>
-              <Film nom="F4" vertical={false} description={ta("vlogyzFilm")} pause={tc("pause")} lire={tc("lire")} />
+              <Film nom="F4" vertical={false} description={ta("vlogyzFilm")} pause={tc("pause")} lire={tc("lire")} son={{ activer: tc("sonActiver"), couper: tc("sonCouper") }} />
               <figcaption className="t-legende" style={{ marginTop: 8 }}>{ta("vlogyzLegende")}</figcaption>
             </figure>
           </>

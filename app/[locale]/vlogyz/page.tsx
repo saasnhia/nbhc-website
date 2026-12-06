@@ -37,7 +37,7 @@ export default async function PageVlogyz({ params }: { params: Promise<{ locale:
               </div>
             </div>
             <figure style={{ margin: 0 }}>
-              <Film nom="F4" description={t("film")} pause={tc("pause")} lire={tc("lire")} eager />
+              <Film nom="F4" description={t("film")} pause={tc("pause")} lire={tc("lire")} son={{ activer: tc("sonActiver"), couper: tc("sonCouper") }} eager />
               <figcaption className="t-legende" style={{ marginTop: 10 }}>{t("filmLegende")}</figcaption>
             </figure>
           </div>

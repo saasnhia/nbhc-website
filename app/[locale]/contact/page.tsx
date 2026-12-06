@@ -16,7 +16,7 @@ export default async function ContactPage({
     <main style={{ background: "var(--bg)", minHeight: "100vh" }}>
       <Nav />
       <Contact titrePage />
-      <VisuelDemo sorte="film-devizly" fr={locale !== "en"} />
+      <VisuelDemo sorte="devizly" fr={locale !== "en"} />
       <Footer />
     </main>
   );

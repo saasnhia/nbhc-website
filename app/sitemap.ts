@@ -38,8 +38,8 @@ const pages: PageDef[] = [
   { path: "/cgv", changeFrequency: "yearly", priority: 0.2 },
   { path: "/cgu", changeFrequency: "yearly", priority: 0.2 },
 ];
-// Note: /agentic-ai intentionally excluded — it's a server-side redirect to
-// /tarifs (kept for old backlinks), not indexable content. Declaring it in
+// Note: /agentic-ai intentionally excluded — it's a permanent (308) redirect to
+// /contact (kept for old backlinks), not indexable content. Declaring it in
 // the sitemap at high priority previously sent Google a page-worth-crawling
 // signal for a URL that never serves content. See SEO_AUDIT_STRATEGIE.md.
 

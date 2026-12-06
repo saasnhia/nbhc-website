@@ -18,11 +18,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
    l'étape. Fixe : aucun mouvement n'aiderait à le comprendre. */
 function Feuille({ n, titre, doc, label }: { n: number; titre: string; doc: string; label: string }) {
   return (
-    <div className="doc" style={{ padding: 20, minHeight: 168, display: "flex", flexDirection: "column", gap: 10 }}>
+    <div className="doc" style={{ padding: 20, height: "100%", display: "flex", flexDirection: "column", gap: 10 }}>
       <span className="t-legende" style={{ fontWeight: 600, color: "var(--or-texte)" }}>{label.replace("{n}", String(n))}</span>
-      <span aria-hidden="true" style={{ display: "grid", gap: 5 }}>
-        {[0.9, 0.7, 0.8].map((w, i) => <span key={i} style={{ height: 4, width: `${w * 100}%`, background: "var(--ligne)", borderRadius: 2 }} />)}
-      </span>
       <span style={{ fontWeight: 600, marginTop: "auto" }}>{doc}</span>
       <span className="sr-only">{titre}</span>
     </div>

@@ -272,6 +272,8 @@ button:focus-visible,
   background: rgba(22, 23, 26, 0.86); color: #fff; border: 0; cursor: pointer;
 }
 .film-bouton:hover { background: var(--encre); }
+/* Le bouton du son, à gauche de pause/lecture : même cible de 44 px. */
+.film-bouton-son { right: 64px; }
 
 /* Vues du récit : empilées dans la même case de grille. */
 .vues { display: grid; }
@@ -284,7 +286,9 @@ button:focus-visible,
    le film commence juste sous la ligne de flottaison (le texte reste l'élément
    le plus grand du premier écran). Au-dessus de 900 px, rien ne change. */
 @media (max-width: 899px) {
-  .hero-texte { min-height: calc(100svh - 104px); display: flex; flex-direction: column; }
+  /* Seulement là où un aperçu existe (accueil, Devizly) : sans aperçu
+     (/vlogyz), la hauteur forcée laissait un écran vide avant le film. */
+  .hero-texte:has(.hero-apercu) { min-height: calc(100svh - 104px); display: flex; flex-direction: column; }
   .hero-apercu { margin-top: auto; padding-top: 24px; }
   .hero-apercu img { width: 100%; max-width: 300px; height: auto; border-radius: 8px; border: 1px solid var(--ligne); background: #fff; }
 }

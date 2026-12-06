@@ -99,7 +99,7 @@ export function serviceSchema(locale: "fr" | "en") {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": `${SITE_URL}/${locale}/agentic-ai#service`,
+    "@id": `${SITE_URL}/${locale}/sur-mesure#service`,
     serviceType: isFr ? "Outils sur mesure" : "Custom tools",
     name: isFr ? "Outils sur mesure — NBHC" : "Custom tools — NBHC",
     description: isFr
@@ -107,7 +107,7 @@ export function serviceSchema(locale: "fr" | "en") {
       : "Software built around a company's rules: its prices, its special cases, its way of quoting.",
     provider: { "@id": `${SITE_URL}/#organization` },
     areaServed: { "@type": "Country", name: "France" },
-    url: `${SITE_URL}/${locale}#sur-mesure`,
+    url: `${SITE_URL}/${locale}/sur-mesure`,
   };
 }
 

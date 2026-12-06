@@ -128,3 +128,7 @@ Détail et raisonnement : `C:\finpilote\outil-stage\nbhc-da\REGLES_AGENTS.md`.
 - **H4 (03/12/2026) — le projet de l'agence en volume**, sur les captures du banc aux données inventées, relu par le contrôle des 70 motifs avant commit ; G5 inchangé pour l'agence.
 - **H5 à H7** : un défaut d'un film se corrige à sa source, pas dans le site ; les médias de démo reviennent à `HEAD` quand leurs empreintes égalent celles de leur origine ; Vlogyz inchangé, rien de préparé pour `pivot/guide-ia`.
 - **H8, H9** : juges et expert t3 contre la production ; avant tout push, liste des fichiers et recherche dans le diff (agence, « Nom à choisir », données personnelles, prospects, `.env`).
+
+## Décision du 06/12/2026 (passe 4, branche `da/refonte-2026`)
+
+- **H10 (06/12/2026) — le film de Vlogyz (F4) fait entendre la voix du fondateur et le montre, toujours détouré, jamais sur le fond de sa pièce**, à sa demande. Conséquence, à garder écrite : les mentions légales de nbhc.fr le nomment, le pied de page renvoie au guide ; un acheteur du guide qui vient sur nbhc.fr reconnaîtra le narrateur. **L'anonymat du narrateur posé par H1 ne tient plus pour ce film** (pour ce film seulement). Pour limiter le lien, la version du site porte « EXEMPLE DE MONTAGE », plus « MODULE 1 · LEÇON 1.4 ». Le son ne part que sur un geste ; jamais « fait par Vlogyz ». **La mise en ligne attend le « GO fusion » du fondateur, qui vaut confirmation.**

@@ -60,8 +60,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               </div>
               <p className="t-legende" style={{ marginTop: 10 }}>{tc("ctaNote")}</p>
               <figure className="hero-apercu" style={{ margin: 0 }}>
-                <img src="/da/devizly-total.webp" width={960} height={340} alt={fr ? "Le total d'un devis produit par Devizly : 7 080,00 € TTC" : "The total of a quote produced by Devizly: €7,080.00 incl. VAT"} loading="lazy" decoding="async" />
-                <figcaption className="t-legende" style={{ marginTop: 6 }}>{tc("demo")} {fr ? "Un devis Devizly, client inventé." : "A Devizly quote, made-up client."}</figcaption>
+                <img src="/da/devizly-description.webp" width={900} height={300} alt={fr ? "La prestation décrite dans Devizly : refonte de l'identité visuelle et du site vitrine d'une boulangerie" : "The service described in Devizly: a bakery's new visual identity and showcase website"} loading="lazy" decoding="async" />
+                <figcaption className="t-legende" style={{ marginTop: 6 }}>{tc("demo")} {fr ? "Une prestation inventée, décrite dans Devizly." : "A made-up service, described in Devizly. The screen is in French."}</figcaption>
               </figure>
             </div>
             <figure style={{ margin: 0 }}>
@@ -85,8 +85,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               </div>
               <figure style={{ margin: 0 }}>
                 <Devis3D apercu alt={t("d3Alt")} legende="" />
-                <div className="doc d3-repli"><img src="/da/devizly-signe.webp" width={1100} height={640} alt={fr ? "L'encadré de signature d'un devis signé dans Devizly" : "The signature box of a quote signed in Devizly"} loading="lazy" decoding="async" /></div>
-                <figcaption className="t-legende" style={{ marginTop: 10 }}>{tc("demo")} {fr ? "Un devis signé, sortie réelle de Devizly sur une agence et un client inventés." : "A signed quote, a real Devizly output for a made-up agency and client."}</figcaption>
+                <div className="doc d3-repli"><img src="/da/devizly-lignes.webp" width={1140} height={620} alt={fr ? "Les lignes d'un devis, mis en page par le modèle de Devizly" : "The lines of a quote, laid out by Devizly's template"} loading="lazy" decoding="async" /></div>
+                <figcaption className="t-legende" style={{ marginTop: 10 }}>{tc("demo")} {fr ? "Un devis rendu par le modèle réel de Devizly ; prestations, agence et client inventés." : "A quote rendered by Devizly's real template; made-up services, agency and client."}</figcaption>
               </figure>
             </article>
             <div className="grid gap-8 min-[900px]:grid-cols-2 min-[900px]:gap-10" style={{ marginTop: 56 }}>
@@ -96,7 +96,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 <p style={{ marginTop: 6, fontWeight: 600 }}>{t("vlogyzPhrase")}</p>
                 <p style={{ marginTop: 6, color: "var(--doux)" }}>{t("vlogyzTexte")}</p>
                 <figure style={{ margin: "16px 0 0" }}>
-                  <Film nom="F4" vertical={false} description={t("vlogyzFilm")} pause={tc("pause")} lire={tc("lire")} />
+                  <Film nom="F4" vertical={false} description={t("vlogyzFilm")} pause={tc("pause")} lire={tc("lire")} son={{ activer: tc("sonActiver"), couper: tc("sonCouper") }} />
                   <figcaption className="t-legende" style={{ marginTop: 10 }}>{t("vlogyzLegende")}</figcaption>
                 </figure>
                 <div style={{ marginTop: 12 }}><LienSec href="/vlogyz">{t("vlogyzLien")}</LienSec></div>
