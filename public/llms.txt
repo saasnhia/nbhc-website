@@ -45,7 +45,7 @@ n'est pas livré.
 
 ## Par métier
 
-Des pages décrivent ce qu'un outil pourrait faire dans dix métiers :
+Des pages décrivent ce qu'un outil pourrait faire dans onze métiers :
 
 - https://www.nbhc.fr/fr/automatisation-salle-de-sport
 - https://www.nbhc.fr/fr/automatisation-association-sportive
@@ -57,6 +57,7 @@ Des pages décrivent ce qu'un outil pourrait faire dans dix métiers :
 - https://www.nbhc.fr/fr/automatisation-marque-cosmetique
 - https://www.nbhc.fr/fr/automatisation-restaurant
 - https://www.nbhc.fr/fr/automatisation-opticien
+- https://www.nbhc.fr/fr/automatisation-agence-de-voyage
 
 ## Contact
 

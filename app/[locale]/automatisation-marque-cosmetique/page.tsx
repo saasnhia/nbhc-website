@@ -1,10 +1,9 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import SectorPageContent, { type SectorContent } from "../../../components/SectorPageContent";
+import { demoMetier } from "../../../lib/exemples";
 import JsonLd from "../../../components/JsonLd";
 import { serviceSchema, breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { zipFlowSteps, type FlowStepKind } from "../../../components/AutomationFlow";
-import DocMockup, { type DocMockupContent } from "../../../components/DocMockup";
-import StockTableMockup, { type StockTableMockupContent } from "../../../components/StockTableMockup";
 
 const FLOW_KINDS: Record<string, FlowStepKind[]> = {
   "W-LUXE-03": ["trigger", "process", "action", "validation"],
@@ -219,21 +218,8 @@ export default async function Page({
 
   const content: SectorContent = {
     ...baseContent,
+    demo: await demoMetier(locale, "automatisation-marque-cosmetique"),
     automations: baseContent.automations.map((a) => {
-      if (a.code === "W-LUXE-01") {
-        const doc = t.raw("docMockup") as DocMockupContent;
-        return {
-          ...a,
-          customFlow: <DocMockup ariaLabel={a.title} content={doc} />,
-        };
-      }
-      if (a.code === "W-LUXE-02") {
-        const stock = t.raw("stockTable") as StockTableMockupContent;
-        return {
-          ...a,
-          customFlow: <StockTableMockup ariaLabel={a.title} content={stock} />,
-        };
-      }
       const kinds = FLOW_KINDS[a.code];
       const msgKey = FLOW_MSG_KEY[a.code];
       if (!kinds || !msgKey) return a;

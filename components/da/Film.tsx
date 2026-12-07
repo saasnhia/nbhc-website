@@ -19,6 +19,13 @@ import { useEffect, useRef, useState } from "react";
    - F6 (H11, 07/12/2026) : le film du héros de l'accueil, généré par Higgsfield,
      abstrait (une pièce dorée, un bloc blanc), sans texte. 16:9 seulement. Sa
      légende dit qu'il est généré par une IA ; sa provenance C2PA suit H2.
+     Une autre exception, les démonstrations par métier `exemple-*` (H12,
+     07/12/2026) : un décor généré par Higgsfield et, par-dessus, un panneau
+     mis en page (« Exemple », trois étapes, la validation, « Exemple illustré ·
+     décor généré par IA »). Les étapes sont le sujet du film ; le même texte
+     est dans la description lue par les lecteurs d'écran et, sur les pages
+     métier, en liste HTML. 9:16 sous 900 px, 16:9 au-delà ; un fichier par
+     langue (`exemple-<métier>` en français, `…-en` en anglais).
    - `son` (F4 seulement) : la lecture automatique reste muette et en boucle,
      parce que les navigateurs bloquent le son sans geste. Le son ne part que
      sur un geste : « Activer le son » reprend le film au début, avec le son,
@@ -27,7 +34,7 @@ import { useEffect, useRef, useState } from "react";
      lance le film au début avec le son, puisque c'est un geste.
    - `vertical` : 9:16 sous 900 px (cadrage pensé pour le téléphone), 16:9 au-delà. */
 type Props = {
-  nom: "F1" | "F2" | "F4" | "F5" | "F6";
+  nom: "F1" | "F2" | "F4" | "F5" | "F6" | `exemple-${string}`;
   description: string;
   pause: string;
   lire: string;

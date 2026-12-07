@@ -736,6 +736,26 @@
         "Purchase order or proforma invoice prepared",
         "The founder approves before sending to the reseller"
       ]
+    },
+    "agenceVoyage": {
+      "wvoy01": [
+        "A request message comes in",
+        "Its answers are sorted into the form",
+        "What's missing is listed",
+        "You review the form"
+      ],
+      "wvoy02": [
+        "The form is complete",
+        "The quote is priced with your rates",
+        "The proposal is laid out",
+        "You adjust and send"
+      ],
+      "wvoy03": [
+        "The delay has passed",
+        "The follow-up is drafted",
+        "You approve it",
+        "It goes out"
+      ]
     }
   },
   "da": {
@@ -809,10 +829,12 @@
       "methodeTitre": "Four steps. A document at each one.",
       "methodeLien": "See the method",
       "metiersTitre": "What a tool could do in your trade",
-      "metiersChapeau": "Ten trades described, with what we would build first.",
+      "metiersChapeau": "Pick your trade: an example in three steps, and you sign off.",
       "appelTitre": "Show us what gets redone by hand.",
       "appelTexte": "30 minutes by video call. If a tool can take it on, we tell you. If not, we tell you too.",
-      "d3Alt": "A signed quote produced by Devizly, seen in 3D, turning towards you then moving in on the signature box."
+      "d3Alt": "A signed quote produced by Devizly, seen in 3D, turning towards you then moving in on the signature box.",
+      "metiersOnglets": "Trades",
+      "metiersVoir": "See the {metier} page"
     },
     "devizly": {
       "metaTitre": "Devizly: smart invoicing for agencies, freelancers and businesses",
@@ -979,6 +1001,87 @@
       "vousTitre": "What stays with you",
       "vousTexte": "Reading each email and sending it yourself. The guide prepares drafts; nothing goes out on its own.",
       "prerequis": "You will need a Claude plan that includes Claude Code: the free plan does not (claude.com/pricing, read on 03/12/2026). The method has only been used on Windows 11."
+    },
+    "exemples": {
+      "legende": "Illustrated example of what a custom tool could do in this trade; the set is generated with Higgsfield (AI). No real client or software is shown.",
+      "description": "Example for {metier}: {titre}. 1. {e1} 2. {e2} 3. {e3} {fin}",
+      "garage-automobile": {
+        "titre": "From call to booking",
+        "e1": "A customer calls while you're under a car.",
+        "e2": "The assistant picks up and offers a free slot.",
+        "e3": "The booking lands in your schedule, with its job card.",
+        "fin": "You sign off."
+      },
+      "artisan-btp": {
+        "titre": "From request to quote",
+        "e1": "The customer describes the job, by message or photo.",
+        "e2": "The quote is drafted with your prices and usual items.",
+        "e3": "No reply after a few days? A follow-up is drafted.",
+        "fin": "You review and send."
+      },
+      "restaurant": {
+        "titre": "From call to booked table",
+        "e1": "The phone rings in the middle of service.",
+        "e2": "The assistant takes the booking and adds it to the floor plan.",
+        "e3": "The day before, a message asks the guest to confirm.",
+        "fin": "You handle special requests."
+      },
+      "opticien": {
+        "titre": "From workshop to customer",
+        "e1": "A customer's glasses are ready in the workshop.",
+        "e2": "A message tells them they can come and collect them.",
+        "e3": "Stock updates across all your shops.",
+        "fin": "You approve messages before they go out."
+      },
+      "organisme-formation": {
+        "titre": "From sign-up to joining notice",
+        "e1": "A trainee signs up for a session.",
+        "e2": "The joining notice and documents are drafted from your templates.",
+        "e3": "Missing funding paperwork is chased.",
+        "fin": "You review before anything is sent."
+      },
+      "agence-de-voyage": {
+        "titre": "From travel idea to quote",
+        "e1": "A client describes the trip: who, when, how long.",
+        "e2": "Their answers fill in your request form.",
+        "e3": "The quote is priced with your tours and rates.",
+        "fin": "You adjust and send the proposal."
+      },
+      "salon-de-coiffure": {
+        "titre": "From call to appointment",
+        "e1": "A client calls during a colour treatment.",
+        "e2": "The assistant offers a free slot and books it.",
+        "e3": "The day before, a reminder is sent.",
+        "fin": "You stay in charge of the schedule."
+      },
+      "salle-de-sport": {
+        "titre": "From booked class to freed-up spot",
+        "e1": "A member books a group class.",
+        "e2": "The day before, a reminder asks them to confirm.",
+        "e3": "A spot frees up: it's offered to the waiting list.",
+        "fin": "You set the rules."
+      },
+      "association-sportive": {
+        "titre": "From sign-up to membership fee",
+        "e1": "Sign-ups come in with their certificates.",
+        "e2": "Missing documents are requested from families.",
+        "e3": "Late membership fees are chased.",
+        "fin": "The committee signs off."
+      },
+      "marque-cosmetique": {
+        "titre": "From order to up-to-date stock",
+        "e1": "An order comes in on your online shop.",
+        "e2": "Stock updates in store and online.",
+        "e3": "Customer reviews are gathered in one place.",
+        "fin": "You approve replies to reviews."
+      },
+      "pharmacie": {
+        "titre": "From shortage to reorder",
+        "e1": "A supply shortage is announced.",
+        "e2": "An alert lists the products affected.",
+        "e3": "The replacement order is drafted.",
+        "fin": "The pharmacist signs off."
+      }
     }
   }
 }

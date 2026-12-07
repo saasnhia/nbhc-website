@@ -1,18 +1,22 @@
-/* Les dix pages métier. Les adresses `automatisation-*` ne changent pas
-   (règle : ne jamais casser une route existante). */
-export type Metier = { slug: string; fr: string; en: string };
+/* Les onze pages métier. Les adresses `automatisation-*` ne changent pas
+   (règle : ne jamais casser une route existante). `accueil` : les six métiers
+   du sélecteur de l'accueil (passe 6, H12), dans l'ordre de cette liste ; les
+   cinq autres gardent leur page, leur démonstration et leur lien en pied de
+   page, qui garde la liste entière. */
+export type Metier = { slug: string; fr: string; en: string; accueil: boolean };
 
 export const METIERS: Metier[] = [
-  { slug: "automatisation-garage-automobile", fr: "Garage automobile", en: "Car garage" },
-  { slug: "automatisation-artisan-btp", fr: "Artisan du bâtiment", en: "Building trades" },
-  { slug: "automatisation-restaurant", fr: "Restaurant", en: "Restaurant" },
-  { slug: "automatisation-salon-de-coiffure", fr: "Salon de coiffure", en: "Hair salon" },
-  { slug: "automatisation-salle-de-sport", fr: "Salle de sport", en: "Gym" },
-  { slug: "automatisation-association-sportive", fr: "Association sportive", en: "Sports club" },
-  { slug: "automatisation-organisme-formation", fr: "Organisme de formation", en: "Training provider" },
-  { slug: "automatisation-marque-cosmetique", fr: "Marque cosmétique", en: "Cosmetics brand" },
-  { slug: "automatisation-pharmacie", fr: "Pharmacie", en: "Pharmacy" },
-  { slug: "automatisation-opticien", fr: "Opticien", en: "Optician" },
+  { slug: "automatisation-garage-automobile", fr: "Garage automobile", en: "Car garage", accueil: true },
+  { slug: "automatisation-artisan-btp", fr: "Artisan du bâtiment", en: "Building trades", accueil: true },
+  { slug: "automatisation-restaurant", fr: "Restaurant", en: "Restaurant", accueil: true },
+  { slug: "automatisation-opticien", fr: "Opticien", en: "Optician", accueil: true },
+  { slug: "automatisation-organisme-formation", fr: "Organisme de formation", en: "Training provider", accueil: true },
+  { slug: "automatisation-agence-de-voyage", fr: "Agence de voyage", en: "Travel agency", accueil: true },
+  { slug: "automatisation-salon-de-coiffure", fr: "Salon de coiffure", en: "Hair salon", accueil: false },
+  { slug: "automatisation-salle-de-sport", fr: "Salle de sport", en: "Gym", accueil: false },
+  { slug: "automatisation-association-sportive", fr: "Association sportive", en: "Sports club", accueil: false },
+  { slug: "automatisation-marque-cosmetique", fr: "Marque cosmétique", en: "Cosmetics brand", accueil: false },
+  { slug: "automatisation-pharmacie", fr: "Pharmacie", en: "Pharmacy", accueil: false },
 ];
 
 export const CALENDLY_URL = "https://calendly.com/saasnhia/30min";

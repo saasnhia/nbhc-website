@@ -1,13 +1,10 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import SectorPageContent, { type SectorContent } from "../../../components/SectorPageContent";
+import { demoMetier } from "../../../lib/exemples";
 import PreuveWorkflow from "../../../components/PreuveWorkflow";
 import JsonLd from "../../../components/JsonLd";
 import { serviceSchema, breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { zipFlowSteps, type FlowStepKind } from "../../../components/AutomationFlow";
-import ChatMockup, { type ChatBubbleData } from "../../../components/ChatMockup";
-import DocMockup, { type DocMockupContent } from "../../../components/DocMockup";
-import SceneSecteur from "../../../components/SceneSecteur";
-import AncreMetier from "../../../components/AncreMetier";
 
 const FLOW_KINDS: Record<string, FlowStepKind[]> = {
   "W-BTP-03": ["trigger", "process", "validation", "action"],
@@ -226,81 +223,8 @@ export default async function Page({
   const t = await getTranslations({ locale, namespace: "automationFlows.btp" });
   const content: SectorContent = {
     ...baseContent,
+    demo: await demoMetier(locale, "automatisation-artisan-btp"),
     automations: baseContent.automations.map((a) => {
-      if (a.code === "W-BTP-01") {
-        const doc = t.raw("docMockup") as DocMockupContent;
-        /* COMPLEMENT (carte des jumeaux : jumeau DVZ), gate ABSOLU. La
-           maquette DocMockup RESTE SERVIE et la scene se pose a cote.
-
-           Le devis reproduit vient d'un workflow n8n REELLEMENT EXECUTE
-           (RELEVE_WBTP01.md) : six lignes chiffrees, totaux verifies a la
-           main, mentions legales ASSEMBLEES depuis la fiche entreprise et
-           jamais generees par le modele. Ce que la scene montre, le workflow
-           l'a etabli : QUE LE CHIFFRE EST UNE PROPOSITION — neuf hypotheses
-           declarees pour six lignes, et une contradiction de 1 000 EUR entre
-           une ligne et sa propre hypothese. D'ou le bloc de reserves place
-           AVANT le tableau, et le cadre de signature vide.
-
-           Largeurs d'etiquettes bornees par l'emprise des bandes d'encre
-           (0,240..0,760), pas par le confort de mise en page — le
-           recouvrement du SUJET n'est pas le debordement du CADRE. */
-        return {
-          ...a,
-          customFlow: <DocMockup ariaLabel={a.title} content={doc} />,
-          complementMaxWidth: 771,
-          complementFlow: (
-            /* L'ANCRE DE METIER, A COTE DU DEVIS REPRODUIT (gate 86 §1).
-               A COTE, ET NON DEVANT : c'est la loi du gate 78, acquise sur ce
-               meme bloc quand le casque passait devant la page. Elle est posee
-               sous la scene, alignee a gauche, et n'entre PAS dans la largeur
-               de la scene — celle-ci garde donc au pixel pres les mesures de
-               non-concurrence deja actees contre le DocMockup servi.
-               Ce qui reste a mesurer est la subordination de l'ANCRE a la
-               SCENE, et c'est un rapport neuf : mesurer_ancre_metier.js. */
-            <div>
-            <SceneSecteur
-              fichier="secteur-btp-devis"
-              alt={t("devisSceneAlt")}
-              paliers={[342, 582, 771, 1164]}
-              cadre={[1164, 1524]}
-              sizes="(min-width: 1120px) 582px, (min-width: 1024px) calc((100vw - 178px) / 2), (min-width: 701px) calc(100vw - 130px), calc(100vw - 90px)"
-              etiquettes={[
-                { texte: t("devisLabelHypotheses"), x: 0.02, y: 0.24, cx: 0.5, cy: 0.246, largeurMax: 0.2 },
-                { texte: t("devisLabelTotal"), x: 0.96, y: 0.36, cx: 0.7199, cy: 0.4436, largeurMax: 0.18 },
-                /* QUATRIEME ETIQUETTE, dette du gate 78. L'encart des mentions
-                   EXISTE dans la geometrie — cinq bandes, assemblees par le
-                   workflow depuis la fiche entreprise et jamais generees par
-                   le modele — mais rien ne le nommait, et le juge ASP l'a dit :
-                   « la moitie de la promesse du bloc n'est pas illustree ». Le
-                   bloc publie promet « les mentions legales obligatoires
-                   (SIRET, TVA, conditions de paiement, penalites de retard) ».
-                   Couloir mesure a 228 px de l'or, entre les deux etiquettes
-                   de gauche existantes. */
-                { texte: t("devisLabelMentions"), x: 0.02, y: 0.44, cx: 0.5, cy: 0.4907, largeurMax: 0.2 },
-                { texte: t("devisLabelSignature"), x: 0.02, y: 0.66, cx: 0.627, cy: 0.6263, largeurMax: 0.2 },
-              ]}
-            />
-            <div style={{ marginTop: 14, display: "flex", justifyContent: "flex-start" }}>
-              <AncreMetier fichier="ancre-btp-macon" />
-            </div>
-            </div>
-          ),
-        };
-      }
-      if (a.code === "W-BTP-02") {
-        const chat = t.raw("relanceChat") as {
-          contactName: string;
-          contactSubtitle: string;
-          bubbles: ChatBubbleData[];
-          inputPlaceholder: string;
-          validateButtonLabel: string;
-          validateCaption: string;
-        };
-        return {
-          ...a,
-          customFlow: <ChatMockup ariaLabel={a.title} content={chat} />,
-        };
-      }
       const kinds = FLOW_KINDS[a.code];
       const msgKey = FLOW_MSG_KEY[a.code];
       if (!kinds || !msgKey) return a;

@@ -736,6 +736,26 @@
         "Bon de commande ou facture proforma préparé",
         "Le dirigeant valide avant envoi au revendeur"
       ]
+    },
+    "agenceVoyage": {
+      "wvoy01": [
+        "Un message de demande arrive",
+        "Ses réponses sont rangées dans la fiche",
+        "Ce qui manque est listé",
+        "Vous relisez la fiche"
+      ],
+      "wvoy02": [
+        "La fiche est complète",
+        "Le devis est calculé avec vos tarifs",
+        "La proposition est mise en page",
+        "Vous ajustez et vous envoyez"
+      ],
+      "wvoy03": [
+        "Le délai est passé",
+        "La relance est rédigée",
+        "Vous la validez",
+        "Elle part"
+      ]
     }
   },
   "da": {
@@ -809,10 +829,12 @@
       "methodeTitre": "Quatre étapes. À chacune, un document.",
       "methodeLien": "Voir la méthode",
       "metiersTitre": "Ce qu'un outil pourrait faire dans votre métier",
-      "metiersChapeau": "Dix métiers décrits, avec ce qu'on construirait en premier.",
+      "metiersChapeau": "Choisissez votre métier : un exemple en trois étapes, et c'est vous qui validez.",
       "appelTitre": "Montrez-nous ce qui se refait à la main.",
       "appelTexte": "30 minutes en visio. Si un outil peut le prendre en charge, on vous le dit. Sinon, on vous le dit aussi.",
-      "d3Alt": "Un devis signé produit par Devizly, vu en volume, qui se tourne vers vous puis s'approche de l'encadré de signature."
+      "d3Alt": "Un devis signé produit par Devizly, vu en volume, qui se tourne vers vous puis s'approche de l'encadré de signature.",
+      "metiersOnglets": "Métiers",
+      "metiersVoir": "Voir la page {metier}"
     },
     "devizly": {
       "metaTitre": "Devizly : la facturation intelligente pour agences, freelances et entreprises",
@@ -979,6 +1001,87 @@
       "vousTitre": "Ce qui reste à vous",
       "vousTexte": "Relire chaque mail et l'envoyer vous-même. Le guide prépare des brouillons ; rien ne part tout seul.",
       "prerequis": "Il faudra un abonnement Claude qui comprend Claude Code : l'offre gratuite ne le comprend pas (claude.com/pricing, lu le 03/12/2026). La méthode n'a été employée que sous Windows 11."
+    },
+    "exemples": {
+      "legende": "Exemple illustré de ce qu'un outil sur mesure pourrait faire dans ce métier ; le décor est généré avec Higgsfield (IA). Aucun client ni logiciel réel n'y figure.",
+      "description": "Exemple pour {metier} : {titre}. 1. {e1} 2. {e2} 3. {e3} {fin}",
+      "garage-automobile": {
+        "titre": "De l'appel au rendez-vous",
+        "e1": "Un client appelle pendant que vous êtes sous une voiture.",
+        "e2": "L'assistant décroche et propose un créneau libre.",
+        "e3": "Le rendez-vous arrive dans votre planning, avec sa fiche.",
+        "fin": "Vous validez."
+      },
+      "artisan-btp": {
+        "titre": "De la demande au devis",
+        "e1": "Le client décrit ses travaux, par message ou en photo.",
+        "e2": "Le devis se prépare avec vos prix et vos postes habituels.",
+        "e3": "Sans réponse après quelques jours, une relance se prépare.",
+        "fin": "Vous relisez et vous envoyez."
+      },
+      "restaurant": {
+        "titre": "De l'appel à la table réservée",
+        "e1": "Le téléphone sonne en plein service.",
+        "e2": "L'assistant prend la réservation et l'inscrit au plan de salle.",
+        "e3": "La veille, un message demande de confirmer la table.",
+        "fin": "Vous gardez la main sur les demandes particulières."
+      },
+      "opticien": {
+        "titre": "De l'atelier au client",
+        "e1": "Les lunettes d'un client sont prêtes à l'atelier.",
+        "e2": "Un message lui dit qu'il peut passer les chercher.",
+        "e3": "Le stock se met à jour dans toutes vos boutiques.",
+        "fin": "Vous validez les messages avant l'envoi."
+      },
+      "organisme-formation": {
+        "titre": "De l'inscription à la convocation",
+        "e1": "Un stagiaire s'inscrit à une session.",
+        "e2": "La convocation et les documents se préparent avec vos modèles.",
+        "e3": "Les pièces manquantes du dossier de financement sont relancées.",
+        "fin": "Vous relisez avant chaque envoi."
+      },
+      "agence-de-voyage": {
+        "titre": "De l'envie de voyage au devis",
+        "e1": "Un client décrit son voyage : qui, quand, combien de temps.",
+        "e2": "Ses réponses remplissent votre fiche de demande.",
+        "e3": "Le devis se calcule avec vos circuits et vos tarifs.",
+        "fin": "Vous ajustez et vous envoyez la proposition."
+      },
+      "salon-de-coiffure": {
+        "titre": "De l'appel au rendez-vous",
+        "e1": "Une cliente appelle pendant une coloration.",
+        "e2": "L'assistant propose un créneau libre et le réserve.",
+        "e3": "La veille, un rappel lui est envoyé.",
+        "fin": "Vous gardez la main sur le planning."
+      },
+      "salle-de-sport": {
+        "titre": "Du cours réservé à la place libérée",
+        "e1": "Un adhérent réserve un cours collectif.",
+        "e2": "La veille, un rappel lui demande de confirmer.",
+        "e3": "Une place se libère : elle est proposée à la liste d'attente.",
+        "fin": "Vous fixez les règles."
+      },
+      "association-sportive": {
+        "titre": "De l'inscription à la cotisation",
+        "e1": "Les inscriptions arrivent avec leurs certificats.",
+        "e2": "Les pièces manquantes sont demandées aux familles.",
+        "e3": "Les cotisations en retard sont relancées.",
+        "fin": "Le bureau valide."
+      },
+      "marque-cosmetique": {
+        "titre": "De la commande au stock à jour",
+        "e1": "Une commande arrive sur votre boutique en ligne.",
+        "e2": "Le stock se met à jour en boutique et en ligne.",
+        "e3": "Les avis clients se rangent au même endroit.",
+        "fin": "Vous validez les réponses aux avis."
+      },
+      "pharmacie": {
+        "titre": "De la rupture à la commande",
+        "e1": "Une rupture d'approvisionnement est annoncée.",
+        "e2": "Une alerte liste les produits concernés.",
+        "e3": "La commande de remplacement se prépare.",
+        "fin": "Le pharmacien valide."
+      }
     }
   }
 }

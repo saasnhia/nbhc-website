@@ -8,9 +8,10 @@ import Pages3D from "@/components/da/Pages3D";
 import { MAIL, FORMULAIRE, MANQUE, clesProjet } from "@/components/da/projet3d";
 import Devis3D from "@/components/da/Devis3D";
 import { Appel, Confiance, LienSec } from "@/components/da/Blocs";
-import { Link } from "@/i18n/navigation";
 import { breadcrumbSchema, faqPageSchema } from "@/lib/schema";
 import { CALENDLY_URL, METIERS } from "@/lib/metiers";
+import { demoMetier } from "@/lib/exemples";
+import ExemplesMetiers, { type ExempleMetier } from "@/components/da/ExemplesMetiers";
 
 const QUESTIONS = [1, 2, 3, 4, 5] as const;
 
@@ -22,6 +23,14 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const tc = await getTranslations({ locale, namespace: "da.commun" });
   const tm = await getTranslations({ locale, namespace: "da.methode" });
   const tFaq = await getTranslations({ locale, namespace: "faq" });
+  const te = await getTranslations({ locale, namespace: "da.exemples" });
+  /* Section 6 : les six métiers de l'accueil (H12), dans l'ordre de METIERS. */
+  const exemples: ExempleMetier[] = await Promise.all(
+    METIERS.filter((m) => m.accueil).map(async (m) => {
+      const d = await demoMetier(locale, m.slug);
+      return { slug: m.slug, nom: d.nom, film: d.film, description: d.description, lien: t("metiersVoir", { metier: d.nom }) };
+    })
+  );
 
   const homeUrl = `https://www.nbhc.fr/${locale}`;
   const webPageSchema = {
@@ -174,16 +183,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <div className="conteneur">
             <h2 id="metiers-titre" className="t-titre">{t("metiersTitre")}</h2>
             <p className="t-chapeau" style={{ marginTop: 14 }}>{t("metiersChapeau")}</p>
-            <ul className="grid gap-x-8 min-[600px]:grid-cols-2 min-[900px]:grid-cols-3" style={{ listStyle: "none", padding: 0, margin: "28px 0 0" }}>
-              {METIERS.map((m) => (
-                <li key={m.slug} style={{ borderTop: "1px solid var(--ligne-forte)" }}>
-                  <Link href={`/${m.slug}`} className="flex items-center justify-between" style={{ minHeight: 56, color: "var(--encre)", textDecoration: "none", fontSize: "1.0625rem", fontWeight: 500 }}>
-                    <span>{fr ? m.fr : m.en}</span>
-                    <span aria-hidden="true" style={{ color: "var(--or-texte)" }}>›</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <ExemplesMetiers metiers={exemples} legende={te("legende")} etiquette={t("metiersOnglets")} pause={tc("pause")} lire={tc("lire")} />
           </div>
         </section>
 

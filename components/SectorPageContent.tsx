@@ -3,6 +3,8 @@ import { useTranslations } from "next-intl";
 import Nav from "./Nav";
 import Footer from "./Footer";
 import AutomationFlow, { type FlowStep } from "./AutomationFlow";
+import Film from "./da/Film";
+import type { DemoMetier } from "../lib/exemples";
 
 const CALENDLY_URL = "https://calendly.com/saasnhia/30min";
 
@@ -76,6 +78,9 @@ export type SectorContent = {
   relatedSectors: RelatedLink[];
   relatedArticle?: RelatedLink;
   backLabel: string;
+  /** La démonstration du métier (passe 6, H12) : un film, sa légende et sa
+   *  transcription (titre, trois étapes, fin), sous l'introduction. */
+  demo?: DemoMetier;
 };
 
 export default function SectorPageContent({
@@ -165,6 +170,22 @@ export default function SectorPageContent({
         >
           {content.ctaButton}
         </a>
+
+        {content.demo && (
+          <figure className="metier-demo" style={{ margin: "0 0 64px" }}>
+            <Film nom={content.demo.film} description={content.demo.description} pause={content.demo.pause} lire={content.demo.lire} eager />
+            <figcaption style={{ marginTop: 12 }}>
+              <p className="t-legende">{content.demo.legende}</p>
+              <div className="t-legende metier-demo-etapes">
+                <p style={{ fontWeight: 600 }}>{content.demo.titre}</p>
+                <ol>
+                  {content.demo.etapes.map((e) => <li key={e}>{e}</li>)}
+                </ol>
+                <p>{content.demo.fin}</p>
+              </div>
+            </figcaption>
+          </figure>
+        )}
 
         {/* Pain points */}
         <section style={{ marginBottom: 64 }}>

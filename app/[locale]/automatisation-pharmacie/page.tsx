@@ -1,5 +1,6 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import SectorPageContent, { type SectorContent } from "../../../components/SectorPageContent";
+import { demoMetier } from "../../../lib/exemples";
 import JsonLd from "../../../components/JsonLd";
 import { serviceSchema, breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { zipFlowSteps, type FlowStepKind } from "../../../components/AutomationFlow";
@@ -149,6 +150,7 @@ export default async function Page({
   const t = await getTranslations({ locale, namespace: "automationFlows.pharmacie" });
   const content: SectorContent = {
     ...baseContent,
+    demo: await demoMetier(locale, "automatisation-pharmacie"),
     automations: baseContent.automations.map((a) => {
       /* W-PH-01 — LA VIDEO DE DEMONSTRATION EST RETIREE (gate 81).
          Motif : elle affichait, DANS SON IMAGE et des sa premiere frame,

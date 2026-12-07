@@ -1,10 +1,9 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import SectorPageContent, { type SectorContent } from "../../../components/SectorPageContent";
+import { demoMetier } from "../../../lib/exemples";
 import JsonLd from "../../../components/JsonLd";
 import { serviceSchema, breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { zipFlowSteps, type FlowStepKind } from "../../../components/AutomationFlow";
-import DocMockup, { type DocMockupContent } from "../../../components/DocMockup";
-import ChecklistMockup, { type ChecklistMockupContent } from "../../../components/ChecklistMockup";
 
 const FLOW_KINDS: Record<string, FlowStepKind[]> = {
   "W-FORMATION-02": ["trigger", "process", "action", "validation"],
@@ -104,6 +103,7 @@ const contentFr: SectorContent = {
     { label: "Salles de sport & instituts bien-être", href: "/fr/automatisation-salle-de-sport" },
     { label: "Garages et carrosseries", href: "/fr/automatisation-garage-automobile" },
     { label: "Officines de pharmacie", href: "/fr/automatisation-pharmacie" },
+    { label: "Agences de voyage", href: "/fr/automatisation-agence-de-voyage" },
   ],
   backLabel: "Retour",
 };
@@ -197,6 +197,7 @@ const contentEn: SectorContent = {
     { label: "Gyms & wellness centers", href: "/en/automatisation-salle-de-sport" },
     { label: "Garages and body shops", href: "/en/automatisation-garage-automobile" },
     { label: "Pharmacies", href: "/en/automatisation-pharmacie" },
+    { label: "Travel agencies", href: "/en/automatisation-agence-de-voyage" },
   ],
   backLabel: "Back",
 };
@@ -215,21 +216,8 @@ export default async function Page({
   const t = await getTranslations({ locale, namespace: "automationFlows.formation" });
   const content: SectorContent = {
     ...baseContent,
+    demo: await demoMetier(locale, "automatisation-organisme-formation"),
     automations: baseContent.automations.map((a) => {
-      if (a.code === "W-FORMATION-03") {
-        const doc = t.raw("docMockup") as DocMockupContent;
-        return {
-          ...a,
-          customFlow: <DocMockup ariaLabel={a.title} content={doc} />,
-        };
-      }
-      if (a.code === "W-FORMATION-07") {
-        const checklist = t.raw("checklist") as ChecklistMockupContent;
-        return {
-          ...a,
-          customFlow: <ChecklistMockup ariaLabel={a.title} content={checklist} />,
-        };
-      }
       const kinds = FLOW_KINDS[a.code];
       const msgKey = FLOW_MSG_KEY[a.code];
       if (!kinds || !msgKey) return a;

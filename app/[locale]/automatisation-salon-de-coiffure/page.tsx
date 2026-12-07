@@ -1,10 +1,9 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import SectorPageContent, { type SectorContent } from "../../../components/SectorPageContent";
+import { demoMetier } from "../../../lib/exemples";
 import JsonLd from "../../../components/JsonLd";
 import { serviceSchema, breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { zipFlowSteps, type FlowStepKind } from "../../../components/AutomationFlow";
-import ChatMockup, { type ChatBubbleData } from "../../../components/ChatMockup";
-import CallBookingMockup, { type CallBookingMockupContent } from "../../../components/CallBookingMockup";
 
 const FLOW_KINDS: Record<string, FlowStepKind[]> = {
   "W-COIF-03": ["trigger", "process", "action", "validation"],
@@ -222,28 +221,8 @@ export default async function Page({
 
   const content: SectorContent = {
     ...baseContent,
+    demo: await demoMetier(locale, "automatisation-salon-de-coiffure"),
     automations: baseContent.automations.map((a) => {
-      if (a.code === "W-COIF-01") {
-        const callBooking = t.raw("callBooking") as CallBookingMockupContent;
-        return {
-          ...a,
-          customFlow: <CallBookingMockup ariaLabel={a.title} content={callBooking} />,
-        };
-      }
-      if (a.code === "W-COIF-02") {
-        const chat = t.raw("relanceChat") as {
-          contactName: string;
-          contactSubtitle: string;
-          bubbles: ChatBubbleData[];
-          inputPlaceholder: string;
-          validateButtonLabel: string;
-          validateCaption: string;
-        };
-        return {
-          ...a,
-          customFlow: <ChatMockup ariaLabel={a.title} content={chat} />,
-        };
-      }
       const kinds = FLOW_KINDS[a.code];
       const msgKey = FLOW_MSG_KEY[a.code];
       if (!kinds || !msgKey) return a;

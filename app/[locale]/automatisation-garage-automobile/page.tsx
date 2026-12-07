@@ -1,10 +1,9 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import SectorPageContent, { type SectorContent } from "../../../components/SectorPageContent";
+import { demoMetier } from "../../../lib/exemples";
 import JsonLd from "../../../components/JsonLd";
 import { serviceSchema, breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { zipFlowSteps, type FlowStepKind } from "../../../components/AutomationFlow";
-import ChatMockup, { type ChatBubbleData } from "../../../components/ChatMockup";
-import SceneSecteur from "../../../components/SceneSecteur";
 
 const FLOW_KINDS: Record<string, FlowStepKind[]> = {
   "W-AUTO-02": ["trigger", "validation", "action"],
@@ -219,62 +218,8 @@ export default async function Page({
   const t = await getTranslations({ locale, namespace: "automationFlows.garage" });
   const content: SectorContent = {
     ...baseContent,
+    demo: await demoMetier(locale, "automatisation-garage-automobile"),
     automations: baseContent.automations.map((a) => {
-      if (a.code === "W-AUTO-01") {
-        /* Regime COMPLEMENT (gate 64) : la video de demonstration DEMONTRE et
-           RESTE servie ; la scene 3D s'ajoute sous la description. Gate en
-           absolu (fidelite + ASP + non-concurrence), pas de paires. Traits
-           mesures sur le rendu (mesurer_traits_sgt.py : 137,5 / 58,9 / 29,8
-           px de l'or, plancher 5) ; l'or est au signe positif — le creneau
-           du planning. */
-        return {
-          ...a,
-          customFlow: (
-            <SceneSecteur
-              fichier="secteur-garage-telephone"
-              alt={t("telephoneSceneAlt")}
-              etiquettes={[
-                { texte: t("telephoneLabelAppel"), x: 0.02, y: 0.3, cx: 0.2513, cy: 0.6038, largeurMax: 0.3 },
-                { texte: t("telephoneLabelCreneau"), x: 0.96, y: 0.22, cx: 0.733, cy: 0.3396, largeurMax: 0.36 },
-                { texte: t("telephoneLabelFiche"), x: 0.68, y: 0.8, cx: 0.6668, cy: 0.5866, sousLeSocle: true, largeurMax: 0.34 },
-              ]}
-            />
-          ),
-        };
-      }
-      if (a.code === "W-AUTO-03") {
-        const chat = t.raw("rappelChat") as {
-          contactName: string;
-          contactSubtitle: string;
-          bubbles: ChatBubbleData[];
-          inputPlaceholder: string;
-          validateButtonLabel: string;
-          validateCaption: string;
-        };
-        /* Regime COMPLEMENT (gate 64) : la maquette de chat DEMONTRE (le SMS
-           reel, la reponse du client, la reassurance) et RESTE servie ; la
-           scene 3D — qui passe fidelite OUI x2 (lec-sgp01/02) et le choix
-           aveugle ASP — s'AJOUTE sous la description, dans la colonne texte,
-           structurellement subordonnee. Etiquettes de l'iteration 2 (le jeu
-           que la lecture de fidelite lec-sgp02 a lu) ; traits mesures sur le
-           rendu (mesurer_traits_sgp.py), boites et non-concurrence mesurees
-           au navigateur apres integration. */
-        return {
-          ...a,
-          customFlow: <ChatMockup ariaLabel={a.title} content={chat} />,
-          complementFlow: (
-            <SceneSecteur
-              fichier="secteur-garage-rappels"
-              alt={t("rappelsSceneAlt")}
-              etiquettes={[
-                { texte: t("rappelsLabelVehicule"), x: 0.02, y: 0.3, cx: 0.2272, cy: 0.5753, largeurMax: 0.26 },
-                { texte: t("rappelsLabelEcheance"), x: 0.36, y: 0.85, cx: 0.4377, cy: 0.6, sousLeSocle: true, largeurMax: 0.52 },
-                { texte: t("rappelsLabelRappel"), x: 0.98, y: 0.3, cx: 0.7448, cy: 0.3501, largeurMax: 0.36 },
-              ]}
-            />
-          ),
-        };
-      }
       const kinds = FLOW_KINDS[a.code];
       const msgKey = FLOW_MSG_KEY[a.code];
       if (!kinds || !msgKey) return a;

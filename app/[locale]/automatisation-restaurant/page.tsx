@@ -1,9 +1,9 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import SectorPageContent, { type SectorContent } from "../../../components/SectorPageContent";
+import { demoMetier } from "../../../lib/exemples";
 import JsonLd from "../../../components/JsonLd";
 import { serviceSchema, breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { zipFlowSteps, type FlowStepKind } from "../../../components/AutomationFlow";
-import ChatMockup, { type ChatBubbleData } from "../../../components/ChatMockup";
 
 const FLOW_KINDS: Record<string, FlowStepKind[]> = {
   "W-REST-03": ["trigger", "process", "action", "validation"],
@@ -111,6 +111,7 @@ const contentFr: SectorContent = {
     { label: "Salons de coiffure", href: "/fr/automatisation-salon-de-coiffure" },
     { label: "Salles de sport & instituts bien-être", href: "/fr/automatisation-salle-de-sport" },
     { label: "Garages et carrosseries", href: "/fr/automatisation-garage-automobile" },
+    { label: "Agences de voyage", href: "/fr/automatisation-agence-de-voyage" },
   ],
   backLabel: "Retour",
 };
@@ -207,6 +208,7 @@ const contentEn: SectorContent = {
     { label: "Hair salons", href: "/en/automatisation-salon-de-coiffure" },
     { label: "Gyms & wellness centers", href: "/en/automatisation-salle-de-sport" },
     { label: "Garages and body shops", href: "/en/automatisation-garage-automobile" },
+    { label: "Travel agencies", href: "/en/automatisation-agence-de-voyage" },
   ],
   backLabel: "Back",
 };
@@ -226,21 +228,8 @@ export default async function Page({
 
   const content: SectorContent = {
     ...baseContent,
+    demo: await demoMetier(locale, "automatisation-restaurant"),
     automations: baseContent.automations.map((a) => {
-      if (a.code === "W-REST-02") {
-        const chat = t.raw("whatsappChat") as {
-          contactName: string;
-          contactSubtitle: string;
-          bubbles: ChatBubbleData[];
-          inputPlaceholder: string;
-          validateButtonLabel: string;
-          validateCaption: string;
-        };
-        return {
-          ...a,
-          customFlow: <ChatMockup ariaLabel={a.title} content={chat} />,
-        };
-      }
       const kinds = FLOW_KINDS[a.code];
       const msgKey = FLOW_MSG_KEY[a.code];
       if (!kinds || !msgKey) return a;
