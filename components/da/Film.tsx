@@ -16,6 +16,9 @@ import { useEffect, useRef, useState } from "react";
      guide, en version site, montée avec Claude (pas par Vlogyz) : le fondateur,
      face caméra dans une rue de Tokyo, pas détouré, jamais sur le fond de sa
      pièce. 16:9 seulement. Sa légende HTML le dit.
+   - F6 (H11, 07/12/2026) : le film du héros de l'accueil, généré par Higgsfield,
+     abstrait (une pièce dorée, un bloc blanc), sans texte. 16:9 seulement. Sa
+     légende dit qu'il est généré par une IA ; sa provenance C2PA suit H2.
    - `son` (F4 seulement) : la lecture automatique reste muette et en boucle,
      parce que les navigateurs bloquent le son sans geste. Le son ne part que
      sur un geste : « Activer le son » reprend le film au début, avec le son,
@@ -24,7 +27,7 @@ import { useEffect, useRef, useState } from "react";
      lance le film au début avec le son, puisque c'est un geste.
    - `vertical` : 9:16 sous 900 px (cadrage pensé pour le téléphone), 16:9 au-delà. */
 type Props = {
-  nom: "F1" | "F2" | "F4" | "F5";
+  nom: "F1" | "F2" | "F4" | "F5" | "F6";
   description: string;
   pause: string;
   lire: string;

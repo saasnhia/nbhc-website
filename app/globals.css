@@ -186,6 +186,25 @@ button:focus-visible,
 }
 .lien-sec:hover { text-decoration-color: var(--encre); }
 
+/* Surtitre du héros (passe 6) : le carré or, puis une ligne en petites capitales. */
+.surtitre {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--doux);
+}
+.surtitre::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--or);
+  flex: none;
+}
 /* État : le carré du logo + un mot. Aucune pastille. */
 .etat {
   display: inline-flex;

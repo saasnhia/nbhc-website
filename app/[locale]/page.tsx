@@ -52,7 +52,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <section className="section" style={{ paddingTop: 40 }}>
           <div className="conteneur grid items-center gap-10 min-[900px]:grid-cols-[1.05fr_1fr] min-[900px]:gap-14">
             <div className="hero-texte">
-              <h1 className="t-display">{t("titre")}</h1>
+              <p className="surtitre">{t("surtitre")}</p>
+              <h1 className="t-display" style={{ marginTop: 14 }}>{t("titre")}</h1>
               <p className="t-chapeau" style={{ marginTop: 20 }}>{t("chapeau")}</p>
               <div className="flex flex-wrap items-center gap-x-6 gap-y-2" style={{ marginTop: 28 }}>
                 <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="bouton">{tc("cta")}</a>
@@ -60,13 +61,13 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               </div>
               <p className="t-legende" style={{ marginTop: 10 }}>{tc("ctaNote")}</p>
               <figure className="hero-apercu" style={{ margin: 0 }}>
-                <img src="/da/devizly-description.webp" width={900} height={300} alt={fr ? "La prestation décrite dans Devizly : refonte de l'identité visuelle et du site vitrine d'une boulangerie" : "The service described in Devizly: a bakery's new visual identity and showcase website"} loading="lazy" decoding="async" />
+                <img src="/da/devizly-description.webp" width={900} height={300} alt={fr ? "La prestation décrite dans Devizly : refonte de l'identité visuelle et du site vitrine d'une boulangerie" : "The service described in Devizly: a bakery's new visual identity and showcase website"} loading="eager" decoding="async" />
                 <figcaption className="t-legende" style={{ marginTop: 6 }}>{tc("demo")} {fr ? "Une prestation inventée, décrite dans Devizly." : "A made-up service, described in Devizly. The screen is in French."}</figcaption>
               </figure>
             </div>
             <figure style={{ margin: 0 }}>
-              <Film nom="F1" description={t("heroFilm")} pause={tc("pause")} lire={tc("lire")} eager />
-              <figcaption className="t-legende" style={{ marginTop: 10 }}>{t("heroLegende")}</figcaption>
+              <Film nom="F6" vertical={false} description={t("heroF6Film")} pause={tc("pause")} lire={tc("lire")} eager />
+              <figcaption className="t-legende" style={{ marginTop: 10 }}>{t("heroF6Legende")}</figcaption>
             </figure>
           </div>
         </section>
