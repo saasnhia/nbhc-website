@@ -12,10 +12,10 @@ import { useEffect, useRef, useState } from "react";
    - Aucun texte n'est incrusté dans les films : la légende est en HTML, à côté.
      Une exception, F4 (Vlogyz) : ses sous-titres mot à mot sont incrustés,
      parce que pour un produit de sous-titres ils sont le sujet du film.
-     Depuis le 06/12/2026 (H10), F4 est un extrait d'un vrai montage fait avec
-     un assistant IA (pas par Vlogyz) : il fait entendre la voix du fondateur et
-     le montre, toujours détouré, jamais sur le fond de sa pièce ; sa légende
-     HTML le dit.
+     Depuis le 07/12/2026 (H10 réécrite), F4 est la vidéo d'introduction du
+     guide, en version site, montée avec Claude (pas par Vlogyz) : le fondateur,
+     face caméra dans une rue de Tokyo, pas détouré, jamais sur le fond de sa
+     pièce. 16:9 seulement. Sa légende HTML le dit.
    - `son` (F4 seulement) : la lecture automatique reste muette et en boucle,
      parce que les navigateurs bloquent le son sans geste. Le son ne part que
      sur un geste : « Activer le son » reprend le film au début, avec le son,
