@@ -4,7 +4,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import Pages3D from "@/components/da/Pages3D";
-import { MAIL, FORMULAIRE, VOYAGEURS, MANQUE, clesProjet } from "@/components/da/projet3d";
+import { P_MESSAGE, P_FICHE, P_DEVIS, P_ENVOI, clesProjet } from "@/components/da/projet3d";
 import Film from "@/components/da/Film";
 import { Appel, Confiance, Frise } from "@/components/da/Blocs";
 import { breadcrumbSchema } from "@/lib/schema";
@@ -27,10 +27,10 @@ export default async function PageSurMesure({ params }: { params: Promise<{ loca
 
   // H4 (03/12/2026) : le storyboard du projet en volume, quatre étapes.
   const montrer = [
-    { titre: t("m1Titre"), texte: t("m1Texte"), img: "/da/projet-demande.webp", alt: ta("e1Alt"), w: 780, h: 700 },
-    { titre: ta("e2Titre"), texte: ta("e2Texte"), img: "/da/projet-champs.webp", alt: ta("e2Alt"), w: 780, h: 760 },
-    { titre: t("m2Titre"), texte: t("m2Texte"), img: "/da/projet-voyageurs.webp", alt: t("m2Alt"), w: 780, h: 1000 },
-    { titre: t("m3Titre"), texte: t("m3Texte"), img: "/da/projet-manque.webp", alt: ta("e3Alt"), w: 780, h: 1000 },
+    { titre: t("m1Titre"), texte: t("m1Texte"), img: "/da/projet7-message.webp", alt: ta("e1Alt"), w: 780, h: 510 },
+    { titre: ta("e2Titre"), texte: ta("e2Texte"), img: "/da/projet7-fiche.webp", alt: ta("e2Alt"), w: 780, h: 612 },
+    { titre: t("m2Titre"), texte: t("m2Texte"), img: "/da/projet7-devis.webp", alt: t("m2Alt"), w: 780, h: 664 },
+    { titre: t("m3Titre"), texte: t("m3Texte"), img: "/da/projet7-envoi.webp", alt: t("m3Alt"), w: 780, h: 664 },
   ];
 
   return (
@@ -67,9 +67,9 @@ export default async function PageSurMesure({ params }: { params: Promise<{ loca
             <h2 id="montrer" className="t-titre">{t("montrerTitre")}</h2>
             <div style={{ marginTop: 32 }}>
               <Pages3D
-                feuilles={[MAIL, FORMULAIRE, VOYAGEURS, MANQUE]}
-                cles={clesProjet(["mail", "formulaire", "voyageurs", "manque"])}
-                alt={fr ? "Quatre captures de la démonstration, sur une demande inventée, posées comme des feuilles : le message, le formulaire rempli, le tableau par voyageur aux montants vides, puis la liste des valeurs de prix qui manquent" : "Four screenshots of the demonstration, on a made-up request, laid out as sheets: the message, the filled-in form, the per-traveller table with empty amounts, then the list of missing price values"}
+                feuilles={[P_MESSAGE, P_FICHE, P_DEVIS, P_ENVOI]}
+                cles={clesProjet(["message", "fiche", "devis", "envoi"])}
+                alt={fr ? "Quatre vues de la maquette de l'outil tel qu'il est visé, sur une demande inventée, posées comme des feuilles : le message, la fiche de demande remplie, le devis calculé avec la grille, puis la proposition relue et envoyée en PDF" : "Four views of the mock-up of the tool as intended, on a made-up request, laid out as sheets: the message, the filled-in request form, the quote priced with the rates, then the proposal reviewed and sent as a PDF"}
                 legende={ta("recitLegende")}
               >
                 <ol style={{ listStyle: "none", padding: 0, margin: 0 }}>

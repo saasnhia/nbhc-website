@@ -61,7 +61,7 @@ export default function VisuelDemo({ sorte, fr }: { sorte: Sorte; fr: boolean })
               <div style={{ marginTop: 12 }}><LienSec href="/sur-mesure">{ta("surMesureLien")}</LienSec></div>
             </div>
             <figure style={{ margin: 0 }}>
-              <img className="gros-plan" src="/da/projet-champs.webp" width={780} height={760} alt={ta("e2Alt")} loading="lazy" decoding="async" />
+              <img className="gros-plan" src="/da/projet7-fiche.webp" width={780} height={612} alt={ta("e2Alt")} loading="lazy" decoding="async" />
               <figcaption className="t-legende" style={{ marginTop: 8 }}>{ta("recitLegende")}</figcaption>
             </figure>
           </>

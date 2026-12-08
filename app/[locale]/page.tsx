@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import Film from "@/components/da/Film";
 import Pages3D from "@/components/da/Pages3D";
-import { MAIL, FORMULAIRE, MANQUE, clesProjet } from "@/components/da/projet3d";
+import { P_MESSAGE, P_FICHE, P_DEVIS, clesProjet } from "@/components/da/projet3d";
 import Devis3D from "@/components/da/Devis3D";
 import { Appel, Confiance, LienSec } from "@/components/da/Blocs";
 import { breadcrumbSchema, faqPageSchema } from "@/lib/schema";
@@ -48,9 +48,9 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const faqSchema = faqPageSchema(QUESTIONS.map((n) => ({ question: tFaq(`q${n}`), answer: tFaq(`a${n}`) })));
 
   const etapes = [
-    { titre: t("e1Titre"), texte: t("e1Texte"), img: "/da/projet-demande.webp", alt: t("e1Alt"), w: 780, h: 700 },
-    { titre: t("e2Titre"), texte: t("e2Texte"), img: "/da/projet-champs.webp", alt: t("e2Alt"), w: 780, h: 760 },
-    { titre: t("e3Titre"), texte: t("e3Texte"), img: "/da/projet-manque.webp", alt: t("e3Alt"), w: 780, h: 1000 },
+    { titre: t("e1Titre"), texte: t("e1Texte"), img: "/da/projet7-message.webp", alt: t("e1Alt"), w: 780, h: 510 },
+    { titre: t("e2Titre"), texte: t("e2Texte"), img: "/da/projet7-fiche.webp", alt: t("e2Alt"), w: 780, h: 612 },
+    { titre: t("e3Titre"), texte: t("e3Texte"), img: "/da/projet7-devis.webp", alt: t("e3Alt"), w: 780, h: 664 },
   ];
 
   return (
@@ -116,8 +116,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 <p style={{ marginTop: 6, fontWeight: 600 }}>{t("surMesurePhrase")}</p>
                 <p style={{ marginTop: 6, color: "var(--doux)" }}>{t("surMesureTexte")}</p>
                 <figure style={{ margin: "16px 0 0" }}>
-                  <img className="gros-plan" src="/da/projet-manque.webp" width={780} height={1000} alt={t("e3Alt")} loading="lazy" decoding="async" style={{ aspectRatio: "16 / 9", objectFit: "cover", objectPosition: "top" }} />
-                  <figcaption className="t-legende" style={{ marginTop: 10 }}>{tc("invente")} {fr ? "La démonstration du projet en cours, sur une agence inventée." : "The demonstration of the project under way, on a made-up agency. The screens are in French."}</figcaption>
+                  <img className="gros-plan" src="/da/projet7-devis.webp" width={780} height={664} alt={t("e3Alt")} loading="lazy" decoding="async" style={{ aspectRatio: "16 / 9", objectFit: "cover", objectPosition: "top" }} />
+                  <figcaption className="t-legende" style={{ marginTop: 10 }}>{tc("invente")} {fr ? "Maquette de l'outil tel qu'il est visé, sur une agence inventée." : "Mock-up of the tool as intended, on a made-up agency. The screens are in French."}</figcaption>
                 </figure>
                 <div style={{ marginTop: 12 }}><LienSec href="/sur-mesure">{t("surMesureLien")}</LienSec></div>
               </article>
@@ -132,9 +132,9 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <p className="t-chapeau" style={{ marginTop: 14 }}>{t("recitChapeau")}</p>
             <div style={{ marginTop: 40 }}>
               <Pages3D
-                feuilles={[MAIL, FORMULAIRE, MANQUE]}
-                cles={clesProjet(["mail", "formulaire", "manque"])}
-                alt={fr ? "Trois captures de la démonstration, sur une demande inventée, posées comme des feuilles : le message de la cliente, le formulaire rempli, puis la liste des valeurs de prix qui manquent" : "Three screenshots of the demonstration, on a made-up request, laid out as sheets: the client's message, the filled-in form, then the list of missing price values"}
+                feuilles={[P_MESSAGE, P_FICHE, P_DEVIS]}
+                cles={clesProjet(["message", "fiche", "devis"])}
+                alt={fr ? "Trois vues de la maquette de l'outil tel qu'il est visé, sur une demande inventée, posées comme des feuilles : le message de la cliente, la fiche de demande remplie, puis le devis calculé avec la grille de l'agence" : "Three views of the mock-up of the tool as intended, on a made-up request, laid out as sheets: the client's message, the filled-in request form, then the quote priced with the agency's rates"}
                 legende={t("recitLegende")}
               >
                 <ol style={{ listStyle: "none", padding: 0, margin: 0 }}>

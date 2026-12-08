@@ -18,12 +18,26 @@ export const FORMULAIRE = F("formulaire");
 export const VOYAGEURS = F("voyageurs");
 export const MANQUE = F("manque");
 
+/* Passe 7 (08/12/2026) : les vues de la maquette de l'outil tel qu'il est visé
+   (site7\LISEZMOI.md §4), à la place des captures du banc de démonstration.
+   780 px de large, hauteurs différentes : la scène prend la plus haute, et les
+   plus courtes sont complétées par leur propre fond (#F4F2EE), sans déformation. */
+const P = (nom: string, h: number): Feuille => ({ src: `/da/projet7-${nom}.webp`, w: 780, h, fond: "#F4F2EE" });
+export const P_MESSAGE = P("message", 510);
+export const P_FICHE = P("fiche", 612);
+export const P_DEVIS = P("devis", 664);
+export const P_ENVOI = P("envoi", 664);
+
 // Points visés sur chaque feuille (fractions), relevés sur les captures.
 const VISEES = {
   mail: { fx: 0.5, fy: 0.3 },          // les passages surlignés
   formulaire: { fx: 0.5, fy: 0.36 },   // un champ et sa phrase source
   voyageurs: { fx: 0.5, fy: 0.84 },    // le montant vide (« — ») et sa note
   manque: { fx: 0.5, fy: 0.2 },        // « il manque trois valeurs de votre grille »
+  message: { fx: 0.5, fy: 0.42 },      // les passages surlignés du message
+  fiche: { fx: 0.5, fy: 0.45 },        // une valeur « citée » et sa phrase
+  devis: { fx: 0.5, fy: 0.52 },        // les lignes marquées « grille »
+  envoi: { fx: 0.55, fy: 0.84 },       // « Relu par le conseiller », la proposition envoyée
 };
 type Visee = keyof typeof VISEES;
 

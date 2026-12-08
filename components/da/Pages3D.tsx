@@ -8,9 +8,12 @@ import { etat, cadrer, lumieres, eclairer, ombrer, type Camera } from "./volume"
    capture existante (le guide, ou le banc de démonstration aux données
    inventées), jamais redessinée ni générée. À chaque étape, la feuille du
    dessus se tourne comme une page et découvre la suivante. Sous 900 px ou en
-   mouvement réduit, rien ne bouge : chaque étape montre sa capture, lisible. */
+   mouvement réduit, rien ne bouge : chaque étape montre sa capture, lisible.
+   Depuis la passe 7 (08/12/2026), le projet de l'agence montre les vues de la
+   maquette de l'outil tel qu'il est visé (`projet7-*`, écrans redessinés,
+   données inventées), et sa légende le dit. */
 
-export type Feuille = { src: string; srcSet?: string; w: number; h: number };
+export type Feuille = { src: string; srcSet?: string; w: number; h: number; fond?: string };
 export type ClePages = Camera & { page: number }; // page : 0 = la première ; 1,5 = la première à mi-tour de la deuxième
 
 type Props = {
@@ -24,7 +27,9 @@ type Props = {
 export default function Pages3D({ feuilles, cles, alt, legende, children }: Props) {
   const racine = useRef<HTMLDivElement>(null);
   const scene = useRef<HTMLDivElement>(null);
-  const ratio = feuilles[0].h / feuilles[0].w;
+  /* La scène prend la feuille la plus haute ; une feuille plus courte qui a un
+     `fond` est posée en haut et complétée par ce fond, sans déformation. */
+  const ratio = Math.max(...feuilles.map((f) => f.h / f.w));
 
   useEffect(() => {
     const r = racine.current, sc = scene.current;
@@ -93,7 +98,7 @@ export default function Pages3D({ feuilles, cles, alt, legende, children }: Prop
             {feuilles.map((f) => (
               <div key={f.src} className="d3-feuille">
                 <div className="d3-recto">
-                  <img src={f.src} srcSet={f.srcSet} sizes="(min-width: 900px) 1200px, 1px" width={f.w} height={f.h} alt="" loading="lazy" decoding="async" />
+                  <img src={f.src} srcSet={f.srcSet} sizes="(min-width: 900px) 1200px, 1px" width={f.w} height={f.h} alt="" loading="lazy" decoding="async" style={f.fond ? { objectFit: "contain", objectPosition: "50% 0", background: f.fond } : undefined} />
                   <span className="v-ombrage" /><span className="v-reflet" />
                 </div>
                 <div className="d3-dos"><span className="v-ombrage-dos" /></div>
