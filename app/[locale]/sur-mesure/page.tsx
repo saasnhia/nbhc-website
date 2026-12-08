@@ -28,7 +28,7 @@ export default async function PageSurMesure({ params }: { params: Promise<{ loca
   // H4 (03/12/2026) : le storyboard du projet en volume, quatre étapes.
   const montrer = [
     { titre: t("m1Titre"), texte: t("m1Texte"), img: "/da/projet7-message.webp", alt: ta("e1Alt"), w: 780, h: 510 },
-    { titre: ta("e2Titre"), texte: ta("e2Texte"), img: "/da/projet7-fiche.webp", alt: ta("e2Alt"), w: 780, h: 612 },
+    { titre: t("m2bTitre"), texte: t("m2bTexte"), img: "/da/projet7-fiche.webp", alt: ta("e2Alt"), w: 780, h: 612 },
     { titre: t("m2Titre"), texte: t("m2Texte"), img: "/da/projet7-devis.webp", alt: t("m2Alt"), w: 780, h: 664 },
     { titre: t("m3Titre"), texte: t("m3Texte"), img: "/da/projet7-envoi.webp", alt: t("m3Alt"), w: 780, h: 664 },
   ];
