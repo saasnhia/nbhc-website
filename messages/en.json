@@ -762,10 +762,10 @@
     "commun": {
       "cta": "Book 30 minutes",
       "ctaNote": "30 minutes by video call, free.",
-      "pause": "Pause the video",
-      "lire": "Play the video",
-      "sonActiver": "Turn sound on",
-      "sonCouper": "Turn sound off",
+      "pause": "Pause the film",
+      "lire": "Play the film",
+      "sonActiver": "Listen with sound",
+      "sonCouper": "Mute",
       "demo": "Demonstration.",
       "invente": "Made-up example.",
       "nonLivre": "NBHC has not yet delivered a custom tool to a client."
@@ -788,10 +788,10 @@
       "titre": "AI that adapts to your business. Not the other way around.",
       "chapeau": "We build your software around your rules and the way you work. It prepares the repetitive work; you sign off on every result.",
       "cta2": "Try Devizly, no account needed",
-      "heroLegende": "Demonstration. Devizly, from description to quote: the interface and the document are real, the agency and its client are made up.",
-      "heroFilm": "Demonstration film: a service is described in Devizly, then the quote appears line by line up to the total.",
+      "heroLegende": "Demo. Devizly, from description to quote: the screen and the quote follow Devizly's own; the agency and its client are made up.",
+      "heroFilm": "Demo film: a service is described in Devizly, “Générer le devis” (generate quote) is clicked, then the quote builds line by line up to the total.",
       "heroF6Film": "Abstract animation: a golden piece comes down and fits exactly into the hollow of a white block, then rises again.",
-      "heroF6Legende": "Illustration generated with Higgsfield (AI): it shows no real software and no real client.",
+      "heroF6Legende": "Illustration: it shows no real software and no real client.",
       "offresTitre": "Our products, and yours",
       "devizlyEtat": "Open, on devizly.fr",
       "devizlyPhrase": "Smart invoicing for agencies, freelancers and businesses.",
@@ -818,8 +818,8 @@
       "e2Alt": "The quote form filled in: each value with the client's sentence",
       "e3Titre": "Prices stay yours",
       "e3Texte": "Amounts come from your price grid. When a value is missing, the tool says so instead of making it up.",
-      "e3Alt": "The list of the three price-grid values missing to price the booking",
-      "recitLegende": "Made-up example. Demonstration of the project under way, replayed on a made-up agency and made-up travellers. The demonstration screens are in French.",
+      "e3Alt": "The quote priced line by line with the agency's rates, each amount tagged “grille”",
+      "recitLegende": "Mock-up of the tool as intended, with a made-up agency, request and prices.",
       "recitLien": "See where the project stands",
       "confianceTitre": "We are starting out, and we say so.",
       "confianceTexte": "What exists today: Devizly, open, which you can try without an account; and a custom project under way, and we say where it stands.",
@@ -845,7 +845,7 @@
       "cta": "Try the demo, no account needed",
       "cta2": "Open devizly.fr",
       "filmLegende": "Demonstration. The interface and documents are Devizly's; the agency Studio Pivoine and the bakery Boulangerie des Trois Épis are made up. Devizly is in French.",
-      "film1": "Demonstration film: the job is described, then the quote appears line by line up to the total.",
+      "film1": "Demo film: the job is described, “Générer le devis” (generate quote) is clicked, then the quote builds line by line up to the total.",
       "film2": "Demonstration film: the quote goes from sent to signed, the signature appears, then the invoice is marked paid.",
       "parcoursTitre": "From request to payment",
       "p1Titre": "You describe the job",
@@ -875,7 +875,8 @@
       "pourquoiUrl": "https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation",
       "appelTitre": "Try it on your own job.",
       "appelTexte": "The demo runs on devizly.fr, without creating an account.",
-      "d3Alt": "A Devizly quote in 3D: the sheet stands up and its lines appear, it is seen from three quarters, from the side, signed, then it turns over onto the invoice marked paid."
+      "d3Alt": "A Devizly quote in 3D: the sheet stands up and its lines appear, it is seen from three quarters, from the side, signed, then it turns over onto the invoice marked paid.",
+      "film1Legende": "Demo. The screen and the quote follow Devizly's own; the agency Studio Pivoine and the bakery Boulangerie des Trois Épis are made up. Devizly is in French."
     },
     "vlogyz": {
       "metaTitre": "Vlogyz: your talking-head videos, edited by AI",
@@ -917,20 +918,21 @@
       "fService": "Go-live",
       "fServiceEtat": "Not yet",
       "frise": "Where the project stands",
-      "filmLegende": "Made-up example. The demonstration, replayed on a made-up agency, tours and travellers. The real agency is not named. The screens are in French.",
-      "film": "Demonstration film: a made-up client's message, the fields filled with her sentences, the match with a tour, then the list of missing price values.",
-      "montrerTitre": "What the demonstration shows today",
+      "filmLegende": "Mock-up of the tool as intended, replayed with a made-up agency, tours, prices and travellers. The real agency is not named.",
+      "film": "Demo film: a made-up client's message is read, the request form fills in with her own words, a tour from the catalogue is matched, the quote is priced with the agency's rates, then the adviser reviews and sends the proposal.",
+      "montrerTitre": "What the tool is meant to do, on a made-up request",
       "m1Titre": "The message, read",
       "m1Texte": "Each useful passage is picked out in the client's message.",
-      "m2Titre": "Who travels, and how",
-      "m2Texte": "Traveller by traveller: nights, room, dates, each with the sentence that supports it. Amounts stay empty.",
-      "m2Alt": "The traveller-by-traveller table, amounts empty",
-      "m3Titre": "What is missing to price it",
-      "m3Texte": "The tool guesses no price: it says which values of the grid are missing. Full pricing will come with the agency's grid.",
+      "m2Titre": "The quote, priced with your rates",
+      "m2Texte": "The tour comes from your catalogue, every amount from your price grid. Nothing is guessed: a missing value is flagged.",
+      "m2Alt": "The quote line by line, each amount tagged “grille” (rate grid)",
+      "m3Titre": "The adviser reviews and sends",
+      "m3Texte": "Nothing goes out without the adviser: they review, adjust if needed, then send the proposal as a PDF.",
       "inventeNote": "The example shown is made up: not the agency, not its tours, not its prices.",
       "confianceTitre": "We are starting out, and we say so.",
       "appelTitre": "Show us what gets redone by hand at your place.",
-      "appelTexte": "30 minutes by video call. If a tool can take it on, we tell you. If not, we tell you too."
+      "appelTexte": "30 minutes by video call. If a tool can take it on, we tell you. If not, we tell you too.",
+      "m3Alt": "The proposal reviewed by the adviser, sent as a PDF"
     },
     "methode": {
       "metaTitre": "The NBHC method: four steps, a document at each one",
@@ -1003,7 +1005,7 @@
       "prerequis": "You will need a Claude plan that includes Claude Code: the free plan does not (claude.com/pricing, read on 03/12/2026). The method has only been used on Windows 11."
     },
     "exemples": {
-      "legende": "Illustrated example of what a custom tool could do in this trade; the set is generated with Higgsfield (AI). No real client or software is shown.",
+      "legende": "Example of what a custom tool could do in this trade, with made-up data: no real client or software.",
       "description": "Example for {metier}: {titre}. 1. {e1} 2. {e2} 3. {e3} {fin}",
       "garage-automobile": {
         "titre": "From call to booking",
@@ -1024,7 +1026,7 @@
         "e1": "The phone rings in the middle of service.",
         "e2": "The assistant takes the booking and adds it to the floor plan.",
         "e3": "The day before, a message asks the guest to confirm.",
-        "fin": "You handle special requests."
+        "fin": "You approve special requests."
       },
       "opticien": {
         "titre": "From workshop to customer",
@@ -1052,14 +1054,14 @@
         "e1": "A client calls during a colour treatment.",
         "e2": "The assistant offers a free slot and books it.",
         "e3": "The day before, a reminder is sent.",
-        "fin": "You stay in charge of the schedule."
+        "fin": "You approve the schedule."
       },
       "salle-de-sport": {
         "titre": "From booked class to freed-up spot",
         "e1": "A member books a group class.",
         "e2": "The day before, a reminder asks them to confirm.",
         "e3": "A spot frees up: it's offered to the waiting list.",
-        "fin": "You set the rules."
+        "fin": "You set the rules and sign off."
       },
       "association-sportive": {
         "titre": "From sign-up to membership fee",

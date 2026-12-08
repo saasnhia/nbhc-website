@@ -13,8 +13,8 @@ export async function generateMetadata({
     ? "Automatisation pour agence de voyage : demandes, devis, relances"
     : "Automation for travel agencies: requests, quotes, follow-ups";
   const description = isFr
-    ? "Un outil sur mesure pour une agence de voyage : la demande du client rangée dans votre fiche, un devis préparé avec vos circuits et vos tarifs, des relances préparées. Vous validez tout."
-    : "A custom tool for a travel agency: the client's request sorted into your form, a quote drafted with your tours and rates, follow-ups drafted for you. You sign off on everything.";
+    ? "Un exemple de ce qu'un outil sur mesure pourrait faire pour une agence de voyage : ranger la demande du client dans votre fiche, préparer le devis avec vos circuits et vos tarifs, préparer les relances. Vous valideriez chaque envoi."
+    : "An example of what a custom tool could do for a travel agency: sort the client's request into your form, draft the quote with your tours and rates, draft the follow-ups. You would sign off on every message sent.";
 
   return {
     title,

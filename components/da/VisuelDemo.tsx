@@ -48,8 +48,7 @@ export default function VisuelDemo({ sorte, fr }: { sorte: Sorte; fr: boolean })
               <div style={{ marginTop: 12 }}><LienSec href="/vlogyz">{ta("vlogyzLien")}</LienSec></div>
             </div>
             <figure style={{ margin: 0 }}>
-              <Film nom="F4" vertical={false} description={ta("vlogyzFilm")} pause={tc("pause")} lire={tc("lire")} son={{ activer: tc("sonActiver"), couper: tc("sonCouper") }} />
-              <figcaption className="t-legende" style={{ marginTop: 8 }}>{ta("vlogyzLegende")}</figcaption>
+              <Film nom="F4" vertical={false} description={ta("vlogyzFilm")} pause={tc("pause")} lire={tc("lire")} son={{ activer: tc("sonActiver"), couper: tc("sonCouper"), legende: ta("vlogyzLegende") }} />
             </figure>
           </>
         )}

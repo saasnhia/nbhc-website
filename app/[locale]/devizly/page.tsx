@@ -63,7 +63,7 @@ export default async function PageDevizly({ params }: { params: Promise<{ locale
             </div>
             <figure style={{ margin: "40px 0 0" }}>
               <Film nom="F1" description={t("film1")} pause={tc("pause")} lire={tc("lire")} eager />
-              <figcaption className="t-legende" style={{ marginTop: 10 }}>{t("filmLegende")}</figcaption>
+              <figcaption className="t-legende" style={{ marginTop: 10 }}>{t("film1Legende")}</figcaption>
             </figure>
           </div>
         </section>

@@ -762,9 +762,9 @@
     "commun": {
       "cta": "Réserver 30 minutes",
       "ctaNote": "30 minutes en visio, gratuit.",
-      "pause": "Mettre la vidéo en pause",
-      "lire": "Lire la vidéo",
-      "sonActiver": "Activer le son",
+      "pause": "Mettre le film en pause",
+      "lire": "Relancer le film",
+      "sonActiver": "Écouter avec le son",
       "sonCouper": "Couper le son",
       "demo": "Démonstration.",
       "invente": "Exemple inventé.",
@@ -788,10 +788,10 @@
       "titre": "L'IA qui s'adapte à votre entreprise. Pas l'inverse.",
       "chapeau": "On construit votre logiciel autour de vos règles et de votre façon de travailler. Il prépare le travail répétitif ; vous validez chaque résultat.",
       "cta2": "Essayer Devizly sans compte",
-      "heroLegende": "Démonstration. Devizly, de la description au devis : l'interface et le document sont réels, l'agence et son client sont inventés.",
-      "heroFilm": "Film de démonstration : une prestation est décrite dans Devizly, puis le devis apparaît ligne par ligne jusqu'au total.",
+      "heroLegende": "Démonstration. Devizly, de la description au devis : l'écran et le devis reprennent ceux de Devizly ; l'agence et son client sont inventés.",
+      "heroFilm": "Film de démonstration : une prestation est décrite dans Devizly, on clique sur « Générer le devis », puis le devis se construit ligne par ligne jusqu'au total.",
       "heroF6Film": "Animation abstraite : une pièce dorée descend et s'emboîte exactement dans le creux d'un bloc blanc, puis remonte.",
-      "heroF6Legende": "Illustration générée avec Higgsfield (IA) : elle ne montre ni un logiciel ni un client réels.",
+      "heroF6Legende": "Illustration : elle ne montre ni un logiciel ni un client réels.",
       "offresTitre": "Nos produits, et le vôtre",
       "devizlyEtat": "Ouvert, sur devizly.fr",
       "devizlyPhrase": "La facturation intelligente pour agences, freelances et entreprises.",
@@ -818,8 +818,8 @@
       "e2Alt": "Le formulaire de devis rempli : chaque valeur avec la phrase du client",
       "e3Titre": "Les prix restent les vôtres",
       "e3Texte": "Les montants viennent de votre grille. Quand une valeur manque pour chiffrer, l'outil le dit au lieu de l'inventer.",
-      "e3Alt": "La liste des trois valeurs de la grille de prix qui manquent pour chiffrer",
-      "recitLegende": "Exemple inventé. Démonstration du projet en cours, rejouée sur une agence et des voyageurs inventés.",
+      "e3Alt": "Le devis calculé ligne par ligne avec la grille de l'agence, chaque montant marqué « grille »",
+      "recitLegende": "Maquette de l'outil tel qu'il est visé, sur une agence, une demande et des prix inventés.",
       "recitLien": "Voir où en est le projet",
       "confianceTitre": "On démarre, et on vous le dit.",
       "confianceTexte": "Ce qui existe aujourd'hui : Devizly, ouvert, que vous pouvez essayer sans compte ; et un projet sur mesure en cours, dont on dit où il en est.",
@@ -845,7 +845,7 @@
       "cta": "Essayer la démonstration, sans compte",
       "cta2": "Ouvrir devizly.fr",
       "filmLegende": "Démonstration. L'interface et les documents sont ceux de Devizly ; l'agence Studio Pivoine et la Boulangerie des Trois Épis sont inventées.",
-      "film1": "Film de démonstration : la prestation est décrite, puis le devis apparaît ligne par ligne jusqu'au total.",
+      "film1": "Film de démonstration : la prestation est décrite, on clique sur « Générer le devis », puis le devis se construit ligne par ligne jusqu'au total.",
       "film2": "Film de démonstration : le devis passe de « envoyé » à « signé », la signature apparaît, puis la facture est marquée payée.",
       "parcoursTitre": "De la demande au paiement",
       "p1Titre": "Vous décrivez la prestation",
@@ -875,7 +875,8 @@
       "appelTitre": "Essayez-le sur votre propre prestation.",
       "appelTexte": "La démonstration se fait sur devizly.fr, sans créer de compte.",
       "pourquoiUrl": "https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation",
-      "d3Alt": "Un devis Devizly en volume : la feuille se redresse et ses lignes apparaissent, on la voit de trois quarts, de côté, signée, puis elle se retourne sur la facture marquée payée."
+      "d3Alt": "Un devis Devizly en volume : la feuille se redresse et ses lignes apparaissent, on la voit de trois quarts, de côté, signée, puis elle se retourne sur la facture marquée payée.",
+      "film1Legende": "Démonstration. L'écran et le devis reprennent ceux de Devizly ; l'agence Studio Pivoine et la Boulangerie des Trois Épis sont inventées."
     },
     "vlogyz": {
       "metaTitre": "Vlogyz : le montage de vos vidéos parlées, préparé par l'IA",
@@ -917,20 +918,21 @@
       "fService": "Mise en service",
       "fServiceEtat": "Pas encore",
       "frise": "Où en est le projet",
-      "filmLegende": "Exemple inventé. La démonstration, rejouée sur une agence, des circuits et des voyageurs inventés. L'agence réelle n'est pas nommée.",
-      "film": "Film de démonstration : le message d'une cliente inventée, les champs remplis avec ses phrases, le rapprochement avec un circuit, puis la liste des valeurs de prix qui manquent.",
-      "montrerTitre": "Ce que la démonstration montre aujourd'hui",
+      "filmLegende": "Maquette de l'outil tel qu'il est visé, rejouée sur une agence, des circuits, des prix et des voyageurs inventés. L'agence réelle n'est pas nommée.",
+      "film": "Film de démonstration : le message d'une cliente inventée est lu, la fiche de demande se remplit avec ses phrases, un circuit du catalogue est retenu, le devis se calcule avec la grille de l'agence, puis le conseiller relit et envoie la proposition.",
+      "montrerTitre": "Ce que l'outil doit faire, sur une demande inventée",
       "m1Titre": "Le message, lu",
       "m1Texte": "Chaque passage utile est repéré dans le message du client.",
-      "m2Titre": "Qui voyage, et comment",
-      "m2Texte": "Voyageur par voyageur : nuits, chambre, dates, chacun avec la phrase qui le justifie. Les montants restent vides.",
-      "m2Alt": "Le tableau voyageur par voyageur, montants vides",
-      "m3Titre": "Ce qui manque pour chiffrer",
-      "m3Texte": "L'outil ne devine aucun prix : il dit quelles valeurs de la grille manquent. Le chiffrage complet viendra avec la grille de l'agence.",
+      "m2Titre": "Le devis, calculé avec votre grille",
+      "m2Texte": "Le circuit vient de votre catalogue, chaque montant de votre grille de prix. Rien n'est deviné : une valeur qui manque est signalée.",
+      "m2Alt": "Le devis ligne par ligne, chaque montant marqué « grille »",
+      "m3Titre": "Le conseiller relit et envoie",
+      "m3Texte": "Rien ne part sans le conseiller : il relit, ajuste si besoin, puis envoie la proposition en PDF.",
       "inventeNote": "L'exemple montré est inventé : ni l'agence, ni ses circuits, ni ses prix.",
       "confianceTitre": "On démarre, et on vous le dit.",
       "appelTitre": "Montrez-nous ce qui se refait à la main chez vous.",
-      "appelTexte": "30 minutes en visio. Si un outil peut le prendre en charge, on vous le dit. Sinon, on vous le dit aussi."
+      "appelTexte": "30 minutes en visio. Si un outil peut le prendre en charge, on vous le dit. Sinon, on vous le dit aussi.",
+      "m3Alt": "La proposition relue par le conseiller, envoyée en PDF"
     },
     "methode": {
       "metaTitre": "La méthode NBHC : quatre étapes, un document à chacune",
@@ -1003,7 +1005,7 @@
       "prerequis": "Il faudra un abonnement Claude qui comprend Claude Code : l'offre gratuite ne le comprend pas (claude.com/pricing, lu le 03/12/2026). La méthode n'a été employée que sous Windows 11."
     },
     "exemples": {
-      "legende": "Exemple illustré de ce qu'un outil sur mesure pourrait faire dans ce métier ; le décor est généré avec Higgsfield (IA). Aucun client ni logiciel réel n'y figure.",
+      "legende": "Exemple de ce qu'un outil sur mesure pourrait faire dans ce métier, sur des données inventées : ni client ni logiciel réels.",
       "description": "Exemple pour {metier} : {titre}. 1. {e1} 2. {e2} 3. {e3} {fin}",
       "garage-automobile": {
         "titre": "De l'appel au rendez-vous",
@@ -1024,7 +1026,7 @@
         "e1": "Le téléphone sonne en plein service.",
         "e2": "L'assistant prend la réservation et l'inscrit au plan de salle.",
         "e3": "La veille, un message demande de confirmer la table.",
-        "fin": "Vous gardez la main sur les demandes particulières."
+        "fin": "Vous validez les demandes particulières."
       },
       "opticien": {
         "titre": "De l'atelier au client",
@@ -1052,14 +1054,14 @@
         "e1": "Une cliente appelle pendant une coloration.",
         "e2": "L'assistant propose un créneau libre et le réserve.",
         "e3": "La veille, un rappel lui est envoyé.",
-        "fin": "Vous gardez la main sur le planning."
+        "fin": "Vous validez le planning."
       },
       "salle-de-sport": {
         "titre": "Du cours réservé à la place libérée",
         "e1": "Un adhérent réserve un cours collectif.",
         "e2": "La veille, un rappel lui demande de confirmer.",
         "e3": "Une place se libère : elle est proposée à la liste d'attente.",
-        "fin": "Vous fixez les règles."
+        "fin": "Vous fixez les règles et vous validez."
       },
       "association-sportive": {
         "titre": "De l'inscription à la cotisation",

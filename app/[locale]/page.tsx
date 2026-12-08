@@ -106,8 +106,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 <p style={{ marginTop: 6, fontWeight: 600 }}>{t("vlogyzPhrase")}</p>
                 <p style={{ marginTop: 6, color: "var(--doux)" }}>{t("vlogyzTexte")}</p>
                 <figure style={{ margin: "16px 0 0" }}>
-                  <Film nom="F4" vertical={false} description={t("vlogyzFilm")} pause={tc("pause")} lire={tc("lire")} son={{ activer: tc("sonActiver"), couper: tc("sonCouper") }} />
-                  <figcaption className="t-legende" style={{ marginTop: 10 }}>{t("vlogyzLegende")}</figcaption>
+                  <Film nom="F4" vertical={false} description={t("vlogyzFilm")} pause={tc("pause")} lire={tc("lire")} son={{ activer: tc("sonActiver"), couper: tc("sonCouper"), legende: t("vlogyzLegende") }} />
                 </figure>
                 <div style={{ marginTop: 12 }}><LienSec href="/vlogyz">{t("vlogyzLien")}</LienSec></div>
               </article>
