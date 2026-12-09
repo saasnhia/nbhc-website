@@ -74,23 +74,23 @@ export default function FAQPage() {
           font-weight: 600;
           color: var(--text);
           line-height: 1.5;
-          transition: color 0.2s;
+          transition: color 150ms ease-out;
         }
         .faq-question:hover { color: var(--gold); }
+        /* La réponse glisse jusqu’à sa hauteur réelle (grille 0fr -> 1fr), pas
+           jusqu’à un plafond : avec max-height: 500px, elle sautait à
+           l’ouverture et marquait un temps mort à la fermeture (passe 8). */
         .faq-answer {
-          overflow: hidden;
-          max-height: 0;
-          transition: max-height 0.3s ease, padding 0.3s ease;
-          padding: 0 0;
+          display: grid;
+          grid-template-rows: 0fr;
+          transition: grid-template-rows 300ms var(--ease-out);
         }
-        .faq-answer.open {
-          max-height: 500px;
-          padding: 0 0 20px 0;
-        }
+        .faq-answer.open { grid-template-rows: 1fr; }
+        .faq-answer > div { overflow: hidden; min-height: 0; }
         .faq-chevron {
           flex-shrink: 0;
           margin-left: 16px;
-          transition: transform 0.3s ease;
+          transition: transform 150ms ease-out;
           color: var(--gold);
         }
         .faq-chevron.open { transform: rotate(180deg); }
@@ -102,7 +102,7 @@ export default function FAQPage() {
         style={{
           fontFamily: "var(--font-syne)",
           fontSize: "clamp(28px, 4vw, 40px)",
-          fontWeight: 700,
+          fontWeight: 560,
           color: "var(--text)",
           lineHeight: 1.1,
           marginBottom: 48,
@@ -114,7 +114,13 @@ export default function FAQPage() {
       <div>
         {faqItems.map((item, i) => (
           <div key={i} className="faq-item">
-            <button className="faq-question" onClick={() => toggle(i)}>
+            <button
+              type="button"
+              className="faq-question"
+              onClick={() => toggle(i)}
+              aria-expanded={openIndex === i}
+              aria-controls={`faq-reponse-${i}`}
+            >
               <span>{item.question}</span>
               <svg
                 className={`faq-chevron${openIndex === i ? " open" : ""}`}
@@ -122,6 +128,7 @@ export default function FAQPage() {
                 height="20"
                 viewBox="0 0 20 20"
                 fill="none"
+                aria-hidden="true"
               >
                 <path
                   d="M5 7.5L10 12.5L15 7.5"
@@ -132,10 +139,16 @@ export default function FAQPage() {
                 />
               </svg>
             </button>
-            <div className={`faq-answer${openIndex === i ? " open" : ""}`}>
-              <p style={{ margin: 0, color: "var(--text-muted)", fontSize: 15 }}>
-                {item.answer}
-              </p>
+            <div
+              id={`faq-reponse-${i}`}
+              className={`faq-answer${openIndex === i ? " open" : ""}`}
+              aria-hidden={openIndex !== i}
+            >
+              <div>
+                <p style={{ margin: 0, paddingBottom: 20, color: "var(--text-muted)", fontSize: 15 }}>
+                  {item.answer}
+                </p>
+              </div>
             </div>
           </div>
         ))}

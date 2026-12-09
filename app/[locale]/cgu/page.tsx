@@ -53,7 +53,7 @@ export default async function CGU({
         style={{
           fontFamily: "var(--font-syne)",
           fontSize: "clamp(28px, 4vw, 40px)",
-          fontWeight: 700,
+          fontWeight: 560,
           color: "var(--text)",
           lineHeight: 1.1,
           marginBottom: 48,
@@ -137,7 +137,7 @@ export default async function CGU({
           Le traitement des données personnelles est décrit dans notre{" "}
           <Link
             href={`/${locale}/politique-confidentialite`}
-            style={{ color: "var(--gold)", textDecoration: "none" }}
+            style={{ color: "var(--gold)", textDecoration: "underline", textDecorationThickness: 1, textUnderlineOffset: "0.2em", textDecorationColor: "var(--or)" }}
           >
             Politique de confidentialité
           </Link>

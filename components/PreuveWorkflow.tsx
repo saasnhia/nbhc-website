@@ -98,8 +98,11 @@ export default function PreuveWorkflow({ code, locale }: { code: string; locale:
   if (!f) return null;
   const L = locale === "en" ? LIBELLES.en : LIBELLES.fr;
 
+  /* Un groupe étiqueté, pas un repère : deux blocs de preuve peuvent être sur la même page
+     avec le même titre, et deux repères de même nom se confondent (axe landmark-unique). */
   return (
-    <section
+    <div
+      role="group"
       aria-label={L.titre}
       style={{
         marginTop: 18,
@@ -137,6 +140,6 @@ export default function PreuveWorkflow({ code, locale }: { code: string; locale:
       <Temps titre={L.t2}>{contenu.artefact}</Temps>
       <Temps titre={L.t3}>{contenu.validation}</Temps>
       <Temps titre={L.t4}>{contenu.defauts}</Temps>
-    </section>
+    </div>
   );
 }

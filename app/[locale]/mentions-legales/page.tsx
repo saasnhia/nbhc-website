@@ -52,7 +52,7 @@ export default async function MentionsLegales({
         style={{
           fontFamily: "var(--font-syne)",
           fontSize: "clamp(28px, 4vw, 40px)",
-          fontWeight: 700,
+          fontWeight: 560,
           color: "var(--text)",
           lineHeight: 1.1,
           marginBottom: 48,

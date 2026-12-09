@@ -340,12 +340,11 @@ export function FlowNode({
       </div>
       <span
         style={{
-          fontSize: 11.5,
+          fontSize: "0.8125rem",
           lineHeight: 1.35,
           color: isValidation ? "var(--gold-light)" : "var(--text-muted)",
           fontWeight: isValidation ? 600 : 400,
         }}
-        className="lg:text-[12.5px]"
       >
         {label}
       </span>

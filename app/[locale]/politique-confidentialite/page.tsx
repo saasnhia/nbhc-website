@@ -52,7 +52,7 @@ export default async function PolitiqueConfidentialite({
         style={{
           fontFamily: "var(--font-syne)",
           fontSize: "clamp(28px, 4vw, 40px)",
-          fontWeight: 700,
+          fontWeight: 560,
           color: "var(--text)",
           lineHeight: 1.1,
           marginBottom: 48,
@@ -85,7 +85,7 @@ export default async function PolitiqueConfidentialite({
           Contact :{" "}
           <a
             href="mailto:contact@nbhc.fr"
-            style={{ color: "var(--gold)", textDecoration: "none" }}
+            style={{ color: "var(--gold)", textDecoration: "underline", textDecorationThickness: 1, textUnderlineOffset: "0.2em", textDecorationColor: "var(--or)" }}
           >
             contact@nbhc.fr
           </a>
@@ -241,11 +241,11 @@ export default async function PolitiqueConfidentialite({
         <ul style={{ paddingLeft: 20, listStyleType: "disc" }}>
           <li>
             <strong style={{ color: "var(--text)" }}>Vercel Inc.</strong> : hébergement et diffusion du site.{" "}
-            <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "none" }}>Politique de confidentialité de Vercel</a>
+            <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline", textDecorationThickness: 1, textUnderlineOffset: "0.2em", textDecorationColor: "var(--or)" }}>Politique de confidentialité de Vercel</a>
           </li>
           <li>
             <strong style={{ color: "var(--text)" }}>Calendly</strong> : prise de rendez-vous, par les liens « Prendre rendez-vous » et « Réserver un créneau » du site.{" "}
-            <a href="https://calendly.com/legal/privacy-notice" target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "none" }}>Politique de confidentialité de Calendly</a>
+            <a href="https://calendly.com/legal/privacy-notice" target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline", textDecorationThickness: 1, textUnderlineOffset: "0.2em", textDecorationColor: "var(--or)" }}>Politique de confidentialité de Calendly</a>
           </li>
         </ul>
       </section>
@@ -278,7 +278,7 @@ export default async function PolitiqueConfidentialite({
           Pour exercer ces droits, contactez-nous a{" "}
           <a
             href="mailto:contact@nbhc.fr"
-            style={{ color: "var(--gold)", textDecoration: "none" }}
+            style={{ color: "var(--gold)", textDecoration: "underline", textDecorationThickness: 1, textUnderlineOffset: "0.2em", textDecorationColor: "var(--or)" }}
           >
             contact@nbhc.fr
           </a>

@@ -115,7 +115,7 @@ export default async function BlogPage({
           border-radius: 12px;
           padding: 32px;
           background: var(--surface);
-          transition: border-color 0.2s;
+          transition: border-color 150ms ease-out;
         }
         .blog-card:hover {
           border-color: var(--gold-border);
@@ -137,7 +137,7 @@ export default async function BlogPage({
         style={{
           fontFamily: "var(--font-syne)",
           fontSize: "clamp(28px, 4vw, 40px)",
-          fontWeight: 700,
+          fontWeight: 560,
           color: "var(--text)",
           lineHeight: 1.1,
           marginBottom: 48,

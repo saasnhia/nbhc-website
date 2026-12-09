@@ -118,13 +118,13 @@ export default async function PageDevizly({ params }: { params: Promise<{ locale
               </ul>
               <p className="t-legende" style={{ marginTop: 14 }}>{t("fonctionsNote")}</p>
             </div>
-            <aside aria-labelledby="pourquoi" style={{ alignSelf: "start", background: "var(--feuille)", borderRadius: 12, padding: 24, border: "1px solid var(--ligne)" }}>
+            <section aria-labelledby="pourquoi" style={{ alignSelf: "start", background: "var(--feuille)", borderRadius: 12, padding: 24, border: "1px solid var(--ligne)" }}>
               <h2 id="pourquoi" className="t-sous-titre">{t("pourquoiTitre")}</h2>
               <p style={{ marginTop: 10, fontSize: "1.0625rem" }}>{t("pourquoiTexte")}</p>
               <p className="t-legende" style={{ marginTop: 10 }}>
                 <a href={t("pourquoiUrl")} target="_blank" rel="noopener noreferrer" className="lien-or">{t("pourquoiSource")}</a>
               </p>
-            </aside>
+            </section>
           </div>
         </section>
 

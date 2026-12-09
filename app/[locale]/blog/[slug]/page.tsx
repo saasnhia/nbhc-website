@@ -161,7 +161,7 @@ function inlineFormat(text: string): string {
   // Links
   text = text.replace(
     /\[(.+?)\]\((.+?)\)/g,
-    '<a href="$2" style="color:var(--gold);text-decoration:none" target="_blank" rel="noopener noreferrer">$1</a>'
+    '<a href="$2" style="color:var(--gold);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:0.2em;text-decoration-color:var(--or)" target="_blank" rel="noopener noreferrer">$1</a>'
   );
   return text;
 }
@@ -265,7 +265,7 @@ export default async function BlogPostPage({
         style={{
           fontFamily: "var(--font-syne)",
           fontSize: "clamp(28px, 4vw, 40px)",
-          fontWeight: 700,
+          fontWeight: 560,
           color: "var(--text)",
           lineHeight: 1.15,
           marginBottom: 16,

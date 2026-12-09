@@ -161,7 +161,12 @@ button:focus-visible,
   align-items: center;
   justify-content: center;
   min-height: 48px;
-  padding: 0 22px;
+  /* Un libellé long passe sur deux lignes à 390 (/methode) : de l’air au-dessus
+     et au-dessous, et le texte centré (passe 8). Sur une ligne, rien ne change :
+     la hauteur reste celle de min-height. */
+  padding: 10px 22px;
+  line-height: 1.3;
+  text-align: center;
   border-radius: 999px;
   background: var(--encre);
   color: #fff;
@@ -406,7 +411,9 @@ button:focus-visible,
 .metiers-exemples { display: grid; gap: 20px; margin-top: 28px; }
 .metiers-onglets {
   display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none;
-  margin: 0 -20px; padding: 2px 20px 4px; scroll-padding-inline: 20px;
+  /* Bord à bord dans la gouttière du .conteneur (16 px sous 900 px) : avec
+     20 px, la bande dépassait de 4 px de chaque côté (passe 8, débordement à 390). */
+  margin: 0 -16px; padding: 2px 16px 4px; scroll-padding-inline: 16px;
 }
 .metiers-onglets::-webkit-scrollbar { display: none; }
 .metiers-onglet {
