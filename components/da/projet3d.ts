@@ -6,17 +6,8 @@ import type { ClePages, Feuille } from "./Pages3D";
    (viewport 600 px, deviceScaleFactor 2), une feuille par étape. Jamais la
    vraie démonstration, ni une de ses données. */
 
-const F = (nom: string): Feuille => ({
-  src: `/da/3d/agence-${nom}-1184.webp`,
-  srcSet: `/da/3d/agence-${nom}-600.webp 600w, /da/3d/agence-${nom}-1184.webp 1184w`,
-  w: 1184,
-  h: 1540,
-});
-
-export const MAIL = F("mail");
-export const FORMULAIRE = F("formulaire");
-export const VOYAGEURS = F("voyageurs");
-export const MANQUE = F("manque");
+/* Passe 7c (09/12/2026) : ces quatre feuilles du banc (agence-mail, -formulaire,
+   -voyageurs, -manque) ne sont plus servies ; leurs fichiers sont retirés de public/. */
 
 /* Passe 7 (08/12/2026) : les vues de la maquette de l'outil tel qu'il est visé
    (site7\LISEZMOI.md §4), à la place des captures du banc de démonstration.
