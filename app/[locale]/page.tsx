@@ -3,11 +3,9 @@ import Nav from "@/components/Nav";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
-import Devis3D from "@/components/da/Devis3D";
 import { LienSec, Prix } from "@/components/da/Blocs";
 import SceneAtelier from "@/components/immersif/SceneAtelier";
 import MethodeVolume from "@/components/immersif/MethodeVolume";
-import EcranVient, { type Ecran } from "@/components/immersif/EcranVient";
 import FeuilleMonte from "@/components/immersif/FeuilleMonte";
 import TitreLignes from "@/components/immersif/TitreLignes";
 import AppelAtelier from "@/components/immersif/AppelAtelier";
@@ -28,7 +26,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const tm = await getTranslations({ locale, namespace: "da.methode" });
   const tFaq = await getTranslations({ locale, namespace: "faq" });
   const te = await getTranslations({ locale, namespace: "da.exemples" });
-  const td = await getTranslations({ locale, namespace: "da.devizly" });
   const ts = await getTranslations({ locale, namespace: "da.surMesure" });
   /* Section 6 : les six métiers de l'accueil (H12), dans l'ordre de METIERS. */
   const exemples: ExempleMetier[] = await Promise.all(
@@ -54,15 +51,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const faqSchema = faqPageSchema(QUESTIONS.map((n) => ({ question: tFaq(`q${n}`), answer: tFaq(`a${n}`) })));
 
 
-  /* Les phrases de Devizly, une par écran : devizlyTexte, coupé à ses virgules et à ses points. */
-  const [dDecrit, dRedige, dSigne, dFacture] = t("devizlyTexte").split(/[,.]\s*/).filter(Boolean).map((x) => x.charAt(0).toUpperCase() + x.slice(1) + ".");
-  const ecransDevizly: Ecran[] = [
-    { src: "/da/devizly-description.webp", w: 900, h: 300, alt: td("p1Alt"), phrase: dDecrit },
-    { src: "/da/devizly-lignes.webp", w: 1140, h: 620, alt: td("p2Alt"), phrase: dRedige },
-    { src: "/da/devizly-total.webp", w: 960, h: 340, alt: fr ? "Le total d'un devis produit par Devizly : 7 080,00 € TTC" : "The total of a quote produced by Devizly: €7,080.00 incl. VAT", phrase: dRedige },
-    { src: "/da/devizly-signe.webp", w: 1100, h: 640, alt: td("p3Alt"), phrase: dSigne },
-    { src: "/da/devizly-payee.webp", w: 1100, h: 300, alt: td("p4Alt"), phrase: dFacture },
-  ];
   /* « L'outil prépare. Vous validez. » : les deux dernières phrases de recitTitre. */
   const fin = t("recitTitre").split(/(?<=\.)\s+/).slice(-2);
 
@@ -117,40 +105,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           </section>
         </FeuilleMonte>
 
-        {/* 2. Nos produits, et le vôtre : sur la feuille. */}
-        <FeuilleMonte id="produits" className="feuille-produits">
-          <section aria-labelledby="offres" className="section">
-            <div className="conteneur">
-              <TitreLignes id="offres" className="t-titre" lignes={[t("offresTitre")]} />
-            </div>
-            <EcranVient
-              tete={<>
-                <p className="etat">{t("devizlyEtat")}</p>
-                <h3 className="ev-nom">Devizly <span className="ev-nom-phrase">{t("devizlyPhrase")}</span></h3>
-              </>}
-              ecrans={ecransDevizly} legende={`${tc("demo")} ${fr ? "Les écrans réels de Devizly ; prestations, agence et client inventés." : "Devizly's real screens; made-up services, agency and client. The screens are in French."}`} />
-            <div className="conteneur">
-              <figure style={{ margin: "24px 0 0" }}>
-                <Devis3D apercu alt={t("d3Alt")} legende="" />
-                <figcaption className="t-legende" style={{ marginTop: 10 }}>{tc("demo")} {fr ? "Un devis rendu par le modèle réel de Devizly ; prestations, agence et client inventés." : "A quote rendered by Devizly's real template; made-up services, agency and client."}</figcaption>
-              </figure>
-              <div className="flex flex-wrap items-center gap-x-6 gap-y-2" style={{ marginTop: 28 }}>
-                <a href="https://devizly.fr/demo" target="_blank" rel="noopener noreferrer" className="bouton">{t("cta2")}</a>
-                <LienSec href="/devizly">{t("devizlyLien")}</LienSec>
-              </div>
-
-              <article className="vlogyz-grand" style={{ marginTop: 96 }}>
-                <p className="etat">{t("vlogyzEtat")}</p>
-                <h3 className="t-titre" style={{ marginTop: 10, fontSize: "clamp(1.75rem, 3.4vw, 2.5rem)" }}>Vlogyz</h3>
-                <p className="t-sous-titre" style={{ marginTop: 10 }}>{t("vlogyzPhrase")}</p>
-                <p style={{ marginTop: 6, color: "var(--doux)", maxWidth: "40em" }}>{t("vlogyzTexte")}</p>
-                {/* Passe 10 : F4 quitte l'accueil (trois juges clients sur trois : hors sujet pour leur métier) ; il reste sur /vlogyz. */}
-                <div style={{ marginTop: 12 }}><LienSec href="/vlogyz">{t("vlogyzLien")}</LienSec></div>
-              </article>
-            </div>
-          </section>
-        </FeuilleMonte>
-
         {/* 3. Où nous en sommes, sans détour (passe 11, §2.E) : la franchise reste, elle n'est plus le premier mot (commun.nonLivre est dans la FAQ). */}
         <FeuilleMonte className="feuille-confiance">
           <section className="section" aria-labelledby="confiance-titre">
@@ -186,6 +140,35 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <ExemplesMetiers metiers={exemples} legende={te("legende")} etiquette={t("metiersOnglets")} pause={tc("pause")} lire={tc("lire")} />
             </div>
           </section>
+        </FeuilleMonte>
+
+        {/* 7. Devizly, en un bloc net (passe 11, §2.G) : une seule grande image, le haut d'un vrai devis (le PDF réel rendu à 4x). Vlogyz quitte l'accueil (navigation et pied de page). */}
+        <FeuilleMonte id="devizly" className="feuille-devizly">
+          <section aria-labelledby="devizly-titre" className="section section-table">
+            <div className="conteneur">
+              <div className="grid items-end gap-6 min-[900px]:grid-cols-[1.1fr_0.9fr] min-[900px]:gap-16">
+                <div>
+                <p className="etat">{t("devizlyEtat")}</p>
+                <TitreLignes id="devizly-titre" className="t-titre" style={{ marginTop: 12 }} lignes={[t("devizlyTitre")]} />
+                <p className="t-chapeau" style={{ marginTop: 16 }}>{t("devizlyTexte")}</p>
+                </div>
+                <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+                  <a href="https://devizly.fr/demo" target="_blank" rel="noopener noreferrer" className="bouton">{t("cta2")}</a>
+                  <LienSec href="/devizly">{t("devizlyLien")}</LienSec>
+                </div>
+              </div>
+              <figure style={{ margin: "36px 0 0" }}>
+                <div className="doc devizly-devis">
+                  <img src="/da/devizly-devis-1x.webp" srcSet="/da/devizly-devis-1x.webp 1x, /da/devizly-devis-2x.webp 2x" width={1200} height={819} alt={t("devizlyAlt")} loading="lazy" decoding="async" />
+                </div>
+                <figcaption className="t-legende" style={{ marginTop: 10 }}>{t("devizlyLegende")}</figcaption>
+              </figure>
+            </div>
+          </section>
+        </FeuilleMonte>
+
+        {/* 8. La FAQ */}
+        <FeuilleMonte className="feuille-faq">
           <FAQ />
         </FeuilleMonte>
 

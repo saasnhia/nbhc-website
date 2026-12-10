@@ -3,7 +3,6 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
-import Film from "@/components/da/Film";
 import { breadcrumbSchema } from "@/lib/schema";
 import { metaPage } from "@/lib/meta";
 
@@ -18,21 +17,17 @@ export default async function PageVlogyz({ params }: { params: Promise<{ locale:
   setRequestLocale(locale);
   const fr = locale === "fr";
   const t = await getTranslations({ locale, namespace: "da.vlogyz" });
-  const tc = await getTranslations({ locale, namespace: "da.commun" });
   const etapes = [1, 2, 3, 4] as const;
 
   return (
     <>
       <Nav />
       <main style={{ paddingTop: 64 }}>
-        {/* Direction immersive §4 : F4 en grand dès le haut, avec le titre ; aucune mention d'IA à côté du film. */}
+        {/* Passe 11, R3 (« Anonyme partout ») : F4 n'est plus servi ; la page garde son texte, sans aucune vidéo d'une personne. */}
         <section className="section vlogyz-haut" style={{ paddingTop: 40 }}>
           <div className="conteneur">
             <p className="etat">{t("etat")}</p>
             <h1 className="t-display" style={{ marginTop: 14, maxWidth: "18em" }}>{t("titre")}</h1>
-            <figure className="vlogyz-film" style={{ margin: "32px 0 0" }}>
-              <Film nom="F4" vertical={false} description={t("film")} pause={tc("pause")} lire={tc("lire")} son={{ activer: tc("sonActiver"), couper: tc("sonCouper"), legende: t("filmLegende") }} eager />
-            </figure>
             <div className="grid gap-6 min-[900px]:grid-cols-[1.3fr_1fr] min-[900px]:gap-14" style={{ marginTop: 40 }}>
               <p className="t-chapeau">{t("chapeau")}</p>
               <div>

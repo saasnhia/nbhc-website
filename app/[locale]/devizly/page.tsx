@@ -28,16 +28,15 @@ export default async function PageDevizly({ params }: { params: Promise<{ locale
   const etapes = [
     { titre: t("p1Titre"), texte: t("p1Texte"), img: "/da/devizly-description.webp", alt: t("p1Alt"), w: 900, h: 300, ecran: true },
     { titre: t("p2Titre"), texte: t("p2Texte"), img: "/da/devizly-lignes.webp", alt: t("p2Alt"), w: 1140, h: 620 },
-    { titre: t("p3Titre"), texte: t("p3Texte"), img: "/da/devizly-signe.webp", alt: t("p3Alt"), w: 1100, h: 640 },
-    { titre: t("p4Titre"), texte: t("p4Texte"), img: "/da/devizly-payee.webp", alt: t("p4Alt"), w: 1100, h: 300 },
+    /* Passe 11 : les fragments « signé » et « payée » sortent tant que Devizly écrit « signe electroniquement » et « PAYEE » sans accent (correction dans le dépôt de Devizly). */
+    { titre: t("p3Titre"), texte: t("p3Texte"), img: "", alt: "", w: 0, h: 0 },
+    { titre: t("p4Titre"), texte: t("p4Texte"), img: "", alt: "", w: 0, h: 0 },
   ];
   /* La séquence des vrais écrans (direction immersive §4) : celle de l'accueil, en plus long. */
   const ecrans: Ecran[] = [
     { src: "/da/devizly-description.webp", w: 900, h: 300, alt: t("p1Alt"), phrase: t("p1Titre") },
     { src: "/da/devizly-lignes.webp", w: 1140, h: 620, alt: t("p2Alt"), phrase: t("p2Titre") },
     { src: "/da/devizly-total.webp", w: 960, h: 340, alt: fr ? "Le total d'un devis produit par Devizly : 7 080,00 € TTC" : "The total of a quote produced by Devizly: €7,080.00 incl. VAT", phrase: t("p2Titre") },
-    { src: "/da/devizly-signe.webp", w: 1100, h: 640, alt: t("p3Alt"), phrase: t("p3Titre") },
-    { src: "/da/devizly-payee.webp", w: 1100, h: 300, alt: t("p4Alt"), phrase: t("p4Titre") },
   ];
   const fonctions = ["f1", "f2", "f3", "f4", "f5", "f6"] as const;
 
@@ -71,7 +70,7 @@ export default async function PageDevizly({ params }: { params: Promise<{ locale
         </section>
 
         <section className="section devizly-ecrans" aria-label={t("parcoursTitre")} style={{ paddingTop: 0 }}>
-          <EcranVient ecrans={ecrans} hauteur={350} legende={`${tc("demo")} ${fr ? "Les écrans réels de Devizly ; prestations, agence et client inventés." : "Devizly's real screens; made-up services, agency and client. The screens are in French."}`} />
+          <EcranVient ecrans={ecrans} hauteur={250} legende={`${tc("demo")} ${fr ? "Les écrans réels de Devizly ; prestations, agence et client inventés." : "Devizly's real screens; made-up services, agency and client. The screens are in French."}`} />
         </section>
 
         <section className="section section-table" aria-labelledby="parcours">
@@ -85,10 +84,12 @@ export default async function PageDevizly({ params }: { params: Promise<{ locale
                       <p className="t-legende" style={{ fontWeight: 600, color: "var(--or-texte)" }}>{i + 1} / 4</p>
                       <h3 className="t-sous-titre" style={{ marginTop: 6, fontSize: "1.5rem" }}>{e.titre}</h3>
                       <p style={{ marginTop: 8, color: "var(--doux)", fontSize: "1.0625rem", maxWidth: "32em" }}>{e.texte}</p>
-                      <figure className="d3-mobile" style={{ margin: "16px 0 0" }}>
-                        <div className={e.ecran ? "ecran" : "doc"}><img src={e.img} width={e.w} height={e.h} alt={e.alt} loading="lazy" decoding="async" /></div>
-                        <figcaption className="t-legende" style={{ marginTop: 8 }}>{tc("demo")}</figcaption>
-                      </figure>
+                      {e.img && (
+                        <figure className="d3-mobile" style={{ margin: "16px 0 0" }}>
+                          <div className={e.ecran ? "ecran" : "doc"}><img src={e.img} width={e.w} height={e.h} alt={e.alt} loading="lazy" decoding="async" /></div>
+                          <figcaption className="t-legende" style={{ marginTop: 8 }}>{tc("demo")}</figcaption>
+                        </figure>
+                      )}
                     </li>
                   ))}
                 </ol>

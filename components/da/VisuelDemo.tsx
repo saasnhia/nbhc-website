@@ -47,9 +47,8 @@ export default function VisuelDemo({ sorte, fr }: { sorte: Sorte; fr: boolean })
               <p className="t-sous-titre" style={{ marginTop: 10 }}>{ta("vlogyzPhrase")}</p>
               <div style={{ marginTop: 12 }}><LienSec href="/vlogyz">{ta("vlogyzLien")}</LienSec></div>
             </div>
-            <figure style={{ margin: 0 }}>
-              <Film nom="F4" vertical={false} description={ta("vlogyzFilm")} pause={tc("pause")} lire={tc("lire")} son={{ activer: tc("sonActiver"), couper: tc("sonCouper"), legende: ta("vlogyzLegende") }} />
-            </figure>
+            {/* Passe 11, R3 : F4 n'est plus servi ; Vlogyz se dit en texte. */}
+            <p style={{ color: "var(--doux)" }}>{ta("vlogyzTexte")}</p>
           </>
         )}
         {sorte === "projet" && (
