@@ -1,13 +1,21 @@
 "use client";
 
-import { useEffect, useRef, type ElementType } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type ElementType } from "react";
 
-/* LA BRIQUE 4 : LE TITRE QUI SE DÉVOILE PAR LIGNES (DIRECTION_IMMERSIVE_NBHC.md §2, geste 4).
-   Chaque ligne monte de sous un masque en 600 ms, avec --ease-out, et 80 ms
-   entre deux lignes ; jamais lettre à lettre. Une seule fois, quand le titre
-   entre dans la fenêtre (son haut passe sous les 85 % de la hauteur).
+/* LA BRIQUE 4 : LE TITRE QUI SE DÉVOILE PAR LIGNES (DIRECTION_IMMERSIVE_NBHC.md §2, geste 4 ;
+   passe 11, §2.K).
+   Chaque ligne, telle qu'elle tombe à l'écran, monte de sous un masque en 600 ms
+   avec --ease-out (cubic-bezier(0.23, 1, 0.32, 1), la courbe d'entrée des skills
+   d'Emil Kowalski), 55 ms entre deux lignes ; jamais lettre à lettre. Une seule
+   fois, quand le titre entre dans la fenêtre (son haut passe sous les 85 % de la
+   hauteur).
+   - Les lignes sont mesurées dans la page (passe 11) : la passe 10 ne masquait que
+     les lignes écrites dans les messages, si bien qu'un titre qui passait sur deux
+     lignes montait d'un bloc. Les mots sont rangés par leur hauteur, avant la
+     première peinture ; une fois la montée finie, le titre redevient un texte
+     courant (un redimensionnement le recoupe normalement).
    - Sans JavaScript, ou déjà à l'écran au montage : rien n'est caché.
-   - Au téléphone : le titre entier entre en opacité et 12 px de montée (§5).
+   - Au téléphone : le titre entier entre en opacité et 12 px de montée (§5, CSS).
    - En mouvement réduit : rien ne bouge (CSS). */
 
 type Props = {
@@ -18,25 +26,59 @@ type Props = {
   style?: React.CSSProperties;
 };
 
+const PAS = 55; // ms entre deux lignes
+const DUREE = 600;
+const useLayout = typeof window === "undefined" ? useEffect : useLayoutEffect;
+
 export default function TitreLignes({ lignes, as: Balise = "h2", className = "", id, style }: Props) {
   const ref = useRef<HTMLElement>(null);
-  useEffect(() => {
+  const [vues, setVues] = useState<string[] | null>(null); // les lignes mesurées, pendant la montée
+
+  useLayout(() => {
     const el = ref.current;
     if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const b = el.getBoundingClientRect();
     if (b.top < window.innerHeight * 0.85 && b.bottom > 0) return; // déjà lu : on ne le cache pas
+    // Les lignes telles qu'elles tombent : les mots rangés par leur hauteur.
+    const groupes: string[][] = [];
+    let haut = -Infinity;
+    el.querySelectorAll<HTMLElement>(".tl-mot").forEach((m) => {
+      const y = m.offsetTop;
+      if (Math.abs(y - haut) > 2) { groupes.push([]); haut = y; }
+      groupes[groupes.length - 1].push((m.textContent ?? "").trim());
+    });
+    if (groupes.length) setVues(groupes.map((g) => g.join(" ")));
     el.setAttribute("data-tl", "attente");
+  }, []);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || el.getAttribute("data-tl") !== "attente") return;
+    let fin = 0;
     const io = new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) { el.setAttribute("data-tl", "vu"); io.disconnect(); }
+      if (!e.isIntersecting) return;
+      el.setAttribute("data-tl", "vu");
+      io.disconnect();
+      fin = window.setTimeout(() => setVues(null), DUREE + PAS * 8 + 100);
     }, { rootMargin: "0px 0px -15% 0px" });
     io.observe(el);
-    return () => io.disconnect();
-  }, []);
+    return () => { io.disconnect(); window.clearTimeout(fin); };
+  }, [vues]);
+
   return (
     <Balise ref={ref} id={id} className={`tl ${className}`} style={style}>
-      {lignes.map((l, i) => (
-        <span key={i} className="tl-ligne"><span className="tl-int" style={{ transitionDelay: `${i * 80}ms` }}>{l}</span>{i < lignes.length - 1 ? " " : ""}</span>
-      ))}
+      {vues
+        ? vues.map((l, i) => (
+            <span key={i} className="tl-ligne"><span className="tl-int" style={{ transitionDelay: `${i * PAS}ms` }}>{l}</span>{i < vues.length - 1 ? " " : ""}</span>
+          ))
+        : lignes.map((l, i) => (
+            <span key={i} className="tl-ligne">
+              <span className="tl-int">
+                {l.split(" ").map((m, j, mots) => <span key={j} className="tl-mot">{m}{j < mots.length - 1 ? " " : ""}</span>)}
+              </span>
+              {i < lignes.length - 1 ? " " : ""}
+            </span>
+          ))}
     </Balise>
   );
 }
