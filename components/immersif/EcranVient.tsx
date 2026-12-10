@@ -42,8 +42,12 @@ export default function EcranVient({ ecrans, legende, hauteur = 250, tete }: Pro
         const a = k === 0 ? 1 : doux(segment(q, -0.12, 0.22));    // l'entrée (le premier est déjà là quand la scène se colle)
         const x = dernier ? 0 : doux(segment(q, 0.88, 1.12));     // le départ
         /* Le sortant reste plein SOUS l'entrant (l'ordre du DOM empile le suivant au-dessus)
-           jusqu'à ce que l'entrant soit plein : la somme des deux ne creuse jamais (relecture t2). */
-        const op = a * (dernier || q < 1.22 ? 1 : 0);
+           jusqu'à ce que l'entrant soit plein : la somme des deux ne creuse jamais (relecture t2).
+           Le mouvement de l'entrant (redressement) garde sa rampe lente, a. */
+        /* L'opacité, elle, passe vite (−0,04 à 0,06 de la part, ~3 vh) : deux écrans superposés
+           se lisaient l'un dans l'autre (juges t3, « les lignes du devis se chevauchent »). */
+        const ao = k === 0 ? 1 : doux(segment(q, -0.04, 0.06));
+        const op = ao * (dernier || q < 1.06 ? 1 : 0);
         const e0 = a;
         const rx = 12 * (1 - e0) - 6 * x, ry = -16 * (1 - e0), s = 0.72 + 0.28 * e0 - 0.06 * x;
         it.style.opacity = op.toFixed(3);
