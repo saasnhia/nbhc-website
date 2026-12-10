@@ -11,7 +11,11 @@
     "q4": "Can the AI get it wrong?",
     "a4": "Yes. That is why the tools we build prepare and you sign off. In Devizly, every line of the quote can be edited before sending.",
     "q5": "What if a tool is not the right answer?",
-    "a5": "We tell you during the first call. A well-kept spreadsheet or software already on the market is sometimes enough, and in that case we build nothing."
+    "a5": "We tell you during the first call. A well-kept spreadsheet or software already on the market is sometimes enough, and in that case we build nothing.",
+    "q6": "Has NBHC already delivered a custom tool?",
+    "a6": "Not yet. Our first custom project, for a travel agency, is in progress: demo presented, scoping under way, build from February 2027.",
+    "q7": "Where does my clients' data go?",
+    "a7": "It is written in the scoping document, before we start: where the tool is hosted, who has access to it, what is kept and for how long. You approve it along with the rest."
   },
   "contact": {
     "title": "Let’s talk about",

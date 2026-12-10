@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import Nav from "@/components/Nav";
 import FAQ from "@/components/FAQ";
+import { QUESTIONS } from "@/lib/faq";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import { LienSec, Prix } from "@/components/da/Blocs";
@@ -15,7 +16,6 @@ import { CALENDLY_URL, METIERS } from "@/lib/metiers";
 import { demoMetier } from "@/lib/exemples";
 import ExemplesMetiers, { type ExempleMetier } from "@/components/da/ExemplesMetiers";
 
-const QUESTIONS = [1, 2, 3, 4, 5] as const;
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;

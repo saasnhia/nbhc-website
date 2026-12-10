@@ -11,7 +11,11 @@
     "q4": "L’IA peut-elle se tromper ?",
     "a4": "Oui. C’est pour ça que les outils qu’on construit préparent et que vous validez. Dans Devizly, chaque ligne du devis se modifie avant l’envoi.",
     "q5": "Et si un outil n’est pas la bonne réponse ?",
-    "a5": "On vous le dit au premier échange. Un tableur bien tenu ou un logiciel du marché suffit parfois, et dans ce cas on ne construit rien."
+    "a5": "On vous le dit au premier échange. Un tableur bien tenu ou un logiciel du marché suffit parfois, et dans ce cas on ne construit rien.",
+    "q6": "NBHC a-t-elle déjà livré un outil sur mesure ?",
+    "a6": "Pas encore. Notre premier projet sur mesure, pour une agence de voyage, est en cours : démonstration présentée, cadrage en cours, construction à partir de février 2027.",
+    "q7": "Où vont les données de mes clients ?",
+    "a7": "C'est écrit dans le document de cadrage, avant de commencer : où l'outil est hébergé, qui y a accès, ce qui est gardé et combien de temps. Vous le validez avec le reste."
   },
   "contact": {
     "title": "Parlons de",

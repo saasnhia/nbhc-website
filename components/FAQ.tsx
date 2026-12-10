@@ -3,13 +3,13 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 
-const QUESTIONS = [1, 2, 3, 4, 5] as const;
+import { QUESTIONS } from "@/lib/faq";
 
 /* Les rangées ne sont plus masquées au chargement puis révélées au défilement :
    la section est lisible telle qu'elle est servie. Une réponse s'ouvre et se
    ferme sans animer de hauteur. */
 export default function FAQ() {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const [openIndex, setOpenIndex] = useState<number | null>(QUESTIONS.indexOf(3));
   const t = useTranslations("faq");
 
   return (
