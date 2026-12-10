@@ -27,7 +27,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const tFaq = await getTranslations({ locale, namespace: "faq" });
   const te = await getTranslations({ locale, namespace: "da.exemples" });
   const ts = await getTranslations({ locale, namespace: "da.surMesure" });
-  /* Section 6 : les six métiers de l'accueil (H12), dans l'ordre de METIERS. */
+  /* Les sept métiers de l'accueil (H12 ; le salon de coiffure entre à la passe 11), dans l'ordre de METIERS ; le garage est ouvert d'office. */
   const exemples: ExempleMetier[] = await Promise.all(
     METIERS.filter((m) => m.accueil).map(async (m) => {
       const d = await demoMetier(locale, m.slug);
@@ -118,7 +118,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </div>
           </section>
 
-          {/* 4. La méthode : quatre documents qui se posent. */}
+          {/* 4. La méthode : quatre feuilles à plat (passe 11, §2.H). */}
           <section aria-labelledby="methode-bref" className="section-methode">
             <MethodeVolume
               etiquette={tm("schema")}
@@ -132,7 +132,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           {/* 5. Combien ça coûte ? (passe 11, R2) */}
           <Prix />
 
-          {/* 6. Les métiers */}
+          {/* 6. Les métiers : sept onglets, le garage ouvert d'office. */}
           <section id="metiers" className="section section-table" aria-labelledby="metiers-titre">
             <div className="conteneur">
               <TitreLignes id="metiers-titre" className="t-titre" lignes={[t("metiersTitre")]} />
@@ -172,7 +172,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <FAQ />
         </FeuilleMonte>
 
-        {/* 6. L'appel : la page se referme sur le bureau où elle a commencé. */}
+        {/* 9. L'appel : la page se referme sur le bureau où elle a commencé. Ordre de la passe 11, §2.L. */}
         <AppelAtelier titre={t("appelTitre")} texte={t("appelTexte")} cta={tc("cta")} note={tc("ctaNote")} legende={t("heroAtelierLegende")} />
       </main>
       <Footer />
