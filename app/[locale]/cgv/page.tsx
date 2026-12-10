@@ -48,10 +48,17 @@ export default async function CGV({
 
 
 
+      {/* Sous /en : la page n'est publiée qu'en français (passe 9, C15) ; le
+          contenu garde lang="fr" (porté par <main>), cette phrase lang="en". */}
+      {locale === "en" && (
+        <p lang="en" style={{ fontSize: "0.875rem", color: "var(--text-muted)", marginBottom: 24 }}>
+          This page is published in French only. The French version is the legal reference.
+        </p>
+      )}
       <h1
         style={{
           fontFamily: "var(--font-syne)",
-          fontSize: "clamp(28px, 4vw, 40px)",
+          fontSize: "clamp(1.75rem, 4.2vw, 3rem)",
           fontWeight: 560,
           color: "var(--text)",
           lineHeight: 1.1,
@@ -60,17 +67,12 @@ export default async function CGV({
       >
         Conditions Générales de Vente
       </h1>
-      {locale === "en" && (
-        <p lang="en" style={{ fontSize: 14, color: "var(--text-muted)", marginBottom: 24 }}>
-          This page is in French.
-        </p>
-      )}
 
       <section style={{ marginBottom: 40 }}>
         <h2
           style={{
             fontFamily: "var(--font-syne)",
-            fontSize: 22,
+            fontSize: "1.25rem",
             fontWeight: 600,
             color: "var(--gold)",
             marginBottom: 16,
@@ -90,7 +92,7 @@ export default async function CGV({
         <h2
           style={{
             fontFamily: "var(--font-syne)",
-            fontSize: 22,
+            fontSize: "1.25rem",
             fontWeight: 600,
             color: "var(--gold)",
             marginBottom: 16,
@@ -117,7 +119,7 @@ export default async function CGV({
         <h2
           style={{
             fontFamily: "var(--font-syne)",
-            fontSize: 22,
+            fontSize: "1.25rem",
             fontWeight: 600,
             color: "var(--gold)",
             marginBottom: 16,
@@ -147,7 +149,7 @@ export default async function CGV({
         <h2
           style={{
             fontFamily: "var(--font-syne)",
-            fontSize: 22,
+            fontSize: "1.25rem",
             fontWeight: 600,
             color: "var(--gold)",
             marginBottom: 16,
@@ -167,7 +169,7 @@ export default async function CGV({
         <h2
           style={{
             fontFamily: "var(--font-syne)",
-            fontSize: 22,
+            fontSize: "1.25rem",
             fontWeight: 600,
             color: "var(--gold)",
             marginBottom: 16,
@@ -188,7 +190,7 @@ export default async function CGV({
         <h2
           style={{
             fontFamily: "var(--font-syne)",
-            fontSize: 22,
+            fontSize: "1.25rem",
             fontWeight: 600,
             color: "var(--gold)",
             marginBottom: 16,
@@ -209,7 +211,7 @@ export default async function CGV({
         <h2
           style={{
             fontFamily: "var(--font-syne)",
-            fontSize: 22,
+            fontSize: "1.25rem",
             fontWeight: 600,
             color: "var(--gold)",
             marginBottom: 16,
@@ -226,7 +228,7 @@ export default async function CGV({
 
       <p
         style={{
-          fontSize: 13,
+          fontSize: "0.8125rem",
           color: "var(--text-dim)",
           marginTop: 48,
           fontStyle: "italic",

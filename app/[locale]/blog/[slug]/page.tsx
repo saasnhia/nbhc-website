@@ -88,7 +88,7 @@ function renderMarkdown(md: string): string {
       if (!inTable) {
         inTable = true;
         tableHeader = true;
-        html += '<table style="width:100%;border-collapse:collapse;margin:24px 0;font-size:14px">';
+        html += '<table style="width:100%;border-collapse:collapse;margin:24px 0;font-size:0.875rem">';
         html += "<thead><tr>";
         cells.forEach((c) => {
           html += `<th style="text-align:left;padding:10px 16px;border-bottom:2px solid var(--border);color:var(--gold);font-family:var(--font-syne)">${c}</th>`;
@@ -113,12 +113,12 @@ function renderMarkdown(md: string): string {
     // Headings
     if (line.startsWith("### ")) {
       if (inList) { html += "</ul>"; inList = false; }
-      html += `<h3 style="font-family:var(--font-syne);font-size:18px;font-weight:600;color:var(--gold);margin:32px 0 12px">${inlineFormat(line.slice(4))}</h3>`;
+      html += `<h3 style="font-family:var(--font-syne);font-size:1.0625rem;font-weight:600;color:var(--gold);margin:32px 0 12px">${inlineFormat(line.slice(4))}</h3>`;
       continue;
     }
     if (line.startsWith("## ")) {
       if (inList) { html += "</ul>"; inList = false; }
-      html += `<h2 style="font-family:var(--font-syne);font-size:22px;font-weight:600;color:var(--gold);margin:40px 0 16px">${inlineFormat(line.slice(3))}</h2>`;
+      html += `<h2 style="font-family:var(--font-syne);font-size:1.25rem;font-weight:600;color:var(--gold);margin:40px 0 16px">${inlineFormat(line.slice(3))}</h2>`;
       continue;
     }
 
@@ -242,7 +242,7 @@ export default async function BlogPostPage({
           display: inline-block;
           padding: 2px 10px;
           border-radius: 999px;
-          font-size: 12px;
+          font-size: 0.8125rem;
           background: var(--gold-dim);
           color: var(--gold-light);
           border: 1px solid var(--gold-border);
@@ -253,7 +253,7 @@ export default async function BlogPostPage({
 
       <div
         style={{
-          fontSize: 13,
+          fontSize: "0.8125rem",
           color: "var(--text-dim)",
           marginBottom: 12,
         }}
@@ -264,7 +264,7 @@ export default async function BlogPostPage({
       <h1
         style={{
           fontFamily: "var(--font-syne)",
-          fontSize: "clamp(28px, 4vw, 40px)",
+          fontSize: "clamp(1.75rem, 4.2vw, 3rem)",
           fontWeight: 560,
           color: "var(--text)",
           lineHeight: 1.15,
@@ -274,7 +274,7 @@ export default async function BlogPostPage({
         {post.title}
       </h1>
       {locale === "en" && (
-        <p lang="en" style={{ fontSize: 14, color: "var(--text-muted)", marginBottom: 24 }}>
+        <p lang="en" style={{ fontSize: "0.875rem", color: "var(--text-muted)", marginBottom: 24 }}>
           {"This article is in French."}
         </p>
       )}

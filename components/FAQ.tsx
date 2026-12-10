@@ -91,7 +91,7 @@ export default function FAQ() {
                 hidden={!isOpen}
                 style={{
                   paddingBottom: 24,
-                  maxWidth: 720,
+                  maxWidth: "68ch",
                   fontSize: 15,
                   lineHeight: 1.7,
                   color: "var(--text-muted)",

@@ -124,7 +124,7 @@ export default async function BlogPage({
           display: inline-block;
           padding: 2px 10px;
           border-radius: 999px;
-          font-size: 12px;
+          font-size: 0.8125rem;
           background: var(--gold-dim);
           color: var(--gold-light);
           border: 1px solid var(--gold-border);
@@ -136,7 +136,7 @@ export default async function BlogPage({
       <h1
         style={{
           fontFamily: "var(--font-syne)",
-          fontSize: "clamp(28px, 4vw, 40px)",
+          fontSize: "clamp(1.75rem, 4.2vw, 3rem)",
           fontWeight: 560,
           color: "var(--text)",
           lineHeight: 1.1,
@@ -146,7 +146,7 @@ export default async function BlogPage({
         Blog
       </h1>
       {locale === "en" && (
-        <p lang="en" style={{ fontSize: 14, color: "var(--text-muted)", marginBottom: 24 }}>
+        <p lang="en" style={{ fontSize: "0.875rem", color: "var(--text-muted)", marginBottom: 24 }}>
           {"The articles are in French."}
         </p>
       )}
@@ -167,7 +167,7 @@ export default async function BlogPage({
             <div className="blog-card">
               <div
                 style={{
-                  fontSize: 13,
+                  fontSize: "0.8125rem",
                   color: "var(--text-dim)",
                   marginBottom: 8,
                 }}
@@ -177,7 +177,7 @@ export default async function BlogPage({
               <h2
                 style={{
                   fontFamily: "var(--font-syne)",
-                  fontSize: 18,
+                  fontSize: "1.0625rem",
                   fontWeight: 700,
                   color: "var(--text)",
                   marginBottom: 12,
@@ -188,7 +188,7 @@ export default async function BlogPage({
               </h2>
               <p
                 style={{
-                  fontSize: 14,
+                  fontSize: "0.875rem",
                   color: "var(--text-muted)",
                   marginBottom: 16,
                   lineHeight: 1.6,

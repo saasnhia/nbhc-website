@@ -3,7 +3,7 @@ import type { Metadata, Viewport } from "next";
 import { Fraunces, Geist } from "next/font/google";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import "../globals.css";
 import AppShell from "../../components/AppShell";
 import JsonLd from "../../components/JsonLd";
@@ -49,9 +49,9 @@ export async function generateMetadata({
   const title = isFr
     ? "NBHC — Logiciels métier et outils sur mesure"
     : "NBHC — Business software and custom tools";
-  const description = isFr
-    ? "NBHC conçoit et développe des logiciels : Devizly pour les devis et factures, Vlogyz pour le montage vidéo, et des outils sur mesure pour les entreprises."
-    : "NBHC designs and develops software: Devizly for quotes and invoices, Vlogyz for video editing, and custom tools for companies.";
+  /* La méta-description de l'accueil vient du chapeau, par les messages
+     (passe 9, question 7 de la passe 7c) : plus de texte écrit en dur ici. */
+  const description = (await getTranslations({ locale, namespace: "da.accueil" }))("chapeau");
 
   return {
     title,

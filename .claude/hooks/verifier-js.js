@@ -13,8 +13,10 @@
 //      pire qu'aucun hook ;
 //   2. il traitait « module introuvable » comme une faute de syntaxe.
 // Il ne bloque donc plus que sur une VRAIE erreur d'analyse.
-const { execFileSync } = require("child_process");
-const fs = require("fs");
+// Modules de Node lus par process.getBuiltinModule (Node 22.3 et plus), et non par
+// require : la regle no-require-imports du lint ne s'applique plus (passe 9).
+const { execFileSync } = process.getBuiltinModule("node:child_process");
+const fs = process.getBuiltinModule("node:fs");
 
 let brut = "";
 process.stdin.on("data", (d) => (brut += d));

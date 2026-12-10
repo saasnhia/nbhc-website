@@ -70,7 +70,7 @@ export default function FAQPage() {
           cursor: pointer;
           text-align: left;
           font-family: var(--font-syne);
-          font-size: 16px;
+          font-size: 1rem;
           font-weight: 600;
           color: var(--text);
           line-height: 1.5;
@@ -101,7 +101,7 @@ export default function FAQPage() {
       <h1
         style={{
           fontFamily: "var(--font-syne)",
-          fontSize: "clamp(28px, 4vw, 40px)",
+          fontSize: "clamp(1.75rem, 4.2vw, 3rem)",
           fontWeight: 560,
           color: "var(--text)",
           lineHeight: 1.1,
@@ -145,7 +145,7 @@ export default function FAQPage() {
               aria-hidden={openIndex !== i}
             >
               <div>
-                <p style={{ margin: 0, paddingBottom: 20, color: "var(--text-muted)", fontSize: 15 }}>
+                <p style={{ margin: 0, paddingBottom: 20, color: "var(--text-muted)", fontSize: "0.9375rem", maxWidth: "68ch" }}>
                   {item.answer}
                 </p>
               </div>

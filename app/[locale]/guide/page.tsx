@@ -69,8 +69,10 @@ export default async function PageGuide({ params }: { params: Promise<{ locale: 
               <p className="etat" style={{ marginTop: 14 }}>{t("etat")}</p>
               <h1 className="t-display" style={{ marginTop: 14 }}>{t("titre")}</h1>
               <p className="t-chapeau" style={{ marginTop: 20 }}>{t("chapeau")}</p>
-              <p className="t-legende" style={{ marginTop: 16 }}>{t("statut")}</p>
+              {/* Le nom du guide, en texte simple, sans lien : son site est privé (passe 9). */}
+              <p className="t-legende" style={{ marginTop: 16, fontWeight: 600, color: "var(--encre)" }}>{t("nom")}</p>
               <p className="t-legende" style={{ marginTop: 6 }}>{t("independant")}</p>
+              <p className="t-legende" style={{ marginTop: 6 }}>{t("statut")}</p>
               <p style={{ marginTop: 16, color: "var(--doux)" }}>{t("pourquoi")}</p>
             </div>
             <figure style={{ margin: 0, justifySelf: "center" }}>
