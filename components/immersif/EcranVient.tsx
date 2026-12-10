@@ -41,7 +41,9 @@ export default function EcranVient({ ecrans, legende, hauteur = 250, tete }: Pro
         const dernier = k === n - 1;
         const a = k === 0 ? 1 : doux(segment(q, -0.12, 0.22));    // l'entrée (le premier est déjà là quand la scène se colle)
         const x = dernier ? 0 : doux(segment(q, 0.88, 1.12));     // le départ
-        const op = a * (1 - x);
+        /* Le sortant reste plein SOUS l'entrant (l'ordre du DOM empile le suivant au-dessus)
+           jusqu'à ce que l'entrant soit plein : la somme des deux ne creuse jamais (relecture t2). */
+        const op = a * (dernier || q < 1.22 ? 1 : 0);
         const e0 = a;
         const rx = 12 * (1 - e0) - 6 * x, ry = -16 * (1 - e0), s = 0.72 + 0.28 * e0 - 0.06 * x;
         it.style.opacity = op.toFixed(3);

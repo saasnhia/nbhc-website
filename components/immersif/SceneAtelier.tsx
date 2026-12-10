@@ -119,7 +119,7 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
       const en = entreeEcran(l, h, COINS_FIN, z);
       plateau.style.transformOrigin = en.origine;
       plateau.style.transform = z > 0 ? en.transform : "";
-      papier.style.opacity = (0.7 * doux(segment(z, 0.7, 1))).toFixed(3); // la feuille suivante monte ensuite dessus
+      papier.style.opacity = "0"; // aucun voile : l'écran reste net, la feuille suivante monte dessus (juges t2 : « délavé »)
       if (bas) bas.style.opacity = (1 - z).toFixed(3);
     };
 
