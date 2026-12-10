@@ -8,6 +8,13 @@ deux règles étaient fausses ici. Ce qui suit vaut pour **ce dépôt et lui seu
 
 ## Palette — la vraie
 
+**Sur la branche `da/refonte-2026`** (décision du fondateur du 10/12/2026) : la
+direction D2 « Le document » de `C:\finpilote\outil-stage\nbhc-da\DA.md` fait
+foi : papier **#FBFBFA**, encre **#16171A**, or **#C4973A**, or-texte **#7E5B1C**.
+C'est aussi ce que dit `.claude/rules/outils-design.md`.
+
+**La palette sombre ci-dessous est celle de `master`**, jusqu'au « GO fusion » :
+
 - Fond : **#09090b** · Or : **#C4973A** · Or clair : `--gold-light`
 - Texte atténué : **#8C8880**
 
@@ -47,6 +54,14 @@ Ces formulations ont été retirées d'une vidéo, d'une source Remotion, d'une
 capture de référence et de dix pages — **et elles sont revenues trois fois
 depuis un fichier de contexte.** Voir le §7 de `nbhc-broll/PIEGES_D_INSTRUMENT.md`.
 
+**En anglais, la même règle** (décision du fondateur du 10/12/2026) : jamais
+« data in France », « hosted in » ; jamais « anonymised » / « anonymized » ;
+jamais « secure processing », ni « secure » quand il qualifie le traitement ;
+jamais « compliant », « GDPR-compliant », « compliance » ; et, pour les
+allégations d'existence, jamais « turnkey », « off-the-shelf », « catalog » /
+« catalogue », « standardised » / « standardized », « already built ». Ces termes
+entrent dans la recherche dans le diff faite avant chaque push (H8, H9).
+
 **Aucun chiffre non vérifiable sur une page publique.** Un chiffre porte sa
 source ou il ne s'écrit pas.
 
@@ -61,7 +76,7 @@ allégation au lieu de la retirer**. Voir `nbhc-broll/REGLE_AVIS_EN_LIGNE.md`.
 
 **Une allégation d'existence est une allégation, même discrète** : « catalogue »,
 « standardisée », « déjà construit », « clé en main » sont sorties du site au
-gate 89.
+gate 89 (leurs équivalents anglais, plus haut, aussi).
 
 ## Serveur de dev — y accéder par `localhost`, jamais par `127.0.0.1`
 
@@ -141,3 +156,7 @@ Détail et raisonnement : `C:\finpilote\outil-stage\nbhc-da\REGLES_AGENTS.md`.
 ## Décision du 08/12/2026 (passe 7, branche `da/refonte-2026`)
 
 - **H13 (08/12/2026) — pas de lecteur visible, lecture automatique partout**, à la demande écrite du fondateur du 08/12/2026 à 6 h 05. **Aucun bouton dessiné** sur ni sous un film (ni « Pause », ni « Lire », ni « Activer le son »). **Tous les films se jouent seuls**, muets, en boucle, dans la page, y compris en mouvement réduit (`prefers-reduced-motion: reduce`) et avec l'économiseur de données. Le chargement reste tardif (l'affiche d'abord, la source à l'approche, arrêt hors écran). **La pause reste, invisible** (WCAG 2.2.2) : un clic ou un toucher sur le film le met en pause ou le relance ; au clavier, un bouton transparent couvre le film, visible seulement au focus clavier. **Le son de F4** passe par un bouton texte dans sa légende HTML, sous le film : « Écouter avec le son » / « Couper le son ». Détail : commentaire d'en-tête de `components/da/Film.tsx`.
+
+## Décision du 10/12/2026 (passe 9, branche `da/refonte-2026`)
+
+- **H14 (10/12/2026) — sur ordinateur, le héros de l'accueil suit le défilement (film F6d)**, à la demande écrite du fondateur du 10/12/2026 à 0 h 26, heure de Tokyo (fichiers : `outil-stage\nbhc-da\hero-v9\LISEZMOI.md`). **Où :** sur ordinateur (900 px et plus), quand le mouvement est permis. **Ce qui se passe :** le héros reste en place le temps d'une hauteur d'écran de défilement ; le film F6d avance avec le défilement, sans lecteur ni bouton ; le défilement de la page n'est ni lissé ni détourné. **Les exceptions écrites :** à `DA.md` §6 (c'est le second moment de l'accueil) ; à H13, pour ce seul film (il ne se joue pas seul). **En mouvement réduit :** F6, comme aujourd'hui. **Au téléphone (moins de 900 px) :** l'affiche de F6, sans vidéo (réponse du 10/12/2026 à la question 7 de la passe 7c). **G2, H2 et G3 s'appliquent :** abstrait (aucun texte, chiffre, personne, logo ni écran) ; C2PA ; 2 Mo au plus, signé.
