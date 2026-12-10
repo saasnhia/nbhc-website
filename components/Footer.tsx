@@ -38,7 +38,6 @@ export default function Footer() {
     { href: "/devizly", label: "Devizly" },
     { href: "/vlogyz", label: "Vlogyz" },
     { href: "/sur-mesure", label: td("nav.surMesure") },
-    { href: "/guide", label: td("pied.guide") },
   ];
   const nbhc: Lien[] = [
     { href: "/methode", label: td("nav.methode") },

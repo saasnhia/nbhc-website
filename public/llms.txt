@@ -1,7 +1,7 @@
 # NBHC : logiciels métier et outils sur mesure
 
 > NBHC (SAS, SIREN 102 637 899, Saint-Rémy, France) conçoit et développe
-des logiciels. Ses produits : Devizly, Vlogyz, et un guide en préparation.
+des logiciels. Ses produits : Devizly et Vlogyz.
 NBHC construit aussi des outils sur mesure pour les
 entreprises dont le métier ne rentre dans aucun logiciel du marché.
 
@@ -14,11 +14,6 @@ par Stripe, la facture suit au format Factur-X. Page : https://www.nbhc.fr/fr/de
 - [Vlogyz](https://vlogyz.com), pas encore ouvert (liste d'attente). Le montage
 des vidéos parlées, préparé par l'IA : transcription, coupe des silences,
 sous-titres, format vertical. Page : https://www.nbhc.fr/fr/vlogyz
-- Le guide : candidater directement, avec Claude et Claude Code. Pour les
-étudiants qui cherchent un stage ou une alternance. En préparation, pas encore
-en vente. Une méthode pour écrire à une entreprise à
-la fois, sur un fait vérifié de sa page ; le candidat relit et envoie lui-même.
-Guide indépendant, sans lien avec Anthropic. Page : https://www.nbhc.fr/fr/guide
 
 ## Outils sur mesure
 
@@ -63,7 +58,6 @@ Des pages décrivent ce qu'un outil pourrait faire dans onze métiers :
 
 - Site : https://www.nbhc.fr
 - Email : contact@nbhc.fr
-- Fondateur : Nhia (Haroun CHIKH)
 - LinkedIn : https://www.linkedin.com/company/nbhc
 
 ## Pages principales
