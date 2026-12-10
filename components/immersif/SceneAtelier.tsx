@@ -4,8 +4,8 @@ import { useEffect, useRef, useSyncExternalStore } from "react";
 import FilmPilote, { type FilmPiloteHandle } from "./FilmPilote";
 import FilOr from "./FilOr";
 import PasserAnimation from "./PasserAnimation";
-import { entreeEcran, boiteEcran, type Coins } from "./entreeEcran";
-import { abonnerMode, modeCourant, progression, segment, fenetre, doux, tempsDe, amortir, type Mode, type Palier, RIEN } from "./moteur";
+import { entreeEcran, boiteEcran, ECHELLE_MAX, type Coins } from "./entreeEcran";
+import { abonnerMode, modeCourant, progression, segment, fenetre, doux, tempsDe, amortir, apresChargement, type Mode, type Palier, RIEN } from "./moteur";
 
 /* LA SCÈNE 1 DE L'ACCUEIL : « L'ATELIER » (DIRECTION_IMMERSIVE_NBHC.md §3, scène 1).
    Le film atelier-1920.mp4 (immersif-v11) en plein écran, collé dans une
@@ -26,6 +26,14 @@ const PALIERS: Palier[] = [[0.10, 0], [0.16, 0.6], [0.26, 0.6], [0.40, 5.0], [0.
 const BOITE_87 = { gauche: 20.8, haut: 20.6, droite: 80.6, bas: 84.4 };
 const BOITE_10 = { gauche: 19.1, haut: 20.0, droite: 80.7, bas: 85.4 };
 const COINS_FIN: Coins = [[19.09, 20.03], [80.67, 20.03], [80.67, 85.39], [19.19, 85.38]];
+/* Passe 11 : l'image nette de la fin (immersif-v12\net\atelier-ecran-fin.json, boite_pct) :
+   la dernière image de F5 redessinée en 2x et 3x, posée sur l'écran du film, marge de
+   l'incrustation comprise. COINS_FIN garde son rôle pour l'agrandissement.
+   Calage mesuré à 1440 (profils de l'écran, vidéo seule contre image seule) : l'image
+   tombait 1 px à gauche ; +0,06 % en x. Le reste de l'écart est local (largeurs de
+   texte du redessin à ±2 %), visible seulement pendant le fondu, qui se fait en mouvement. */
+const BOITE_NET = { gauche: 19.09, haut: 19.92, droite: 80.79, bas: 85.5 };
+const NET_SRCSET = "/da/atelier-ecran-fin-2x.webp 2560w, /da/atelier-ecran-fin-3x.webp 3840w";
 
 export type TextesAtelier = {
   surtitre: string;
@@ -85,6 +93,7 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
     const papier = e.querySelector<HTMLElement>(".at-papier")!;
     const fil = e.querySelector<HTMLElement>(".fil")!;
     const bas = e.querySelector<HTMLElement>(".passer-bas");
+    const net = e.querySelector<HTMLImageElement>(".at-ecran-net");
 
     let l = 0, h = 0;
     const mesurer = () => {
@@ -93,6 +102,15 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
       scene.style.setProperty("--b87-haut", `${b87.y1.toFixed(0)}px`);
       scene.style.setProperty("--b87-bas", `${(h - b87.y2).toFixed(0)}px`);
       scene.style.setProperty("--b10-haut", `${b10.y1.toFixed(0)}px`);
+      if (net) {
+        const bn = boiteEcran(l, h, BOITE_NET);
+        net.style.left = `${bn.x1.toFixed(2)}px`;
+        net.style.top = `${bn.y1.toFixed(2)}px`;
+        net.style.width = `${(bn.x2 - bn.x1).toFixed(2)}px`;
+        net.style.height = `${(bn.y2 - bn.y1).toFixed(2)}px`;
+        // la taille qu'elle atteint à la fin de l'agrandissement : le navigateur choisit la 2x ou la 3x
+        net.sizes = `${Math.ceil((bn.x2 - bn.x1) * ECHELLE_MAX)}px`;
+      }
     };
 
     const opacite = (el: HTMLElement, o: number, dy = 0) => {
@@ -119,6 +137,7 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
       const en = entreeEcran(l, h, COINS_FIN, z);
       plateau.style.transformOrigin = en.origine;
       plateau.style.transform = z > 0 ? en.transform : "";
+      if (net) net.style.opacity = doux(segment(p, 0.90, 0.94)).toFixed(3); // au début de l'agrandissement, le mouvement cache le passage
       papier.style.opacity = "0"; // aucun voile : l'écran reste net, la feuille suivante monte dessus (juges t2 : « délavé »)
       if (bas) bas.style.opacity = (1 - z).toFixed(3);
     };
@@ -136,13 +155,16 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
     const redimensionner = () => { mesurer(); poser(courant); demander(); };
     mesurer();
     poser(courant);
+    /* L'image nette part avec le film : après le LCP (moteur.apresChargement), décodée avant d'être montrée. */
+    const annulerNet = apresChargement(() => { if (net && !net.srcset) { net.srcset = NET_SRCSET; net.decode?.().catch(() => {}); } });
     window.addEventListener("scroll", demander, { passive: true });
     window.addEventListener("resize", redimensionner);
     return () => {
       cancelAnimationFrame(raf);
+      annulerNet();
       window.removeEventListener("scroll", demander);
       window.removeEventListener("resize", redimensionner);
-      [un, legende, voileG, voileH, papier, fil, plateau, ...cartes, bas].forEach((el) => el?.removeAttribute("style"));
+      [net, un, legende, voileG, voileH, papier, fil, plateau, ...cartes, bas].forEach((el) => el?.removeAttribute("style"));
       scene.removeAttribute("data-respire");
     };
   }, [actif]);
@@ -182,6 +204,7 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
                   ]}
                 />
               )}
+              {actif && <img className="at-ecran-net" alt="" width={2560} height={1530} decoding="async" style={{ opacity: 0 }} />}
             </div>
             <figcaption className="sr-only">{t.description}</figcaption>
           </figure>
