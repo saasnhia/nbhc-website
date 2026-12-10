@@ -151,18 +151,16 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           </section>
         </FeuilleMonte>
 
-        {/* 3. On démarre, et on vous le dit. */}
+        {/* 3. Où nous en sommes, sans détour (passe 11, §2.E) : la franchise reste, elle n'est plus le premier mot (commun.nonLivre est dans la FAQ). */}
         <FeuilleMonte className="feuille-confiance">
           <section className="section" aria-labelledby="confiance-titre">
             <div className="conteneur">
               <TitreLignes id="confiance-titre" className="t-titre" lignes={[t("confianceTitre")]} />
               <ul className="confiance-phrases">
-                {[t("c1"), t("c2"), t("c3")].map((c) => (
+                {[t("c1"), t("c2"), t("c3"), t("c4")].map((c) => (
                   <li key={c}><TitreLignes as="p" className="confiance-phrase" lignes={[c]} /></li>
                 ))}
               </ul>
-              <p className="t-sous-titre" style={{ marginTop: 40 }}>{tc("nonLivre")}</p>
-              <p className="t-chapeau" style={{ marginTop: 12 }}>{t("confianceTexte")}</p>
             </div>
           </section>
 

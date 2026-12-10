@@ -123,7 +123,7 @@ export default async function PageSurMesure({ params }: { params: Promise<{ loca
           </div>
         </section>
 
-        <div className="section-table"><Confiance titre={t("confianceTitre")} /></div>
+        <div className="section-table"><Confiance /></div>
         <Appel titre={t("appelTitre")} texte={t("appelTexte")} />
         </FeuilleMonte>
       </main>

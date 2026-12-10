@@ -20,23 +20,16 @@ export function Appel({ titre, texte, cta }: { titre: string; texte: string; cta
   );
 }
 
-export function Confiance({ titre }: { titre: string }) {
+export function Confiance() {
+  /* Passe 11, §2.E : la confiance dite en positif, la même que sur l'accueil. */
   const t = useTranslations("da.accueil");
-  const tc = useTranslations("da.commun");
   return (
     <section className="section" aria-labelledby="confiance-titre">
-      <div className="conteneur grid gap-8 min-[900px]:grid-cols-[1fr_1fr] min-[900px]:gap-16">
-        <div>
-          <h2 id="confiance-titre" className="t-titre">{titre}</h2>
-          <p className="t-sous-titre" style={{ marginTop: 20 }}>{tc("nonLivre")}</p>
-          <p className="t-chapeau" style={{ marginTop: 12 }}>{t("confianceTexte")}</p>
-        </div>
-        <ul style={{ listStyle: "none", padding: 0, margin: 0, alignSelf: "end" }}>
-          {[t("c1"), t("c2"), t("c3")].map((c) => (
-            <li key={c} className="flex gap-3" style={{ padding: "16px 0", borderTop: "1px solid var(--ligne)", fontSize: "1.0625rem" }}>
-              <span aria-hidden="true" style={{ flex: "none", width: 8, height: 8, borderRadius: 2, background: "var(--or)", marginTop: "0.6em" }} />
-              <span>{c}</span>
-            </li>
+      <div className="conteneur">
+        <h2 id="confiance-titre" className="t-titre">{t("confianceTitre")}</h2>
+        <ul className="confiance-phrases">
+          {[t("c1"), t("c2"), t("c3"), t("c4")].map((c) => (
+            <li key={c}><p className="confiance-phrase">{c}</p></li>
           ))}
         </ul>
       </div>
