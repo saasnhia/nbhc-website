@@ -122,7 +122,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <section aria-labelledby="methode-bref" className="section-methode">
             <MethodeVolume
               etiquette={tm("schema")}
-              feuilles={[1, 2, 3, 4].map((n) => ({ n: tm("etape", { n }), titre: tm(`s${n}Titre`), enMain: tm("enMain"), doc: tm(`s${n}Doc`) }))}
+              feuilles={[1, 2, 3, 4].map((n) => ({ n: tm("etape", { n }), titre: tm(`s${n}Titre`), texte: tm(`s${n}Texte`), enMain: tm("enMain"), doc: tm(`s${n}Doc`) }))}
               apres={<LienSec href="/methode">{t("methodeLien")}</LienSec>}
             >
               <TitreLignes id="methode-bref" className="t-titre" lignes={[t("methodeTitre")]} />
