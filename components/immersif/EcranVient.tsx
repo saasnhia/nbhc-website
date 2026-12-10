@@ -34,14 +34,15 @@ export default function EcranVient({ ecrans, legende, hauteur = 250, tete }: Pro
       raf = 0;
       const p = progression(e);
       items.forEach((it, k) => {
-        const q = segment(p, k / n, (k + 1) / n);
-        const avant = p < k / n, dernier = k === n - 1;
-        const a = doux(segment(q, 0, 0.3));                       // l'entrée
-        const x = dernier ? 0 : doux(segment(q, 0.75, 1));        // le départ
-        let op = avant ? 0 : a * (1 - x);
-        if (!avant && k < n - 1 && p >= (k + 1) / n) op = 0;
-        if (k === 0 && p <= 0) op = 1;                            // le premier attend déjà, de trois quarts
-        const e0 = k === 0 && p <= 0 ? 0.25 : a;
+        /* q : la part de l'écran k, non bornée (négative avant son tour, au-delà de 1 après).
+           L'entrée du suivant et le départ du précédent se recouvrent autour de la frontière :
+           jamais de scène vide entre deux écrans (relecture du mouvement, passe 10). */
+        const q = (p - k / n) * n;
+        const dernier = k === n - 1;
+        const a = k === 0 ? 1 : doux(segment(q, -0.12, 0.22));    // l'entrée (le premier est déjà là quand la scène se colle)
+        const x = dernier ? 0 : doux(segment(q, 0.88, 1.12));     // le départ
+        const op = a * (1 - x);
+        const e0 = a;
         const rx = 12 * (1 - e0) - 6 * x, ry = -16 * (1 - e0), s = 0.72 + 0.28 * e0 - 0.06 * x;
         it.style.opacity = op.toFixed(3);
         it.style.visibility = op < 0.01 ? "hidden" : "visible";
@@ -49,16 +50,30 @@ export default function EcranVient({ ecrans, legende, hauteur = 250, tete }: Pro
         it.style.setProperty("--ombre", e0.toFixed(3));
         const ph = phrases[k];
         if (ph) {
-          ph.style.opacity = op.toFixed(3);
-          ph.style.transform = `translate3d(0, ${(12 * (1 - a) - 12 * x).toFixed(1)}px, 0)`;
+          /* Une phrase identique d'un écran au suivant reste posée : l'une prend le relais de l'autre à la frontière. */
+          const memeAvant = k > 0 && phrases[k - 1]?.textContent === ph.textContent;
+          const memeApres = !dernier && phrases[k + 1]?.textContent === ph.textContent;
+          /* Les phrases, elles, ne se croisent jamais : l'une sort avant que l'autre n'entre. */
+          const pa = memeAvant ? (q >= 0 ? 1 : 0) : (k === 0 ? 1 : doux(segment(q, 0.02, 0.16)));
+          const px = memeApres ? (q >= 1 ? 1 : 0) : (dernier ? 0 : doux(segment(q, 0.84, 0.98)));
+          ph.style.opacity = (pa * (1 - px)).toFixed(3);
+          ph.style.transform = `translate3d(0, ${(12 * (1 - pa) - 12 * px).toFixed(1)}px, 0)`;
         }
       });
     };
     const demander = () => { if (!raf) raf = requestAnimationFrame(poser); };
+    /* Les captures sont décodées avant d'entrer en scène, pas au premier affichage (relecture : 136 ms). */
+    const io = new IntersectionObserver(([v]) => {
+      if (!v.isIntersecting) return;
+      io.disconnect();
+      e.querySelectorAll<HTMLImageElement>(".ev-img").forEach((im) => { im.loading = "eager"; im.decode().catch(() => {}); });
+    }, { rootMargin: "150% 0px 150% 0px" });
+    io.observe(e);
     poser();
     window.addEventListener("scroll", demander, { passive: true });
     window.addEventListener("resize", demander);
     return () => {
+      io.disconnect();
       cancelAnimationFrame(raf);
       window.removeEventListener("scroll", demander);
       window.removeEventListener("resize", demander);

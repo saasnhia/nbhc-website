@@ -3,7 +3,6 @@ import Nav from "@/components/Nav";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
-import Film from "@/components/da/Film";
 import Devis3D from "@/components/da/Devis3D";
 import { LienSec } from "@/components/da/Blocs";
 import SceneAtelier from "@/components/immersif/SceneAtelier";
@@ -97,7 +96,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         />
 
         {/* 2. Nos produits, et le vôtre : sur la feuille. */}
-        <FeuilleMonte id="produits" className="feuille-produits">
+        <FeuilleMonte id="produits" chevauche className="feuille-produits">
           <section aria-labelledby="offres" className="section">
             <div className="conteneur">
               <TitreLignes id="offres" className="t-titre" lignes={[t("offresTitre")]} />
@@ -123,9 +122,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 <h3 className="t-titre" style={{ marginTop: 10, fontSize: "clamp(1.75rem, 3.4vw, 2.5rem)" }}>Vlogyz</h3>
                 <p className="t-sous-titre" style={{ marginTop: 10 }}>{t("vlogyzPhrase")}</p>
                 <p style={{ marginTop: 6, color: "var(--doux)", maxWidth: "40em" }}>{t("vlogyzTexte")}</p>
-                <figure style={{ margin: "24px 0 0" }}>
-                  <Film nom="F4" vertical={false} description={t("vlogyzFilm")} pause={tc("pause")} lire={tc("lire")} son={{ activer: tc("sonActiver"), couper: tc("sonCouper"), legende: t("vlogyzLegende") }} />
-                </figure>
+                {/* Passe 10 : F4 quitte l'accueil (trois juges clients sur trois : hors sujet pour leur métier) ; il reste sur /vlogyz. */}
                 <div style={{ marginTop: 12 }}><LienSec href="/vlogyz">{t("vlogyzLien")}</LienSec></div>
               </article>
             </div>

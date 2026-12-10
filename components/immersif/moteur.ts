@@ -44,9 +44,11 @@ export function fenetre(p: number, a: number, b: number, f = 0.02) {
 
 /* La progression d'une enveloppe collée : 0 quand son haut touche le haut de
    la fenêtre, 1 quand son bas touche le bas de la fenêtre. */
-export function progression(enveloppe: HTMLElement) {
+/* `reserve` : la part de l'enveloppe, en hauteurs d'écran, gardée à la fin,
+   pendant laquelle la scène reste figée (la feuille suivante monte dessus). */
+export function progression(enveloppe: HTMLElement, reserve = 0) {
   const b = enveloppe.getBoundingClientRect();
-  return borne(-b.top / Math.max(1, b.height - window.innerHeight));
+  return borne(-b.top / Math.max(1, b.height - window.innerHeight * (1 + reserve)));
 }
 
 /* Un palier : à la progression p, le film est au temps t (secondes).

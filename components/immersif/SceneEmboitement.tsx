@@ -89,6 +89,7 @@ export default function SceneEmboitement(p: Props) {
         <div className="emb-un">
           <p className="etat">{p.etat}</p>
           <h2 id={p.titreId} className="t-display emb-titre">{p.nom}</h2>
+          <p className="t-chapeau emb-texte">{p.texte}</p>
         </div>
         <div className="emb-deux">
           <picture className="emb-fin-image">
@@ -96,7 +97,6 @@ export default function SceneEmboitement(p: Props) {
             <img src="/da/F7-1920-fin.webp" width={1920} height={1080} alt={p.altFin} loading="lazy" decoding="async" />
           </picture>
           <p className="t-display emb-titre emb-phrase">{p.phrase}</p>
-          <p className="t-chapeau emb-texte">{p.texte}</p>
           <p style={{ marginTop: 14 }}><a href={p.lien.href} className="lien-sec">{p.lien.texte}</a></p>
         </div>
       </div>

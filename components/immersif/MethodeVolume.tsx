@@ -15,7 +15,8 @@ import { abonnerMode, modeCourant, progression, segment, doux, type Mode } from 
 type Feuille = { n: string; titre: string; enMain: string; doc: string };
 
 // Quand chaque feuille arrive (part de la séquence), et sa place posée sur le bureau.
-const ARRIVEES = [0.04, 0.22, 0.58, 0.76];
+// La première est déjà posée quand la scène se colle : le bureau n'entre jamais vide.
+const ARRIVEES = [-0.2, 0.18, 0.58, 0.76];
 const POSES = [
   { x: -27, y: -3, rz: -4 },
   { x: -9, y: 2, rz: 2.5 },
@@ -45,7 +46,7 @@ export default function MethodeVolume({ feuilles, etiquette, children, apres }: 
         const a = doux(segment(p, ARRIVEES[i], ARRIVEES[i] + DUREE));
         const pose = POSES[i];
         const l = i === 1 ? leve : 0;
-        const y = (1 - a) * 70 + pose.y * (1 - l);
+        const y = -(1 - a) * 24 + pose.y * (1 - l); // elles descendent d'au-dessus : aucune ne passe sur le pied
         const x = pose.x * (1 - l);
         const rx = COUCHE * (1 - l) + 18 * (1 - a);
         const rz = pose.rz * (1 - l) + (1 - a) * (i % 2 ? 8 : -8);

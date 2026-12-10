@@ -103,7 +103,7 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
 
     const poser = (p: number) => {
       film.current?.aller(tempsDe(p, PALIERS));
-      const sortieUn = doux(segment(p, 0.10, 0.16));
+      const sortieUn = doux(segment(p, 0.09, 0.135));
       opacite(un, 1 - sortieUn, -28 * sortieUn);
       scene.toggleAttribute("data-respire", p < 0.10);
       const o = [fenetre(p, 0.16, 0.26), fenetre(p, 0.40, 0.52), fenetre(p, 0.64, 0.74), fenetre(p, 0.82, 0.90)];
@@ -119,11 +119,11 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
       const en = entreeEcran(l, h, COINS_FIN, z);
       plateau.style.transformOrigin = en.origine;
       plateau.style.transform = z > 0 ? en.transform : "";
-      papier.style.opacity = doux(segment(z, 0.7, 1)).toFixed(3);
+      papier.style.opacity = (0.7 * doux(segment(z, 0.7, 1))).toFixed(3); // la feuille suivante monte ensuite dessus
       if (bas) bas.style.opacity = (1 - z).toFixed(3);
     };
 
-    let cible = progression(e), courant = cible, raf = 0, avant = 0;
+    let cible = progression(e, 1), courant = cible, raf = 0, avant = 0;
     const pas = (ts: number) => {
       const dt = avant ? Math.min(0.1, (ts - avant) / 1000) : 1 / 60;
       avant = ts;
@@ -132,7 +132,7 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
       if (courant !== cible) raf = requestAnimationFrame(pas);
       else { raf = 0; avant = 0; }
     };
-    const demander = () => { cible = progression(e); if (!raf) raf = requestAnimationFrame(pas); };
+    const demander = () => { cible = progression(e, 1); if (!raf) raf = requestAnimationFrame(pas); };
     const redimensionner = () => { mesurer(); poser(courant); demander(); };
     mesurer();
     poser(courant);
