@@ -6,7 +6,7 @@ import JsonLd from "@/components/JsonLd";
 import Pages3D from "@/components/da/Pages3D";
 import { P_MESSAGE, P_FICHE, P_DEVIS, P_ENVOI, clesProjet } from "@/components/da/projet3d";
 import Film from "@/components/da/Film";
-import { Appel, Confiance, Frise } from "@/components/da/Blocs";
+import { Appel, Confiance, Frise, Prix } from "@/components/da/Blocs";
 import SceneAtelier from "@/components/immersif/SceneAtelier";
 import SceneEmboitement from "@/components/immersif/SceneEmboitement";
 import FeuilleMonte from "@/components/immersif/FeuilleMonte";
@@ -123,6 +123,7 @@ export default async function PageSurMesure({ params }: { params: Promise<{ loca
           </div>
         </section>
 
+        <Prix />
         <div className="section-table"><Confiance /></div>
         <Appel titre={t("appelTitre")} texte={t("appelTexte")} />
         </FeuilleMonte>

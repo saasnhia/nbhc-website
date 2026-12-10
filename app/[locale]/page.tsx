@@ -4,7 +4,7 @@ import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import Devis3D from "@/components/da/Devis3D";
-import { LienSec } from "@/components/da/Blocs";
+import { LienSec, Prix } from "@/components/da/Blocs";
 import SceneAtelier from "@/components/immersif/SceneAtelier";
 import MethodeVolume from "@/components/immersif/MethodeVolume";
 import EcranVient, { type Ecran } from "@/components/immersif/EcranVient";
@@ -175,7 +175,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </MethodeVolume>
           </section>
 
-          {/* 5. Les métiers */}
+          {/* 5. Combien ça coûte ? (passe 11, R2) */}
+          <Prix />
+
+          {/* 6. Les métiers */}
           <section id="metiers" className="section section-table" aria-labelledby="metiers-titre">
             <div className="conteneur">
               <TitreLignes id="metiers-titre" className="t-titre" lignes={[t("metiersTitre")]} />

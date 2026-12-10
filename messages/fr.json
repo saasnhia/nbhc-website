@@ -7,7 +7,7 @@
     "q2": "Qu’est-ce qu’un outil sur mesure, concrètement ?",
     "a2": "Un logiciel construit autour de vos règles : vos tarifs, vos cas particuliers, votre façon de préparer un devis ou une facture. Il s’appuie sur vos données existantes et vous et votre équipe gardez la main sur chaque décision.",
     "q3": "Combien ça coûte ?",
-    "a3": "Le premier échange est gratuit. Ensuite, le périmètre et le prix sont écrits avant de commencer : vous savez ce qui sera construit et ce que vous paierez.",
+    "a3": "Le prix dépend de votre projet : ce que l'outil doit faire, le nombre de personnes qui s'en servent, les logiciels et les données qu'il doit relier, et ce qui existe déjà chez vous. Il est écrit avant de commencer, avec le périmètre : vous savez ce qui sera construit et ce que vous paierez, et vous le validez avant que la construction commence. Le premier échange, 30 minutes en visio, est gratuit.",
     "q4": "L’IA peut-elle se tromper ?",
     "a4": "Oui. C’est pour ça que les outils qu’on construit préparent et que vous validez. Dans Devizly, chaque ligne du devis se modifie avant l’envoi.",
     "q5": "Et si un outil n’est pas la bonne réponse ?",
@@ -1096,6 +1096,12 @@
         "e3": "La commande de remplacement se prépare.",
         "fin": "Le pharmacien valide."
       }
+    },
+    "prix": {
+      "titre": "Combien ça coûte ?",
+      "p1": "Le prix dépend de votre projet : ce que l'outil doit faire, le nombre de personnes qui s'en servent, les logiciels et les données qu'il doit relier, et ce qui existe déjà chez vous.",
+      "p2": "Il est écrit avant de commencer, avec le périmètre : vous savez ce qui sera construit et ce que vous paierez, et vous le validez avant que la construction commence.",
+      "p3": "Le premier échange, 30 minutes en visio, est gratuit. On vous y dit aussi quand un outil ne vaut pas la peine."
     }
   }
 }

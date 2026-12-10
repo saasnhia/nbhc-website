@@ -4,6 +4,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import MethodeVolume from "@/components/immersif/MethodeVolume";
 import FeuilleMonte from "@/components/immersif/FeuilleMonte";
+import { Prix } from "@/components/da/Blocs";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { metaPage } from "@/lib/meta";
@@ -60,6 +61,7 @@ export default async function PageMethode({ params }: { params: Promise<{ locale
             </div>
           </div>
         </section>
+        <div className="section-table"><Prix /></div>
         </FeuilleMonte>
       </main>
       <Footer />

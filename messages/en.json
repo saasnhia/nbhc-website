@@ -7,7 +7,7 @@
     "q2": "What is a custom tool, concretely?",
     "a2": "Software built around your rules: your prices, your special cases, your way of preparing a quote or an invoice. It builds on your existing data and you and your team keep control of every decision.",
     "q3": "How much does it cost?",
-    "a3": "The first call is free. After that, scope and price are written down before we start: you know what will be built and what you will pay.",
+    "a3": "The price depends on your project: what the tool has to do, how many people use it, the software and data it has to connect, and what you already have in place. It is written down before we start, together with the scope: you know what will be built and what you will pay, and you approve it before the build begins. The first call, 30 minutes by video, is free.",
     "q4": "Can the AI get it wrong?",
     "a4": "Yes. That is why the tools we build prepare and you sign off. In Devizly, every line of the quote can be edited before sending.",
     "q5": "What if a tool is not the right answer?",
@@ -1096,6 +1096,12 @@
         "e3": "The replacement order is drafted.",
         "fin": "The pharmacist signs off."
       }
+    },
+    "prix": {
+      "titre": "How much does it cost?",
+      "p1": "The price depends on your project: what the tool has to do, how many people use it, the software and data it has to connect, and what you already have in place.",
+      "p2": "It is written down before we start, together with the scope: you know what will be built and what you will pay, and you approve it before the build begins.",
+      "p3": "The first call, 30 minutes by video, is free. We also tell you there when a tool is not worth it."
     }
   }
 }

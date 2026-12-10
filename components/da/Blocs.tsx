@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import { Link } from "../../i18n/navigation";
 import { CALENDLY_URL } from "../../lib/metiers";
+import TitreLignes from "../immersif/TitreLignes";
 
 /* Blocs communs des pages refaites (serveur). */
 
@@ -32,6 +33,28 @@ export function Confiance() {
             <li key={c}><p className="confiance-phrase">{c}</p></li>
           ))}
         </ul>
+      </div>
+    </section>
+  );
+}
+
+/* « Combien ça coûte ? » (passe 11, R2) : aucun chiffre ; de quoi dépend le prix,
+   quand il est écrit, ce qui est gratuit. Sur l'accueil, /sur-mesure et /methode. */
+export function Prix() {
+  const t = useTranslations("da.prix");
+  const tc = useTranslations("da.commun");
+  return (
+    <section id="prix" className="section section-prix" aria-labelledby="prix-titre">
+      <div className="conteneur grid gap-8 min-[900px]:grid-cols-[0.9fr_1.1fr] min-[900px]:gap-16">
+        <TitreLignes id="prix-titre" className="t-titre" lignes={[t("titre")]} />
+        <div>
+          <p className="prix-texte">{t("p1")}</p>
+          <p className="prix-texte">{t("p2")}</p>
+          <p className="prix-texte">{t("p3")}</p>
+          <div style={{ marginTop: 28 }}>
+            <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="bouton">{tc("cta")}</a>
+          </div>
+        </div>
       </div>
     </section>
   );

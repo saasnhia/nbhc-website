@@ -458,6 +458,10 @@ button:focus-visible,
   [data-pe="attente"] .pe-etat { opacity: 0; transform: translateY(12px); }
 }
 
+/* ── « Combien ça coûte ? » (passe 11, R2) ── */
+.prix-texte { font-size: clamp(1.0625rem, 1.3vw, 1.25rem); line-height: 1.55; color: var(--encre); max-width: 36em; }
+.prix-texte + .prix-texte { margin-top: 14px; }
+
 /* ── Brique 3 : la feuille qui monte ── */
 .feuille { position: relative; z-index: 2; background: var(--papier); }
 
