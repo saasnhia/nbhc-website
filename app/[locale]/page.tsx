@@ -4,6 +4,7 @@ import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import Film from "@/components/da/Film";
+import HerosFilm from "@/components/da/HerosFilm";
 import Pages3D from "@/components/da/Pages3D";
 import { P_MESSAGE, P_FICHE, P_DEVIS, clesProjet } from "@/components/da/projet3d";
 import Devis3D from "@/components/da/Devis3D";
@@ -57,8 +58,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     <>
       <Nav />
       <main style={{ paddingTop: 64 }}>
-        {/* 1. La position, et le produit au centre */}
-        <section className="section" style={{ paddingTop: 40 }}>
+        {/* 1. La position, et le produit au centre. Sur ordinateur, le héros
+            reste collé et le film suit le défilement (H14, .heros). */}
+        <section className="section heros">
+          <div className="heros-colle">
           <div className="conteneur grid items-center gap-10 min-[900px]:grid-cols-[1.05fr_1fr] min-[900px]:gap-14">
             <div className="hero-texte">
               <p className="surtitre">{t("surtitre")}</p>
@@ -75,9 +78,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               </figure>
             </div>
             <figure style={{ margin: 0 }}>
-              <Film nom="F6" vertical={false} description={t("heroF6Film")} pause={tc("pause")} lire={tc("lire")} eager />
+              <HerosFilm descriptionF6={t("heroF6Film")} descriptionF6d={t("heroF6dFilm")} pause={tc("pause")} lire={tc("lire")} />
               <figcaption className="t-legende" style={{ marginTop: 10 }}>{t("heroF6Legende")}</figcaption>
             </figure>
+          </div>
           </div>
         </section>
 

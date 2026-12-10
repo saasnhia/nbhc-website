@@ -271,6 +271,41 @@ button:focus-visible,
   .recit-visuel { display: none; }
 }
 
+/* ── LE HÉROS DE L'ACCUEIL (H11, H14) ─────────────────────────────────────
+   Sur ordinateur, mouvement permis, écran assez haut : l'enveloppe fait deux
+   hauteurs d'écran, moins la barre ; la grille du héros reste collée sous la
+   barre le temps d'une hauteur d'écran, et le film F6d avance avec le
+   défilement (components/da/HerosFilm.tsx, même média : à changer ensemble).
+   Ailleurs : le héros d'avant, sans collage. */
+.heros { padding-top: 40px; }
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
+  .heros {
+    height: calc(200vh - 64px);
+    padding: 0;
+  }
+  .heros-colle {
+    position: sticky;
+    top: 64px;
+    height: calc(100vh - 64px);
+    display: flex;
+    align-items: center;
+  }
+}
+/* H3 (moins d'une moitié d'écran vide pendant le collage, mesuré à 1440) :
+   à partir de 1200 px, le film prend plus de place que dans le héros d'avant. */
+@media (min-width: 1200px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
+  /* Le texte reste aligné sur la barre (conteneur de 1200 px), dans une
+     colonne de 29rem ; le film prend le reste, jusqu'au bord de l'écran.
+     29rem et 48px : le meilleur réglage mesuré (site9-travail\outils\zones-heros.cjs). */
+  .heros-colle > .conteneur {
+    max-width: none;
+    padding-left: calc((100vw - 1200px) / 2 + 32px);
+    padding-right: 0;
+    grid-template-columns: 29rem minmax(0, 1fr);
+    column-gap: 48px;
+  }
+}
+
 /* ── FILM ─────────────────────────────────────────────────────────────────
    Le cadre réserve sa place avant tout chargement : aucun décalage (CLS 0). */
 .film { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: var(--table); }
