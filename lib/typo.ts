@@ -5,7 +5,7 @@
    Ce qui s'applique (U+00A0, espace insécable, présente dans les polices
    servies) :
    - avant « : » ;
-   - entre un nombre et son unité, « € » ou « % ».
+   - entre un nombre et son unité (liste UNITES ci-dessous : €, %, h, min, jours, Mo, km…).
 
    Ce qui ne s'applique PAS, et pourquoi : les règles en U+202F (espace fine
    insécable avant « ; », « ! », « ? » et à l'intérieur des guillemets « »)
