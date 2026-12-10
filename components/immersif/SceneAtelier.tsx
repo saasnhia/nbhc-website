@@ -216,7 +216,9 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
             <p className="t-chapeau at-chapeau">{t.chapeau}</p>
             <div className="at-boutons">
               <a href={t.cta.href} target="_blank" rel="noopener noreferrer" className="bouton">{t.cta.texte}</a>
-              {t.cta2 && <a href={t.cta2.href} target="_blank" rel="noopener noreferrer" className="lien-sec">{t.cta2.texte}</a>}
+              {t.cta2 && (t.cta2.href.startsWith("#")
+                ? <a href={t.cta2.href} className="lien-sec">{t.cta2.texte}</a>
+                : <a href={t.cta2.href} target="_blank" rel="noopener noreferrer" className="lien-sec">{t.cta2.texte}</a>)}
             </div>
             <p className="t-legende at-note">{t.note}</p>
             <span className="at-invite" aria-hidden="true" />

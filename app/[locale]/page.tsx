@@ -78,7 +78,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             titre: t("titre"),
             chapeau: t("chapeau"),
             cta: { href: CALENDLY_URL, texte: tc("cta") },
-            cta2: { href: "https://devizly.fr/demo", texte: t("cta2") },
+            cta2: { href: "#projet", texte: t("recitLien") }, // passe 11 : le visiteur reste sur l'histoire qu'il vient de voir
             note: tc("ctaNote"),
             cartes: [
               { titre: t("e1Titre"), texte: t("e1Texte"), alt: t("e1Alt") },
