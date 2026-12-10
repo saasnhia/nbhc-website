@@ -166,6 +166,10 @@ function inlineFormat(text: string): string {
   return text;
 }
 
+/* Seuls les articles existants sont des pages : une adresse d'article inconnue
+   n'est pas une route, et reçoit la 404 de tout le site (passe 10, C12). */
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
 }

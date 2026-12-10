@@ -5,6 +5,8 @@ const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // La 404 de tout le site (passe 10, C12) : app/global-not-found.tsx.
+  experimental: { globalNotFound: true },
   turbopack: {
     root: process.cwd(),
   },
