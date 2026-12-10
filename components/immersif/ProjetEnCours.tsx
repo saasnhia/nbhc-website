@@ -23,7 +23,7 @@ export default function ProjetEnCours({ etats, etiquette }: { etats: EtatProjet[
     el.setAttribute("data-pe", "attente");
     const io = new IntersectionObserver(([e]) => {
       if (e.isIntersecting) { el.setAttribute("data-pe", "vu"); io.disconnect(); }
-    }, { rootMargin: "0px 0px -12% 0px" });
+    }, { rootMargin: "0px 0px -4% 0px" });
     io.observe(el);
     return () => io.disconnect();
   }, []);

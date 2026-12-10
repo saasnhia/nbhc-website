@@ -28,6 +28,18 @@ type Props = {
 
 const PAS = 55; // ms entre deux lignes
 const DUREE = 600;
+
+/* Les mots d'une ligne ; un mot d'une ou deux lettres reste collé au suivant (espace insécable),
+   pour qu'il ne finisse pas seul une ligne (« À » au téléphone, relecture de finition). Le texte ne change pas. */
+function mots(l: string): string[] {
+  const out: string[] = [];
+  for (const m of l.split(" ")) {
+    const prec = out[out.length - 1];
+    if (prec !== undefined && prec.split("\u00A0").pop()!.length <= 2 && /^[\p{L}]+$/u.test(prec.split("\u00A0").pop()!)) out[out.length - 1] = prec + "\u00A0" + m;
+    else out.push(m);
+  }
+  return out;
+}
 const useLayout = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
 export default function TitreLignes({ lignes, as: Balise = "h2", className = "", id, style }: Props) {
@@ -38,7 +50,7 @@ export default function TitreLignes({ lignes, as: Balise = "h2", className = "",
     const el = ref.current;
     if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const b = el.getBoundingClientRect();
-    if (b.top < window.innerHeight * 0.85 && b.bottom > 0) return; // déjà lu : on ne le cache pas
+    if (b.top < window.innerHeight * 0.96 && b.bottom > 0) return; // déjà lu : on ne le cache pas
     // Les lignes telles qu'elles tombent : les mots rangés par leur hauteur.
     const groupes: string[][] = [];
     let haut = -Infinity;
@@ -60,7 +72,7 @@ export default function TitreLignes({ lignes, as: Balise = "h2", className = "",
       el.setAttribute("data-tl", "vu");
       io.disconnect();
       fin = window.setTimeout(() => setVues(null), DUREE + PAS * 8 + 100);
-    }, { rootMargin: "0px 0px -15% 0px" });
+    }, { rootMargin: "0px 0px -4% 0px" }); // passe 11 : -15 % laissait des blocs sans titre pendant un défilement rapide (juges clients)
     io.observe(el);
     return () => { io.disconnect(); window.clearTimeout(fin); };
   }, [vues]);
@@ -74,7 +86,7 @@ export default function TitreLignes({ lignes, as: Balise = "h2", className = "",
         : lignes.map((l, i) => (
             <span key={i} className="tl-ligne">
               <span className="tl-int">
-                {l.split(" ").map((m, j, mots) => <span key={j} className="tl-mot">{m}{j < mots.length - 1 ? " " : ""}</span>)}
+                {mots(l).map((m, j, ms) => <span key={j} className="tl-mot">{m}{j < ms.length - 1 ? " " : ""}</span>)}
               </span>
               {i < lignes.length - 1 ? " " : ""}
             </span>

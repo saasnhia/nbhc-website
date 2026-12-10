@@ -13,22 +13,11 @@ export default function FAQ() {
   const t = useTranslations("faq");
 
   return (
-    <section
-      id="faq"
-      className="py-28 px-10 max-[900px]:px-5 max-[900px]:py-16"
-      style={{ maxWidth: 880, margin: "0 auto" }}
-    >
-      <h2
-        style={{
-          fontFamily: "var(--font-syne)",
-          fontWeight: 600,
-          fontSize: "clamp(28px, 3.4vw, 44px)",
-          lineHeight: 1.12,
-          letterSpacing: "-0.02em",
-          color: "var(--text)",
-          marginBottom: 16,
-        }}
-      >
+    /* Passe 11, relecture de finition : le même bord gauche et le même titre (.t-titre, Fraunces) que
+       les autres sections ; la largeur de lecture reste sur la liste (880 px). */
+    <section id="faq" className="section" aria-labelledby="faq-titre">
+      <div className="conteneur">
+      <h2 id="faq-titre" className="t-titre" style={{ marginBottom: 16 }}>
         {t("title")}
       </h2>
       <p
@@ -42,7 +31,7 @@ export default function FAQ() {
         {t("subtitle")}
       </p>
 
-      <div style={{ borderTop: "1px solid var(--border)" }}>
+      <div style={{ borderTop: "1px solid var(--border)", maxWidth: 880 }}>
         {QUESTIONS.map((n, i) => {
           const isOpen = openIndex === i;
           return (
@@ -102,6 +91,7 @@ export default function FAQ() {
             </div>
           );
         })}
+      </div>
       </div>
     </section>
   );

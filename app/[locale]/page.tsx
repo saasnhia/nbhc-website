@@ -146,13 +146,12 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <FeuilleMonte id="devizly" className="feuille-devizly">
           <section aria-labelledby="devizly-titre" className="section section-table">
             <div className="conteneur">
-              <div className="grid items-end gap-6 min-[900px]:grid-cols-[1.1fr_0.9fr] min-[900px]:gap-16">
-                <div>
-                <p className="etat">{t("devizlyEtat")}</p>
-                <TitreLignes id="devizly-titre" className="t-titre" style={{ marginTop: 12 }} lignes={[t("devizlyTitre")]} />
-                <p className="t-chapeau" style={{ marginTop: 16 }}>{t("devizlyTexte")}</p>
-                </div>
-                <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+              {/* Relecture de finition : le titre sur toute la largeur, les boutons sous le paragraphe (ils flottaient à droite au-dessus du devis). */}
+              <p className="etat">{t("devizlyEtat")}</p>
+              <TitreLignes id="devizly-titre" className="t-titre" style={{ marginTop: 12 }} lignes={[t("devizlyTitre")]} />
+              <p className="t-chapeau" style={{ marginTop: 16 }}>{t("devizlyTexte")}</p>
+              <div>
+                <div className="flex flex-wrap items-center gap-x-6 gap-y-3" style={{ marginTop: 24 }}>
                   <a href="https://devizly.fr/demo" target="_blank" rel="noopener noreferrer" className="bouton">{t("cta2")}</a>
                   <LienSec href="/devizly">{t("devizlyLien")}</LienSec>
                 </div>

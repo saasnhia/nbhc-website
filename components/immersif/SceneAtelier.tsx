@@ -127,19 +127,19 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
       const o = [fenetre(p, 0.16, 0.26), fenetre(p, 0.40, 0.52), fenetre(p, 0.64, 0.74), fenetre(p, 0.82, 0.90)];
       cartes.forEach((c, i) => opacite(c, o[i], 10 * (1 - o[i])));
       opacite(legende, fenetre(p, 0, 0.26));
-      voileG.style.opacity = Math.max(1 - sortieUn, o[0], o[1]).toFixed(3);
+      voileG.style.opacity = Math.max(1 - sortieUn, fenetre(p, 0.16, 0.52)).toFixed(3); // continu des cartes 1 à 2 (relecture du mouvement : il s'éteignait entre les deux)
       voileH.style.opacity = Math.max(o[2], o[3]).toFixed(3);
       const of = fenetre(p, 0.12, 0.88);
       fil.style.opacity = of.toFixed(3);
       fil.style.setProperty("--fil", segment(p, 0.16, 0.82).toFixed(4));
       fil.setAttribute("data-etape", String(p < 0.33 ? 0 : p < 0.58 ? 1 : p < 0.78 ? 2 : 3));
-      const z = doux(segment(p, 0.90, 1));
+      const z = doux(segment(p, 0.90, 0.96)); // posé à 0,96, puis tenu : la feuille ne monte qu'après (relecture du mouvement)
       const en = entreeEcran(l, h, COINS_FIN, z, 64); // 64 : la barre de navigation
       plateau.style.transformOrigin = en.origine;
       plateau.style.transform = z > 0 ? en.transform : "";
-      if (net) net.style.opacity = doux(segment(p, 0.90, 0.94)).toFixed(3); // au début de l'agrandissement, le mouvement cache le passage
+      if (net) net.style.opacity = doux(segment(p, 0.92, 0.95)).toFixed(3); // au milieu de l'agrandissement, quand il va le plus vite
       papier.style.opacity = "0"; // aucun voile : l'écran reste net, la feuille suivante monte dessus (juges t2 : « délavé »)
-      if (bas) bas.style.opacity = (1 - z).toFixed(3);
+      if (bas) opacite(bas, 1 - z); // opacite() cache aussi (visibility) : invisible, il n'est plus cliquable sur l'écran
     };
 
     let cible = progression(e, 1), courant = cible, raf = 0, avant = 0;

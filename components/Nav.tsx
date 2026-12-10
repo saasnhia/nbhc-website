@@ -57,8 +57,8 @@ export default function Nav() {
       <header
         className="fixed inset-x-0 top-0 z-50"
         style={{
-          /* Papier à 96 % : à 85 %, le texte qui passait dessous se lisait (juges t2). */
-          background: "rgba(251, 251, 250, 0.96)",
+          /* Papier plein (passe 11) : à 96 %, le texte qui passait dessous se lisait encore au téléphone (relecture de finition). */
+          background: "var(--papier)",
           borderBottom: `1px solid ${defile ? "var(--ligne)" : "rgba(220, 220, 214, 0.6)"}`,
           transition: "border-color 150ms ease-out",
         }}

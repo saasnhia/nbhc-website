@@ -538,3 +538,37 @@ Le mode se lit par `useSyncExternalStore` (règle de lint `react-hooks/set-state
 - **Pages métier** (`components/SectorPageContent.tsx`, `app/globals.css` « LES PAGES MÉTIER ») : le titre, puis le film de l'exemple **d'un bord à l'autre de l'écran à partir de 900 px** (`.mh-film`, `width: 100vw`, sans rayon), puis sa légende et ses étapes en HTML. Ni collage ni titre posé sur le film : ses textes incrustés occupent toute l'image (H12).
 - **`/guide`** : les deux titres de section par lignes (`TitreLignes`).
 - **Écrans bas** (moins de 820 px de haut, mode immersif) : la carte 4 de « L'atelier » tient sur une ligne, en `clamp(1.375rem, 2.3vw, 2rem)` ; le titre étant une colonne flexible, ses lignes passent côte à côte (`flex-direction: row`).
+
+## 14. Ce que la passe 11 a changé (10/12/2026) : net, clair, et qu'on ait envie de réserver
+
+Prompt : `outil-stage\nbhc-da\PROMPT_CC_NBHC_SITE_11.md`. Décisions R2 (le prix expliqué), R3 (« Anonyme partout »), R4 (F7 quitte l'accueil) : `CLAUDE.md`.
+
+### La netteté de « L'atelier »
+- **Encodages v12** (`immersif-v12\web`) : `atelier-1920.mp4` 6 256 958 o (CRF 22), `atelier-1280.mp4` 2 958 884 o (CRF 23) ; preset veryslow, une image clé toutes les 12 images, sans images B, faststart ; signés C2PA (`site11-travail\c2pa\empreintes.tsv`).
+- **Seuil de `FilmPilote`** : la 1920 dès que `innerWidth × devicePixelRatio > 1280` (au lieu de ≥ 1600) et sans économiseur de données ; la 1280 sinon.
+- **La fin nette** : `.at-ecran-net`, la dernière image de F5 redessinée (`atelier-ecran-fin-2x.webp` 2560 × 1530, `-3x.webp` 3840 × 2295), posée dans `.at-respire` sur la boîte `BOITE_NET` = gauche 19,09 %, haut 19,92 %, droite 80,79 %, bas 85,50 % de la vidéo (boîte de `immersif-v12\net\atelier-ecran-fin.json`, décalée de +0,06 % en x après calage mesuré à 1440 : 1 px). Placée en px par `couvrir()` dans `mesurer()` ; `srcset` 2560w / 3840w, `sizes` = largeur de la boîte × `ECHELLE_MAX` ; chargée par `apresChargement` (après le LCP), puis `decode()`. Opacité `doux(segment(p, 0,90, 0,94))`.
+- **L'entrée dans l'écran** : l'écran tient **en entier** dans la fenêtre sous la barre (échelle = min(l / largeur, (h − 64) / hauteur), plafonnée à 1,7), `entreeEcran(…, barre = 64)`, translation verticale `(h/2 + barre/2 − cy) × z` ; z = `doux(segment(p, 0,90, 0,96))`, puis l'écran est tenu jusqu'à 1 avant que la feuille monte. L'image nette paraît sur **0,92 à 0,95** (au milieu de l'agrandissement). « Passer l'animation » du bas passe en `visibility: hidden` à l'opacité 0. Le voile gauche reste continu des cartes 1 à 2 (`fenetre(p, 0,16, 0,52)`). La respiration du premier écran se retire dès qu'on défile (au lieu d'être mise en pause).
+- **Carte 4** (« L'outil prépare. Vous validez. ») sur une ligne à toutes les hauteurs, `clamp(1.375rem, 2.3vw, 2.25rem)`.
+
+### L'accueil, dans l'ordre (§2.L)
+1. « L'atelier » : légende « Mise en scène. À l'écran, la maquette de l'outil de devis de notre projet en cours, pour une agence de voyage ; la demande est inventée. » ; second bouton « Voir où en est le projet » → `#projet` (lien interne, sans `target`).
+2. **Le projet en cours** (`ProjetEnCours.tsx`) sur la feuille qui chevauche (`.feuille-chevauche` : rayon **20 px** en haut, ombre `0 -18px 48px -20px rgba(22,23,26,.32)` et un filet de 1 px à 6 %). Frise `.pe-frise` (le point or de l'état en cours posé sur le filet, en position absolue : les quatre noms restent alignés) : quatre colonnes de 20 px d'écart à 900 px et plus ; filet haut de **3 px** (`--encre` pour l'état atteint, `--ligne` sinon) ; nom en Fraunces `clamp(1.375rem, 2.2vw, 1.75rem)`, état en 1,0625rem ; suivants en `--doux`. Entrée : opacité et 12 px, **500 ms** `--ease-out`, **100 ms** de décalage, une fois.
+3. **« Où nous en sommes, sans détour. »** : quatre lignes `.confiance-phrase` en Fraunces **440**, `clamp(1.1875rem, 1.7vw, 1.5rem)`, interligne 1,3, largeur 34em ; le filet (1 px `--ligne`) et la marge (**22 px**) sont sur le `li`, toute la largeur du conteneur. Le même bloc sur `/sur-mesure` (`Confiance`).
+4. **La méthode** (`MethodeVolume.tsx`) : quatre feuilles à plat, grille de 4 colonnes et 20 px à 900 px et plus, une colonne en dessous ; numéro 1rem `--or-texte`, titre Fraunces 1,375rem, texte 1rem `--doux`, « Ce que vous avez en main » 1rem, document 1,0625rem gras ; entrée opacité et 24 px, **600 ms**, **100 ms** de décalage ; à 900 px et plus, les feuilles en `subgrid` (5 rangées) : « Ce que vous avez en main » sur une même ligne. Plus de 3D ni de séquence collée.
+5. **« Combien ça coûte ? »** (`Prix` dans `Blocs.tsx`, `#prix`) : titre et trois paragraphes `.prix-texte` (`clamp(1.0625rem, 1.3vw, 1.25rem)`, interligne 1,55, 36em), bouton « Réserver 30 minutes ». Aussi sur `/sur-mesure` et `/methode`.
+6. **Les métiers** : sept onglets (le salon de coiffure entre ; le garage ouvert d'office) ; en rail défilant sous **1280 px**, en retour à la ligne au-delà.
+7. **Devizly** : titre, texte et boutons l'un sous l'autre, puis `devizly-devis-1x.webp` (1200 × 819) et `-2x.webp` (2381 × 1625), recadrés dans `films\banc\public\src\devis-DEV-0042-envoye-p1@4x.png` (y 590 à 2215 : date, client, lignes, total ; sans « ENVOYE ») ; cadre `.devizly-devis` de **940 px** au plus (texte du devis vers 14 px).
+8. **La FAQ** : `.section` et `.conteneur` (même bord gauche que le reste), titre `.t-titre` (Fraunces, au lieu de Syne), liste de 880 px au plus ; ordre 1, 2, 3, 6, 4, 7, 5 (`lib/faq.ts`) ; q3 ouverte d'office.
+- **Rythme** : `.section` et `.section-methode` passent de 112 à **88 px** à 900 px et plus.
+- **La barre** : papier plein (`--papier`), au lieu de 96 %.
+9. L'appel (inchangé).
+- **L'ombre des feuilles** ne reste que sur `.feuille-chevauche` : entre deux feuilles de papier, elle faisait une bande grise.
+
+### Les titres (`TitreLignes.tsx`)
+Lignes **mesurées** dans la page (mots `.tl-mot` rangés par `offsetTop`, avant la première peinture), chacune sous son masque : **600 ms** `--ease-out` (cubic-bezier(0.23, 1, 0.32, 1)), **55 ms** entre deux lignes ; masque : `translateY(calc(100% + 0.3em))` (à 105 %, l'accent d'une capitale dépassait) ; déclenchement à **4 %** du bas de la fenêtre (au lieu de 15 %) ; un mot d'une ou deux lettres reste collé au suivant (espace insécable) ; une fois montée, le titre redevient du texte courant. La frise et la méthode se déclenchent aussi à 4 %.
+
+### Retirés (R3, R4, §2.G)
+F4 (`F4-169.*`), la page `/guide` (410 par `middleware.ts`) et ses images (`da/guide/*`, `da/3d/guide-*`) ; sur l'accueil : F7, `EcranVient`, `Devis3D`, Vlogyz ; sur `/devizly` : les fragments `devizly-signe` et `devizly-payee` (accents manquants dans Devizly ; les fichiers restent dans `public/da`), l'enveloppe d'`EcranVient` passe de 350vh à **250vh** pour trois écrans.
+
+### Les films verticaux des métiers
+Les 22 `exemple-*-916.mp4` v12 : 12 s, partent de l'image de l'affiche et la tiennent 2 s ; environ 1,17 Mo signés.

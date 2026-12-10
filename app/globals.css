@@ -156,7 +156,7 @@ button:focus-visible,
 @media (min-width: 900px) { .conteneur { padding: 0 32px; } }
 
 .section { padding: 56px 0; }
-@media (min-width: 900px) { .section { padding: 112px 0; } }
+@media (min-width: 900px) { .section { padding: 88px 0; } } /* passe 11 : 112 px faisaient 224 px de blanc entre deux sections (« la page n'a pas fini de charger », juges clients) */
 .section-table { background: var(--table); }
 
 /* Bouton principal : encre pleine. Un seul par écran. */
@@ -422,7 +422,12 @@ button:focus-visible,
    les onglets en rail horizontal défilable, puis le film en grand, à la
    largeur du contenu. */
 @media (min-width: 900px) {
-  .metiers-onglets { margin: 0; padding: 2px 0 4px; flex-wrap: wrap; overflow: visible; }
+  .metiers-onglets { margin: 0; padding: 2px 0 4px; scroll-padding-inline: 0; }
+}
+/* Passe 11 (sept métiers, relecture de finition) : sous 1280 px, le rail défile comme au téléphone ;
+   en retour à la ligne, « Salon de coiffure » restait seul sur un second rang à 1024. */
+@media (min-width: 1280px) {
+  .metiers-onglets { flex-wrap: wrap; overflow: visible; }
 }
 
 /* Démonstration d'une page métier : la transcription du film, sous la légende. */
@@ -447,10 +452,10 @@ button:focus-visible,
 
 /* ── Le projet en cours, sur l'accueil (passe 11, §2.D) : la frise en grand ── */
 .pe-frise { list-style: none; padding: 0; margin: 36px 0 0; display: grid; gap: 0; }
-.pe-etat { padding: 18px 0 20px; border-top: 3px solid var(--ligne); color: var(--doux); }
+.pe-etat { position: relative; padding: 18px 0 20px; border-top: 3px solid var(--ligne); color: var(--doux); }
 .pe-atteint { border-top-color: var(--encre); color: var(--encre); }
 .pe-nom { display: flex; align-items: center; gap: 10px; font-family: var(--font-titre), Georgia, serif; font-weight: 560; font-size: clamp(1.375rem, 2.2vw, 1.75rem); line-height: 1.15; letter-spacing: -0.01em; }
-.pe-point { flex: none; width: 10px; height: 10px; border-radius: 2px; background: var(--or); }
+.pe-point { position: absolute; left: 0; top: -6.5px; width: 10px; height: 10px; border-radius: 2px; background: var(--or); } /* posé sur le filet : le nom de l'état en cours reste aligné sur les trois autres (relecture de finition) */
 .pe-valeur { display: block; margin-top: 6px; font-size: 1.0625rem; line-height: 1.4; }
 @media (min-width: 900px) { .pe-frise { grid-template-columns: repeat(4, 1fr); column-gap: 20px; } }
 @media (prefers-reduced-motion: no-preference) {
@@ -473,7 +478,7 @@ button:focus-visible,
 .tl-ligne { display: block; overflow: clip; padding-bottom: 0.08em; margin-bottom: -0.08em; }
 .tl-int { display: inline-block; }
 [data-tl] .tl-int { transition: transform 600ms var(--ease-out); }
-[data-tl="attente"] .tl-int { transform: translateY(105%); }
+[data-tl="attente"] .tl-int { transform: translateY(calc(100% + 0.3em)); } /* passe 11 : 105 % laissait dépasser l'accent d'une capitale (« À ») */
 @media (max-width: 899px) {
   .tl-ligne { overflow: visible; }
   [data-tl] .tl-int { transform: none; transition: none; }
@@ -543,8 +548,10 @@ button:focus-visible,
   .at-colle { position: sticky; top: 0; height: 100vh; overflow: hidden; }
   .at-ouverture { position: absolute; inset: 0; height: auto; min-height: 0; overflow: visible; }
   .at-plateau { z-index: 0; will-change: transform; }
-  .at-respire { animation: at-respire 5s ease-in-out 1; /* 5 s au plus, une fois : WCAG 2.2.2 */ animation-play-state: paused; }
-  [data-respire] .at-respire { animation-play-state: running; }
+  /* La respiration se retire dès qu'on défile (relecture du mouvement : en pause, elle restait figée entre 1 et 1,02
+     et faussait l'ajustement final de l'écran) ; la transition ramène l'échelle à 1 en 250 ms. */
+  .at-respire { transition: transform 250ms var(--ease-out); }
+  [data-respire] .at-respire { animation: at-respire 5s ease-in-out 1; /* 5 s au plus, une fois : WCAG 2.2.2 */ }
   .fp-affiche, .fp-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .fp-affiche { transition: opacity 250ms ease-out; } /* sans film prêt, d'une affiche à l'autre en fondu */
   .fp-video { transition: opacity 150ms ease-out; }
@@ -568,7 +575,8 @@ button:focus-visible,
     font-size: clamp(1.75rem, 2.9vw, 2.75rem); line-height: 1.08;
   }
   .at-carte-3 .at-carte-titre { height: calc(var(--b87-haut, 180px) - 64px); }
-  .at-carte-4 .at-carte-titre { height: calc(var(--b10-haut, 180px) - 64px); font-size: clamp(1.5rem, 2.5vw, 2.5rem); line-height: 1.04; }
+  /* Passe 11, relecture de finition : sur une ligne à toutes les hauteurs (sur deux, « Vous validez. » touchait l'ordinateur à 1440). */
+  .at-carte-4 .at-carte-titre { height: calc(var(--b10-haut, 180px) - 64px); flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 0.3em; font-size: clamp(1.375rem, 2.3vw, 2.25rem); line-height: 1.04; }
   .at-carte-3 .at-carte-corps {
     position: absolute; left: 0; right: 0; bottom: 0; margin: 0; max-width: none;
     height: var(--b87-bas, 120px); display: flex; align-items: center; justify-content: center;
@@ -664,10 +672,10 @@ button:focus-visible,
 
 /* ── Scène 3 : la confiance ── */
 .confiance-phrases { list-style: none; padding: 0; margin: 32px 0 0; }
-.confiance-phrase { font-family: var(--font-titre), Georgia, serif; font-weight: 560; font-size: clamp(1.375rem, 2.7vw, 2.25rem); max-width: 30em; line-height: 1.12; letter-spacing: -0.012em; padding: 20px 0; border-top: 1px solid var(--ligne); }
-@media (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
-  .confiance-phrase { padding: 4.5vh 0; }
-}
+/* Passe 11, relecture de finition : les phrases ne rivalisent plus avec le titre (36 px en 560 sous un titre de 48),
+   et le filet court sur toute la largeur (posé sur le li, pas sur le texte limité à 30em). */
+.confiance-phrases > li { border-top: 1px solid var(--ligne); padding: 22px 0; }
+.confiance-phrase { font-family: var(--font-titre), Georgia, serif; font-weight: 440; font-size: clamp(1.1875rem, 1.7vw, 1.5rem); max-width: 34em; line-height: 1.3; letter-spacing: -0.006em; margin: 0; }
 
 /* ── La méthode : quatre feuilles à plat (passe 11, §2.H) ── */
 .section-methode { padding: 56px 0; }
@@ -681,8 +689,12 @@ button:focus-visible,
 .mv-doc { margin-top: 2px; font-size: 1.0625rem; line-height: 1.4; font-weight: 600; color: var(--encre); }
 .mv-pied { margin-top: 24px; }
 @media (min-width: 900px) {
-  .section-methode { padding: 112px 0; }
+  .section-methode { padding: 88px 0; }
   .mv-bureau { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+  /* Relecture de finition : les pieds (« Ce que vous avez en main ») sur une même ligne, d'une feuille à l'autre. */
+  .mv-bureau:has(.mv-texte) { grid-template-rows: repeat(5, auto); row-gap: 0; }
+  .mv-bureau:has(.mv-texte) .mv-feuille { display: grid; grid-row: span 5; grid-template-rows: subgrid; align-content: start; }
+  .mv-bureau:has(.mv-texte) .mv-enmain { align-self: end; }
 }
 @media (prefers-reduced-motion: no-preference) {
   [data-mv] .mv-feuille { transition: opacity 600ms var(--ease-out), transform 600ms var(--ease-out); }
