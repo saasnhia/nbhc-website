@@ -445,6 +445,19 @@ button:focus-visible,
 }
 .main-immersif { padding-top: 64px; }
 
+/* ── Le projet en cours, sur l'accueil (passe 11, §2.D) : la frise en grand ── */
+.pe-frise { list-style: none; padding: 0; margin: 36px 0 0; display: grid; gap: 0; }
+.pe-etat { padding: 18px 0 20px; border-top: 3px solid var(--ligne); color: var(--doux); }
+.pe-atteint { border-top-color: var(--encre); color: var(--encre); }
+.pe-nom { display: flex; align-items: center; gap: 10px; font-family: var(--font-titre), Georgia, serif; font-weight: 560; font-size: clamp(1.375rem, 2.2vw, 1.75rem); line-height: 1.15; letter-spacing: -0.01em; }
+.pe-point { flex: none; width: 10px; height: 10px; border-radius: 2px; background: var(--or); }
+.pe-valeur { display: block; margin-top: 6px; font-size: 1.0625rem; line-height: 1.4; }
+@media (min-width: 900px) { .pe-frise { grid-template-columns: repeat(4, 1fr); column-gap: 20px; } }
+@media (prefers-reduced-motion: no-preference) {
+  [data-pe] .pe-etat { transition: opacity 500ms var(--ease-out), transform 500ms var(--ease-out); }
+  [data-pe="attente"] .pe-etat { opacity: 0; transform: translateY(12px); }
+}
+
 /* ── Brique 3 : la feuille qui monte ── */
 .feuille { position: relative; z-index: 2; background: var(--papier); }
 
@@ -575,8 +588,8 @@ button:focus-visible,
   .fil[data-etape="3"] .fil-point[data-i="3"] .fil-nom { opacity: 1; }
 
   /* Brique 3 : la feuille passe sur le film ; avec chevauche, une hauteur d'écran plus tôt */
-  .feuille { box-shadow: 0 -30px 50px -30px rgba(22, 23, 26, 0.3); }
-  .feuille-chevauche { margin-top: -100vh; }
+  /* passe 11 : l'ombre seulement sur la feuille qui chevauche un film ; entre deux feuilles de papier, elle faisait une bande grise */
+  .feuille-chevauche { margin-top: -100vh; border-radius: 20px 20px 0 0; box-shadow: 0 -18px 48px -20px rgba(22, 23, 26, 0.32), 0 -1px 0 rgba(22, 23, 26, 0.06); } /* passe 11, §2.K : une page passe sur une autre */
 }
 @keyframes at-respire { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.02); } }
 @keyframes at-invite {

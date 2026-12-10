@@ -6,12 +6,12 @@ import JsonLd from "@/components/JsonLd";
 import Devis3D from "@/components/da/Devis3D";
 import { LienSec } from "@/components/da/Blocs";
 import SceneAtelier from "@/components/immersif/SceneAtelier";
-import SceneEmboitement from "@/components/immersif/SceneEmboitement";
 import MethodeVolume from "@/components/immersif/MethodeVolume";
 import EcranVient, { type Ecran } from "@/components/immersif/EcranVient";
 import FeuilleMonte from "@/components/immersif/FeuilleMonte";
 import TitreLignes from "@/components/immersif/TitreLignes";
 import AppelAtelier from "@/components/immersif/AppelAtelier";
+import ProjetEnCours from "@/components/immersif/ProjetEnCours";
 import { breadcrumbSchema, faqPageSchema } from "@/lib/schema";
 import { CALENDLY_URL, METIERS } from "@/lib/metiers";
 import { demoMetier } from "@/lib/exemples";
@@ -29,6 +29,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const tFaq = await getTranslations({ locale, namespace: "faq" });
   const te = await getTranslations({ locale, namespace: "da.exemples" });
   const td = await getTranslations({ locale, namespace: "da.devizly" });
+  const ts = await getTranslations({ locale, namespace: "da.surMesure" });
   /* Section 6 : les six métiers de l'accueil (H12), dans l'ordre de METIERS. */
   const exemples: ExempleMetier[] = await Promise.all(
     METIERS.filter((m) => m.accueil).map(async (m) => {
@@ -64,7 +65,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   ];
   /* « L'outil prépare. Vous validez. » : les deux dernières phrases de recitTitre. */
   const fin = t("recitTitre").split(/(?<=\.)\s+/).slice(-2);
-  const [smNom, smPhrase] = [t("surMesureNom") + ".", t("surMesurePhrase").split(/(?<=\.)\s+/)[0]];
 
   return (
     <>
@@ -72,7 +72,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <main className="main-immersif">
         {/* 1. « L'atelier » (R1, DIRECTION_IMMERSIVE_NBHC.md §3, scène 1). */}
         <SceneAtelier
-          vers="produits"
+          vers="projet"
           t={{
             surtitre: t("surtitre"),
             titre: t("titre"),
@@ -95,8 +95,30 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           }}
         />
 
+        {/* 2. Le projet en cours (passe 11, R4 : à la place de F7). Juste après la plongée, sur la feuille qui monte. */}
+        <FeuilleMonte id="projet" chevauche className="feuille-projet">
+          <section aria-labelledby="projet-titre" className="section section-projet">
+            <div className="conteneur">
+              <p className="etat">{ts("projetEtat")}</p>
+              <TitreLignes id="projet-titre" className="t-titre" style={{ marginTop: 12, maxWidth: "18em" }} lignes={[ts("projetTitre")]} />
+              <p className="t-chapeau" style={{ marginTop: 16, maxWidth: "40em" }}>{ts("projetTexte")}</p>
+              <ProjetEnCours
+                etiquette={ts("frise")}
+                etats={[
+                  { nom: ts("fDemo"), etat: ts("fDemoEtat"), atteint: true },
+                  { nom: ts("fCadrage"), etat: ts("fCadrageEtat"), atteint: true, courant: true },
+                  { nom: ts("fConstruction"), etat: ts("fConstructionEtat"), atteint: false },
+                  { nom: ts("fService"), etat: ts("fServiceEtat"), atteint: false },
+                ]}
+              />
+              <p className="t-legende" style={{ marginTop: 20 }}>{t("projetConfidentiel")}</p>
+              <div style={{ marginTop: 16 }}><LienSec href="/sur-mesure">{t("projetLien")}</LienSec></div>
+            </div>
+          </section>
+        </FeuilleMonte>
+
         {/* 2. Nos produits, et le vôtre : sur la feuille. */}
-        <FeuilleMonte id="produits" chevauche className="feuille-produits">
+        <FeuilleMonte id="produits" className="feuille-produits">
           <section aria-labelledby="offres" className="section">
             <div className="conteneur">
               <TitreLignes id="offres" className="t-titre" lignes={[t("offresTitre")]} />
@@ -129,21 +151,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           </section>
         </FeuilleMonte>
 
-        {/* 2 bis. Construit autour de vos règles : le seul retour de F7. */}
-        <SceneEmboitement
-          titreId="sur-mesure-titre"
-          etat={t("surMesureEtat")}
-          nom={smNom}
-          phrase={smPhrase}
-          texte={t("surMesureTexte")}
-          lien={{ href: `/${locale}/sur-mesure`, texte: t("recitLien") }}
-          description={t("heroF7Film")}
-          altCreux=""
-          altFin=""
-        />
-
         {/* 3. On démarre, et on vous le dit. */}
-        <FeuilleMonte chevauche className="feuille-confiance">
+        <FeuilleMonte className="feuille-confiance">
           <section className="section" aria-labelledby="confiance-titre">
             <div className="conteneur">
               <TitreLignes id="confiance-titre" className="t-titre" lignes={[t("confianceTitre")]} />
