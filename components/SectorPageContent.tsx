@@ -112,79 +112,131 @@ export default function SectorPageContent({
   return (
     <main style={{ background: "var(--bg)" }}>
       <Nav />
+      {content.demo && (
+        /* Direction immersive §4, adaptée à H12 : le titre, puis le film de
+           l'exemple d'un bord à l'autre de l'écran (à partir de 900 px). Le film
+           se joue seul (H13). Raison de l'écart : app/globals.css, « LES PAGES MÉTIER ». */
+        <section className="metier-haut">
+          <div className="mh-colle">
+            <div className="mh-film">
+              <Film nom={content.demo.film} description={content.demo.description} pause={content.demo.pause} lire={content.demo.lire} eager />
+            </div>
+            <div className="mh-texte">
+              <Link href={`/${locale}`} className="mh-retour">&larr; {content.backLabel}</Link>
+          {/* Hero */}
+          <p className="m-0 mb-4" style={{ fontSize: 15, color: "var(--gold-light)" }}>
+            {content.eyebrow}
+          </p>
+          <h1
+            style={{
+              fontFamily: "var(--font-syne)",
+              fontSize: "clamp(30px, 5vw, 52px)",
+              fontWeight: 700,
+              letterSpacing: "-1.5px",
+              color: "var(--text)",
+              lineHeight: 1.15,
+              marginBottom: 24,
+            }}
+          >
+            {content.h1}
+          </h1>
+          <p
+            style={{
+              fontSize: 18,
+              fontWeight: 300,
+              color: "var(--text-muted)",
+              lineHeight: 1.7,
+              maxWidth: 680,
+              marginBottom: 28,
+            }}
+          >
+            {content.intro}
+          </p>
+          <a
+            href={CALENDLY_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bouton-or inline-flex items-center no-underline text-[15px] font-medium"
+            style={{ height: 48, padding: "0 24px", borderRadius: 10, marginBottom: 56 }}
+          >
+            {content.ctaButton}
+          </a>
+
+            </div>
+          </div>
+          <div className="mh-legende max-w-[900px] lg:max-w-[1120px]">
+            <p className="t-legende">{content.demo.legende}</p>
+            <div className="t-legende metier-demo-etapes">
+              <p style={{ fontWeight: 600 }}>{content.demo.titre}</p>
+              <ol>
+                {content.demo.etapes.map((e) => <li key={e}>{e}</li>)}
+              </ol>
+              <p>{content.demo.fin}</p>
+            </div>
+          </div>
+        </section>
+      )}
       <div
         style={{
           margin: "0 auto",
-          padding: "160px 40px 100px",
+          padding: content.demo ? "72px 40px 100px" : "160px 40px 100px",
         }}
         className="max-w-[900px] lg:max-w-[1120px] max-[700px]:!px-5"
       >
-        <Link
-          href={`/${locale}`}
-          style={{
-            color: "var(--gold)",
-            textDecoration: "none",
-            fontSize: 14,
-            display: "inline-block",
-            marginBottom: 32,
-          }}
-        >
-          &larr; {content.backLabel}
-        </Link>
+        {!content.demo && (
+          <>
+            <Link
+              href={`/${locale}`}
+              style={{
+                color: "var(--gold)",
+                textDecoration: "none",
+                fontSize: 14,
+                display: "inline-block",
+                marginBottom: 32,
+              }}
+            >
+              &larr; {content.backLabel}
+            </Link>
+            {/* Hero */}
+            <p className="m-0 mb-4" style={{ fontSize: 15, color: "var(--gold-light)" }}>
+              {content.eyebrow}
+            </p>
+            <h1
+              style={{
+                fontFamily: "var(--font-syne)",
+                fontSize: "clamp(30px, 5vw, 52px)",
+                fontWeight: 700,
+                letterSpacing: "-1.5px",
+                color: "var(--text)",
+                lineHeight: 1.15,
+                marginBottom: 24,
+              }}
+            >
+              {content.h1}
+            </h1>
+            <p
+              style={{
+                fontSize: 18,
+                fontWeight: 300,
+                color: "var(--text-muted)",
+                lineHeight: 1.7,
+                maxWidth: 680,
+                marginBottom: 28,
+              }}
+            >
+              {content.intro}
+            </p>
+            <a
+              href={CALENDLY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bouton-or inline-flex items-center no-underline text-[15px] font-medium"
+              style={{ height: 48, padding: "0 24px", borderRadius: 10, marginBottom: 56 }}
+            >
+              {content.ctaButton}
+            </a>
 
-        {/* Hero */}
-        <p className="m-0 mb-4" style={{ fontSize: 15, color: "var(--gold-light)" }}>
-          {content.eyebrow}
-        </p>
-        <h1
-          style={{
-            fontFamily: "var(--font-syne)",
-            fontSize: "clamp(30px, 5vw, 52px)",
-            fontWeight: 700,
-            letterSpacing: "-1.5px",
-            color: "var(--text)",
-            lineHeight: 1.15,
-            marginBottom: 24,
-          }}
-        >
-          {content.h1}
-        </h1>
-        <p
-          style={{
-            fontSize: 18,
-            fontWeight: 300,
-            color: "var(--text-muted)",
-            lineHeight: 1.7,
-            maxWidth: 680,
-            marginBottom: 28,
-          }}
-        >
-          {content.intro}
-        </p>
-        <a
-          href={CALENDLY_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="bouton-or inline-flex items-center no-underline text-[15px] font-medium"
-          style={{ height: 48, padding: "0 24px", borderRadius: 10, marginBottom: 56 }}
-        >
-          {content.ctaButton}
-        </a>
-
-        {content.demo && (
-          <figure className="metier-demo" style={{ margin: "0 0 64px" }}>
-            <Film nom={content.demo.film} description={content.demo.description} pause={content.demo.pause} lire={content.demo.lire} eager />
-            <figcaption style={{ marginTop: 12 }}>
-              <p className="t-legende">{content.demo.legende}</p>
-              <div className="t-legende metier-demo-etapes">
-                <p style={{ fontWeight: 600 }}>{content.demo.titre}</p>
-                <ol>
-                  {content.demo.etapes.map((e) => <li key={e}>{e}</li>)}
-                </ol>
-                <p>{content.demo.fin}</p>
-              </div>
-            </figcaption>
-          </figure>
+          </>
         )}
 
         {/* Pain points */}

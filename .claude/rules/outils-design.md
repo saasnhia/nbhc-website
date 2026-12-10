@@ -20,7 +20,7 @@ CLAUDE.md et `C:\finpilote\outil-stage\nbhc-da\REGLES_AGENTS.md` passent avant c
 
 ## Ce que les skills ne changent pas
 - Sur `da/refonte-2026` : la direction D2 « Le document » de `C:\finpilote\outil-stage\nbhc-da\DA.md` (papier #FBFBFA, encre #16171A, or #C4973A, or-texte #7E5B1C), ses polices et ses jetons. La palette sombre de CLAUDE.md (#09090b) est celle de `master`, jusqu'au « GO fusion ». Aucun nouveau monde visuel, aucune police, couleur ni jeton inventé, aucun tirage (roll, deal, concept-seed).
-- Le mouvement : les bibliothèques déjà là (framer-motion, GSAP, Lenis), aucune nouvelle. Le mouvement réduit est respecté partout.
+- Le mouvement : CSS et `requestAnimationFrame` (`components/immersif/moteur.ts`) ; framer-motion, GSAP et Lenis sont sortis à la passe 9 et ne sont pas revenus (passe 10, R1 : GSAP et ScrollTrigger peuvent revenir si une scène en a besoin, raison écrite dans le rapport). Aucune autre bibliothèque. Le mouvement réduit est respecté partout.
 - Les visuels : le régime Higgsfield et la signature C2PA, H9, H11, H12 et H13. Aucune photo de banque d'images, aucune icône ni police tirée d'un CDN, aucune mention d'IA dans les légendes.
 - Le texte : la règle NBHC contre les allégations vaut aussi pour un texte proposé par un skill (`clarify`, `copy-lint.mjs`).
 - Les « bans » d'impeccable (surtitre, numéros de section…) et les règles maison du taste skill (une section par écran, aucune légende…) ne retirent rien de ce que le fondateur a validé (légende de F4, titre de l'accueil choisi par les juges t3…).

@@ -7,6 +7,9 @@ import Pages3D from "@/components/da/Pages3D";
 import { P_MESSAGE, P_FICHE, P_DEVIS, P_ENVOI, clesProjet } from "@/components/da/projet3d";
 import Film from "@/components/da/Film";
 import { Appel, Confiance, Frise } from "@/components/da/Blocs";
+import SceneAtelier from "@/components/immersif/SceneAtelier";
+import SceneEmboitement from "@/components/immersif/SceneEmboitement";
+import FeuilleMonte from "@/components/immersif/FeuilleMonte";
 import { breadcrumbSchema } from "@/lib/schema";
 import { metaPage } from "@/lib/meta";
 import { CALENDLY_URL } from "@/lib/metiers";
@@ -33,22 +36,51 @@ export default async function PageSurMesure({ params }: { params: Promise<{ loca
     { titre: t("m3Titre"), texte: t("m3Texte"), img: "/da/projet7-envoi.webp", alt: t("m3Alt"), w: 780, h: 664 },
   ];
 
+  /* « L'outil prépare. Vous validez. » : les deux dernières phrases de recitTitre, comme à l'accueil. */
+  const fin = ta("recitTitre").split(/(?<=\.)\s+/).slice(-2);
+
   return (
     <>
       <Nav />
-      <main style={{ paddingTop: 64 }}>
-        <section className="section" style={{ paddingTop: 40 }}>
-          <div className="conteneur" style={{ maxWidth: 980 }}>
-            <p className="etat">{t("etat")}</p>
-            <h1 className="t-display" style={{ marginTop: 14 }}>{t("titre")}</h1>
-            <p className="t-chapeau" style={{ marginTop: 20 }}>{t("chapeau")}</p>
-            <div style={{ marginTop: 28 }}>
-              <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="bouton">{tc("cta")}</a>
-              <p className="t-legende" style={{ marginTop: 10 }}>{tc("ctaNote")}</p>
-            </div>
-          </div>
-        </section>
+      <main className="main-immersif">
+        {/* Direction immersive §4 : le haut est « L'atelier » (le même film que l'accueil, déjà en cache), puis l'emboîtement F7 et l'état du projet. */}
+        <SceneAtelier
+          vers="projet"
+          titreId="sur-mesure-titre"
+          t={{
+            surtitre: t("etat"),
+            titre: t("titre"),
+            chapeau: t("chapeau"),
+            cta: { href: CALENDLY_URL, texte: tc("cta") },
+            note: tc("ctaNote"),
+            cartes: [
+              { titre: t("m1Titre"), texte: t("m1Texte"), alt: ta("e1Alt") },
+              { titre: t("m2bTitre"), texte: t("m2bTexte"), alt: ta("e2Alt") },
+              { titre: t("m2Titre") + ".", texte: t("m2Texte"), alt: t("m2Alt") },
+            ],
+            fin,
+            finAlt: "",
+            etapes: ta.raw("filEtapes") as string[],
+            legende: ta("heroAtelierLegende"),
+            description: ta("heroAtelierFilm"),
+            passer: ta("passer"),
+            ouvertureAlt: "",
+          }}
+        />
 
+        <SceneEmboitement
+          titreId="emboitement-titre"
+          etat={t("projetEtat")}
+          nom={ta("surMesureNom") + "."}
+          phrase={ta("surMesurePhrase").split(/(?<=\.)\s+/)[0]}
+          texte={ta("surMesureTexte")}
+          lien={{ href: "#projet", texte: t("frise") }}
+          description={ta("heroF7Film")}
+          altCreux=""
+          altFin=""
+        />
+
+        <FeuilleMonte chevauche>
         <section id="projet" className="section section-table" aria-labelledby="projet-titre">
           <div className="conteneur">
             <p className="etat">{t("projetEtat")}</p>
@@ -93,6 +125,7 @@ export default async function PageSurMesure({ params }: { params: Promise<{ loca
 
         <div className="section-table"><Confiance titre={t("confianceTitre")} /></div>
         <Appel titre={t("appelTitre")} texte={t("appelTexte")} />
+        </FeuilleMonte>
       </main>
       <Footer />
       <JsonLd data={[breadcrumbSchema([{ name: fr ? "Accueil" : "Home", url: `https://www.nbhc.fr/${locale}` }, { name: fr ? "Sur mesure" : "Custom", url: `https://www.nbhc.fr/${locale}/sur-mesure` }])]} />

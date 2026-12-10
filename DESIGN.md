@@ -114,7 +114,7 @@ Ordre de priorité des sources, appliqué partout dans ce fichier : `CLAUDE.md` 
 - Deux familles libres, servies par le site : Fraunces pour les titres, Geist pour le reste (`app/[locale]/layout.tsx`, appels `Fraunces(...)` et `Geist(...)`).
 - Un bouton plein par écran ; l'appel secondaire est un lien souligné (`app/globals.css`, `.bouton`, commentaire « Un seul par écran » ; `.lien-sec`, commentaire « Appel secondaire : un lien souligné »).
 - Le volume (lumière, ombre de contact, épaisseur) seulement sur les documents en 3D (H3 ; `app/globals.css`, bloc « Le devis en 3D », `.d3-*` et `.v-ombrage`, `.v-reflet`, `.v-ombre`).
-- Les films se jouent seuls, sans lecteur visible (H13), **sauf le film du héros de l'accueil sur ordinateur, qui suit le défilement** (H14, 10/12/2026 ; section 4).
+- Les films se jouent seuls, sans lecteur visible (H13), **sauf les films pilotés de l'accueil sur ordinateur (« L'atelier », l'emboîtement F7), qui suivent le défilement** (R1, 10/12/2026 ; section 13).
 
 > Correspondance avec le format d'impeccable (`reference/document.md`) : le brief de la passe 8 impose ses propres sections (1 à 10) et le français ; les huit sections canoniques y sont réparties ainsi : Colors → 3, Typography → 1, Layout → 2, Elevation & Depth et Shapes → 3 bis, Components → 5, Do's and Don'ts → 7 et 9. Écart de format signalé, pas tranché.
 
@@ -291,6 +291,8 @@ Le contenu n'entre pas en fondu-montée par section ; pas de défilement lissé 
 Affiche WebP seule dans la page ; aucune source vidéo avant la fin du chargement de la page plus 1,5 s, puis source posée à l'approche (`components/da/Film.tsx`, `armer()` et `IntersectionObserver`, `rootMargin: "0px 0px 160px 0px"`), `<video preload="none">` ; arrêt hors écran ; un film mis en pause par la personne ne repart pas seul (`components/da/Film.tsx`, commentaire d'en-tête, `arretVoulu`). Pause invisible : clic ou toucher sur le film ; au clavier, bouton transparent visible au seul focus (`app/globals.css`, `.film-toucher`). Source `/da/<nom>-916.mp4` sous 900 px pour un film vertical, `-169.mp4` sinon (`components/da/Film.tsx`, `source()`).
 
 ### Le héros de l'accueil (H14, passe 9)
+**Retiré à la passe 10 (R1, 10/12/2026)** : `HerosFilm.tsx`, F6, F6d et le bloc `.heros` ne sont plus servis ; l'accueil s'ouvre sur « L'atelier » (section 13). Ce qui suit est l'historique.
+
 `components/da/HerosFilm.tsx` remplace `<Film nom="F6" … eager />` dans le héros (`app/[locale]/page.tsx`). Trois modes, décidés par le média (`useSyncExternalStore` abonné à `matchMedia`, suivi à chaque changement de largeur, de hauteur ou de préférence) :
 
 | Mode | Quand | Ce qui est servi |
@@ -493,3 +495,45 @@ Lu dans les diffs de ces deux commits et dans les fichiers ; rien de mesuré au 
 - **Méta-description de l'accueil** : clé `da.accueil.chapeau`, lue dans `app/[locale]/layout.tsx` (section 7).
 - **`/guide`** : une ligne de légende en encre 600 donne le nom du guide, en texte simple (`app/[locale]/guide/page.tsx`, `t("nom")`) ; le statut passe en dernière ligne.
 - **Textes** (hors système de design, pour mémoire) : « préparé par l'IA » sort de la phrase et du titre de Vlogyz sur l'accueil et sur `/vlogyz` (le `metaTitre` de `/vlogyz` le garde) ; `e3Texte` passe à « l'outil est prévu pour le dire » (n° 54).
+
+
+## 13. Ce que la passe 10 a changé (10/12/2026) : la refonte immersive (R1)
+
+Direction : `outil-stage\nbhc-da\DIRECTION_IMMERSIVE_NBHC.md`. Aucune dépendance ajoutée : CSS, `position: sticky`, une boucle `requestAnimationFrame` par scène, défilement natif (ni lissé ni détourné). GSAP n'est pas revenu : rien ne l'a demandé.
+
+### Les trois modes (`components/immersif/moteur.ts`, `MEDIA_IMMERSIF`, `MEDIA_TELEPHONE`, `modeCourant`)
+| Mode | Media | Ce qui est servi |
+|---|---|---|
+| `immersif` | `(min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px)` | scènes collantes, films pilotés, feuilles qui montent |
+| `fixe` | 900 px et plus, mouvement réduit ou hauteur sous 600 px | la version fixe complète : chaque palier en image fixe sous son texte, rien ne colle |
+| `telephone` | `(max-width: 899px)` | **aucune image générée** (H2 : ordinateur seulement) : les scènes y servent une image vide d'un pixel (`moteur.ts`, `RIEN`), cachée par le CSS, donc rien n'est téléchargé ; les cartes montrent les captures réelles de la maquette (`projet7-*`) ; entrées en fondu au passage (500 ms) |
+Le mode se lit par `useSyncExternalStore` (règle de lint `react-hooks/set-state-in-effect`) ; le CSS répète les mêmes media, à garder identiques.
+
+### Les briques (`components/immersif/`, une par fichier)
+- **`FilmPilote.tsx`, le film piloté.** `currentTime` suit une cible par paliers (`moteur.ts`, `tempsDe`, interpolation `doux` = smoothstep entre deux paliers), rejointe par un amorti exponentiel **τ = 0,2 s** (`AMORTI`) ; recherche seulement quand l'écart dépasse une image (**1/24 s**, `UNE_IMAGE`). Sources `<base>-1920.mp4` si `innerWidth × devicePixelRatio ≥ 1600` et sans économiseur de données, sinon `-1280.mp4`. **La source part après le LCP** (`apresChargement` : évènement `load`, polices prêtes, puis **600 ms**) **et seulement quand la scène est à moins d'un écran** (`IntersectionObserver`, `rootMargin: 100% 0px`). Les affiches des paliers suivants (`data-src`) ne partent qu'au premier défilement. La vidéo reste à opacité 0 jusqu'à montrer l'image demandée, puis paraît en **150 ms** (`.fp-video`) ; les affiches restent dessous.
+- **`EcranVient.tsx`, l'écran qui vient à vous.** Enveloppe **250vh** (`--ev-hauteur`) ; chaque écran occupe 1/n de la progression : entrée sur 0–0,3 de sa part (rotateX 12°, rotateY −16°, échelle 0,72 vers face et 1), départ sur 0,75–1 (le dernier reste) ; ombre de contact `.ev-ombre` liée à `--ombre`. Image au plus **58vh**. Une phrase identique à la précédente ne se répète pas hors mode immersif (`.ev-phrase-repete`).
+- **`FeuilleMonte.tsx`, la feuille qui monte.** `.feuille` sur fond papier, ombre `--ombre-papier` ; `.feuille-chevauche` remonte de **100vh** sur la scène précédente.
+- **`TitreLignes.tsx`, le titre révélé par lignes.** Chaque ligne monte de sous son masque en **600 ms** `--ease-out`, au passage (`rootMargin: 0px 0px -15% 0px`) ; rien si le titre est déjà à l'écran ou en mouvement réduit ; au téléphone, un fondu de 500 ms.
+- **`FilOr.tsx`, le fil d'or.** Rail 1 px or à 30 %, tracé `--fil` (0 à 1), quatre points de 8 px, nom de l'étape en `--or-texte` 0,8125rem ; largeur **min(320px, 24vw)**, posé à 92 px du haut. Libellés : `filEtapes` (`messages/*.json`, `da.accueil`).
+- **`entreeEcran.ts`, l'entrée dans l'écran.** Agrandit le plateau pour que l'écran du film couvre la fenêtre ; échelle plafonnée à **1,7** (`ECHELLE_MAX`), origine au centre de l'écran ; coins de l'écran mesurés image par image (`immersif-v11\ecrans.json`).
+- **`PasserAnimation.tsx`, « Passer l'animation ».** Lien vers la section suivante, en haut à gauche (76 px) et en bas à droite de la scène ; pastille papier à 88 %, cible 44 px de haut. Texte `passer`.
+
+### Les scènes de l'accueil
+- **« L'atelier »** (`SceneAtelier.tsx`), enveloppe **450vh**. Paliers (progression → seconde du film) : 0,10 → 0 ; 0,16 → 0,6 ; 0,26 → 0,6 ; 0,40 → 5,0 ; 0,52 → 5,0 ; 0,64 → 8,7 ; 0,74 → 8,7 ; 0,82 → 10,0. Cartes : 0,16–0,26, 0,40–0,52, 0,64–0,74, 0,82–0,90 (fondu de 0,02). Fil d'or 0,12–0,88. Entrée dans l'écran 0,90–1, voile papier sur les derniers 30 %. Les cartes 3 et 4 se logent dans les bandes au-dessus et au-dessous de l'écran du film (`--b87-haut`, `--b87-bas`, `--b10-haut`, tirées de `ecrans.json`). Premier écran : légère respiration de l'image (`at-respire`, 14 s) tant que la page n'a pas bougé ; trait d'invitation or (`at-invite`, 2,4 s).
+- **Devizly** : `EcranVient` sur cinq écrans réels, sa tête (état, nom, phrase) dans la partie collante.
+- **L'emboîtement F7** (`SceneEmboitement.tsx`), enveloppe **360vh**, remonte de 60vh ; paliers 0,30 → 0 s, 0,52 → 5,0 s ; textes 0,12–0,46 puis 0,52–1.
+- **La méthode** (`MethodeVolume.tsx`), enveloppe **300vh** : quatre feuilles qui descendent (arrivées 0,04 ; 0,22 ; 0,58 ; 0,76, chacune sur 0,14) sur un bureau incliné de **36°** (`COUCHE`) ; la feuille 2 se lève face au lecteur sur 0,36–0,56 (échelle 1,18).
+- **L'appel** (`AppelAtelier.tsx`) : le bureau de « L'atelier » en plein écran (`atelier-1920-debut` ; au téléphone, le texte seul), texte dans une colonne de **min(34rem, 48vw − --L)**.
+- Marge de page des scènes : `--L: max(4vw, calc((100vw - 1200px) / 2 + 32px))`, alignée sur la barre.
+
+### Médias (signés C2PA, `site10-travail\c2pa\empreintes.tsv`)
+`atelier-1920.mp4` 4 432 477 o, `atelier-1280.mp4` 2 427 806 o (au-dessus de 2 Mo : G3 levé par R1 pour les films de l'ordinateur chargés après le LCP) ; `F7-emboitement-1920.mp4` 1 182 769 o, `-1280` 563 146 o ; affiches webp de 82 à 246 Ko (la signature ajoute environ 100 Ko : huit manifestes chaînés et leurs certificats, sans vignette). Retirés : les affiches portrait (`atelier-p-debut`, `atelier-ecran-fin`, `F7-p-*`, H2),  F6 et F6d (`F6-169.*`, `F6d-169*`), `components/da/HerosFilm.tsx`.
+
+### Les autres pages (passe 10)
+- **`/devizly`** : titre et boutons, puis `EcranVient` sur les cinq écrans réels, enveloppe **350vh** ; puis le devis en volume (`Devis3D`, inchangé), qui se retourne sur la facture ; F1 descend sous le devis ; la suite sur `FeuilleMonte`.
+- **`/sur-mesure`** : « L'atelier » en haut (`SceneAtelier`, même film, cartes tirées de `da.surMesure` ; sans second bouton : `cta2` est facultatif), puis l'emboîtement F7 (`SceneEmboitement`, lien vers `#projet`), puis, sur une feuille qui chevauche, la frise, F5 en entier, le storyboard, la confiance et l'appel.
+- **`/methode`** : `MethodeVolume` en haut, le `h1` et le chapeau dans sa tête ; puis chaque étape et son texte sur `FeuilleMonte`.
+- **`/vlogyz`** : titre, F4 sur toute la largeur du conteneur (1200 px), puis le chapeau et la liste d'attente côte à côte (grille `1.3fr 1fr`, écart 56 px).
+- **Pages métier** (`components/SectorPageContent.tsx`, `app/globals.css` « LES PAGES MÉTIER ») : le titre, puis le film de l'exemple **d'un bord à l'autre de l'écran à partir de 900 px** (`.mh-film`, `width: 100vw`, sans rayon), puis sa légende et ses étapes en HTML. Ni collage ni titre posé sur le film : ses textes incrustés occupent toute l'image (H12).
+- **`/guide`** : les deux titres de section par lignes (`TitreLignes`).
+- **Écrans bas** (moins de 820 px de haut, mode immersif) : la carte 4 de « L'atelier » tient sur une ligne, en `clamp(1.375rem, 2.3vw, 2rem)` ; le titre étant une colonne flexible, ses lignes passent côte à côte (`flex-direction: row`).

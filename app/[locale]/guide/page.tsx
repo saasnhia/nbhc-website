@@ -4,6 +4,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import Pages3D, { type ClePages } from "@/components/da/Pages3D";
+import TitreLignes from "@/components/immersif/TitreLignes";
 import { breadcrumbSchema } from "@/lib/schema";
 import { metaPage } from "@/lib/meta";
 
@@ -84,7 +85,7 @@ export default async function PageGuide({ params }: { params: Promise<{ locale: 
 
         <section className="section section-table" aria-labelledby="pieces">
           <div className="conteneur">
-            <h2 id="pieces" className="t-titre" style={{ maxWidth: "18em" }}>{t("piecesTitre")}</h2>
+            <TitreLignes id="pieces" className="t-titre" style={{ maxWidth: "18em" }} lignes={[t("piecesTitre")]} />
             <p className="t-chapeau" style={{ marginTop: 14 }}>{t("piecesChapeau")}</p>
             <div style={{ marginTop: 40 }}>
               <Pages3D
@@ -113,7 +114,7 @@ export default async function PageGuide({ params }: { params: Promise<{ locale: 
 
         <section className="section" aria-labelledby="vous">
           <div className="conteneur" style={{ maxWidth: 860 }}>
-            <h2 id="vous" className="t-titre">{t("vousTitre")}</h2>
+            <TitreLignes id="vous" className="t-titre" lignes={[t("vousTitre")]} />
             <p className="t-chapeau" style={{ marginTop: 14 }}>{t("vousTexte")}</p>
             <p className="t-legende" style={{ marginTop: 16 }}>{t("prerequis")}</p>
             <p className="t-legende" style={{ marginTop: 6 }}>{t("independant")}</p>

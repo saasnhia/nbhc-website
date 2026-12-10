@@ -686,6 +686,27 @@ button:focus-visible,
   .aa-legende { position: absolute; left: var(--L); bottom: 16px; padding: 0; color: var(--encre); }
 }
 
+/* ══ LES PAGES MÉTIER (passe 10, DIRECTION_IMMERSIVE_NBHC.md §4, adaptée) ══
+   La direction voulait le film en plein écran, collé une hauteur d'écran, le
+   titre par-dessus. Les films d'exemple occupent toute leur image (le titre
+   incrusté en haut à gauche, « Exemple · <métier> », les panneaux en bas) :
+   un titre posé dessus les cache, et H12 veut qu'on les lise. Donc : le titre,
+   puis le film d'un bord à l'autre de l'écran à partir de 900 px, sans collage
+   (un écran collé où rien ne change fige la page). Écart écrit au rapport. */
+.metier-haut { padding-top: 64px; }
+.mh-colle { display: flex; flex-direction: column; gap: 8px; max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; }
+.mh-texte { order: -1; }
+.mh-retour { display: inline-block; margin-bottom: 32px; font-size: 14px; color: var(--or-texte); text-decoration: none; }
+.mh-legende { margin: 12px auto 0; padding: 0 40px; }
+@media (max-width: 899px) {
+  .mh-colle { padding: 40px 20px 0; }
+  .mh-legende { padding: 0 20px; }
+}
+@media (min-width: 900px) {
+  .mh-film { width: 100vw; margin-left: calc(50% - 50vw); }
+  .mh-film .film { border-radius: 0; }
+}
+
 /* H2 au téléphone (passe 10) : aucune image générée sous 900 px. Les <picture>
    des scènes y pointent vers une image vide d'un pixel (components/immersif/moteur.ts,
    RIEN), cachée ici avec la légende du décor qu'elle accompagnait. */

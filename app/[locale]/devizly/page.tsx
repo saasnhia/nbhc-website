@@ -6,6 +6,8 @@ import JsonLd from "@/components/JsonLd";
 import Film from "@/components/da/Film";
 import Devis3D from "@/components/da/Devis3D";
 import { LienSec } from "@/components/da/Blocs";
+import EcranVient, { type Ecran } from "@/components/immersif/EcranVient";
+import FeuilleMonte from "@/components/immersif/FeuilleMonte";
 import { breadcrumbSchema } from "@/lib/schema";
 import { metaPage } from "@/lib/meta";
 
@@ -28,6 +30,14 @@ export default async function PageDevizly({ params }: { params: Promise<{ locale
     { titre: t("p2Titre"), texte: t("p2Texte"), img: "/da/devizly-lignes.webp", alt: t("p2Alt"), w: 1140, h: 620 },
     { titre: t("p3Titre"), texte: t("p3Texte"), img: "/da/devizly-signe.webp", alt: t("p3Alt"), w: 1100, h: 640 },
     { titre: t("p4Titre"), texte: t("p4Texte"), img: "/da/devizly-payee.webp", alt: t("p4Alt"), w: 1100, h: 300 },
+  ];
+  /* La séquence des vrais écrans (direction immersive §4) : celle de l'accueil, en plus long. */
+  const ecrans: Ecran[] = [
+    { src: "/da/devizly-description.webp", w: 900, h: 300, alt: t("p1Alt"), phrase: t("p1Titre") },
+    { src: "/da/devizly-lignes.webp", w: 1140, h: 620, alt: t("p2Alt"), phrase: t("p2Titre") },
+    { src: "/da/devizly-total.webp", w: 960, h: 340, alt: fr ? "Le total d'un devis produit par Devizly : 7 080,00 € TTC" : "The total of a quote produced by Devizly: €7,080.00 incl. VAT", phrase: t("p2Titre") },
+    { src: "/da/devizly-signe.webp", w: 1100, h: 640, alt: t("p3Alt"), phrase: t("p3Titre") },
+    { src: "/da/devizly-payee.webp", w: 1100, h: 300, alt: t("p4Alt"), phrase: t("p4Titre") },
   ];
   const fonctions = ["f1", "f2", "f3", "f4", "f5", "f6"] as const;
 
@@ -56,16 +66,12 @@ export default async function PageDevizly({ params }: { params: Promise<{ locale
               <a href="https://devizly.fr/demo" target="_blank" rel="noopener noreferrer" className="bouton">{t("cta")}</a>
               <LienSec href="https://devizly.fr" externe>{t("cta2")}</LienSec>
             </div>
-            <figure className="hero-apercu" style={{ margin: 0 }}>
-              <img src="/da/devizly-total.webp" width={960} height={340} alt={fr ? "Le total d'un devis produit par Devizly : 7 080,00 € TTC" : "The total of a quote produced by Devizly: €7,080.00 incl. VAT"} loading="lazy" decoding="async" />
-              <figcaption className="t-legende" style={{ marginTop: 6 }}>{tc("demo")} {fr ? "Un devis Devizly, client inventé." : "A Devizly quote, made-up client."}</figcaption>
-            </figure>
             </div>
-            <figure style={{ margin: "40px 0 0" }}>
-              <Film nom="F1" description={t("film1")} pause={tc("pause")} lire={tc("lire")} eager />
-              <figcaption className="t-legende" style={{ marginTop: 10 }}>{t("film1Legende")}</figcaption>
-            </figure>
           </div>
+        </section>
+
+        <section className="section devizly-ecrans" aria-label={t("parcoursTitre")} style={{ paddingTop: 0 }}>
+          <EcranVient ecrans={ecrans} hauteur={350} legende={`${tc("demo")} ${fr ? "Les écrans réels de Devizly ; prestations, agence et client inventés." : "Devizly's real screens; made-up services, agency and client. The screens are in French."}`} />
         </section>
 
         <section className="section section-table" aria-labelledby="parcours">
@@ -88,6 +94,16 @@ export default async function PageDevizly({ params }: { params: Promise<{ locale
                 </ol>
               </Devis3D>
             </div>
+          </div>
+        </section>
+
+        <FeuilleMonte>
+        <section className="section" aria-label={t("film1")} style={{ paddingTop: 72 }}>
+          <div className="conteneur">
+            <figure style={{ margin: 0 }}>
+              <Film nom="F1" description={t("film1")} pause={tc("pause")} lire={tc("lire")} />
+              <figcaption className="t-legende" style={{ marginTop: 10 }}>{t("film1Legende")}</figcaption>
+            </figure>
           </div>
         </section>
 
@@ -137,6 +153,7 @@ export default async function PageDevizly({ params }: { params: Promise<{ locale
             </div>
           </div>
         </section>
+        </FeuilleMonte>
       </main>
       <Footer />
       <JsonLd data={[produit, breadcrumbSchema([{ name: fr ? "Accueil" : "Home", url: `https://www.nbhc.fr/${locale}` }, { name: "Devizly", url }])]} />

@@ -25,20 +25,21 @@ export default async function PageVlogyz({ params }: { params: Promise<{ locale:
     <>
       <Nav />
       <main style={{ paddingTop: 64 }}>
-        <section className="section" style={{ paddingTop: 40 }}>
-          <div className="conteneur grid items-center gap-10 min-[900px]:grid-cols-[1fr_1fr] min-[900px]:gap-14">
-            <div className="hero-texte">
-              <p className="etat">{t("etat")}</p>
-              <h1 className="t-display" style={{ marginTop: 14 }}>{t("titre")}</h1>
-              <p className="t-chapeau" style={{ marginTop: 20 }}>{t("chapeau")}</p>
-              <div style={{ marginTop: 28 }}>
+        {/* Direction immersive §4 : F4 en grand dès le haut, avec le titre ; aucune mention d'IA à côté du film. */}
+        <section className="section vlogyz-haut" style={{ paddingTop: 40 }}>
+          <div className="conteneur">
+            <p className="etat">{t("etat")}</p>
+            <h1 className="t-display" style={{ marginTop: 14, maxWidth: "18em" }}>{t("titre")}</h1>
+            <figure className="vlogyz-film" style={{ margin: "32px 0 0" }}>
+              <Film nom="F4" vertical={false} description={t("film")} pause={tc("pause")} lire={tc("lire")} son={{ activer: tc("sonActiver"), couper: tc("sonCouper"), legende: t("filmLegende") }} eager />
+            </figure>
+            <div className="grid gap-6 min-[900px]:grid-cols-[1.3fr_1fr] min-[900px]:gap-14" style={{ marginTop: 40 }}>
+              <p className="t-chapeau">{t("chapeau")}</p>
+              <div>
                 <a href="https://vlogyz.com/waitlist" target="_blank" rel="noopener noreferrer" className="bouton">{t("cta")}</a>
                 <p className="t-legende" style={{ marginTop: 10 }}>{t("statut")}</p>
               </div>
             </div>
-            <figure style={{ margin: 0 }}>
-              <Film nom="F4" vertical={false} description={t("film")} pause={tc("pause")} lire={tc("lire")} son={{ activer: tc("sonActiver"), couper: tc("sonCouper"), legende: t("filmLegende") }} eager />
-            </figure>
           </div>
         </section>
 
