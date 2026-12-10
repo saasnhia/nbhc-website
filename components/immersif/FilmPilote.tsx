@@ -7,9 +7,11 @@ import { apresChargement, economie } from "./moteur";
    Le temps du film suit la scène qui le porte : elle appelle `aller(t)` à
    chaque image, avec un temps déjà amorti et passé par ses paliers. Aucun
    play(), aucun lecteur, aucun bouton (R1 lève H13 pour ce film).
-   - Deux sources : 1920 × 1080, ou 1280 × 720 quand l'image rendue fait
-     moins de 1600 px de large (largeur × densité de pixels) ou que le
-     navigateur demande d'économiser les données (§7).
+   - Deux sources (passe 11, encodages v12) : 1920 × 1080 dès que l'image
+     rendue dépasse 1280 px de large (largeur × densité de pixels) ; 1280 × 720
+     sinon, et quand le navigateur demande d'économiser les données (§7). À
+     1440 × 900 en densité 1, c'est donc la 1920 : la 1280, agrandie pour
+     couvrir la fenêtre puis par l'entrée dans l'écran, était floue.
    - La source n'est posée qu'après le chargement de la page (jamais avant le
      LCP), et seulement en mode immersif (`actif`).
    - En attendant la vidéo, une affiche par palier (`affiches`) : celle dont
@@ -86,7 +88,7 @@ const FilmPilote = forwardRef<FilmPiloteHandle, Props>(function FilmPilote({ bas
     const charger = () => {
       if (charge || !pret || !proche) return;
       charge = true;
-      const large = window.innerWidth * (window.devicePixelRatio || 1) >= 1600 && !economie();
+      const large = window.innerWidth * (window.devicePixelRatio || 1) > 1280 && !economie();
       v.preload = "auto";
       v.src = `${base}-${large ? "1920" : "1280"}.mp4`;
       v.load();
