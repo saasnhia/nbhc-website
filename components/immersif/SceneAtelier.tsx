@@ -134,7 +134,7 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
       fil.style.setProperty("--fil", segment(p, 0.16, 0.82).toFixed(4));
       fil.setAttribute("data-etape", String(p < 0.33 ? 0 : p < 0.58 ? 1 : p < 0.78 ? 2 : 3));
       const z = doux(segment(p, 0.90, 1));
-      const en = entreeEcran(l, h, COINS_FIN, z);
+      const en = entreeEcran(l, h, COINS_FIN, z, 64); // 64 : la barre de navigation
       plateau.style.transformOrigin = en.origine;
       plateau.style.transform = z > 0 ? en.transform : "";
       if (net) net.style.opacity = doux(segment(p, 0.90, 0.94)).toFixed(3); // au début de l'agrandissement, le mouvement cache le passage
