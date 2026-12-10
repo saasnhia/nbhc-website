@@ -271,41 +271,6 @@ button:focus-visible,
   .recit-visuel { display: none; }
 }
 
-/* ── LE HÉROS DE L'ACCUEIL (H11, H14) ─────────────────────────────────────
-   Sur ordinateur, mouvement permis, écran assez haut : l'enveloppe fait deux
-   hauteurs d'écran, moins la barre ; la grille du héros reste collée sous la
-   barre le temps d'une hauteur d'écran, et le film F6d avance avec le
-   défilement (components/da/HerosFilm.tsx, même média : à changer ensemble).
-   Ailleurs : le héros d'avant, sans collage. */
-.heros { padding-top: 40px; }
-@media (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
-  .heros {
-    height: calc(200vh - 64px);
-    padding: 0;
-  }
-  .heros-colle {
-    position: sticky;
-    top: 64px;
-    height: calc(100vh - 64px);
-    display: flex;
-    align-items: center;
-  }
-}
-/* H3 (moins d'une moitié d'écran vide pendant le collage, mesuré à 1440) :
-   à partir de 1200 px, le film prend plus de place que dans le héros d'avant. */
-@media (min-width: 1200px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
-  /* Le texte reste aligné sur la barre (conteneur de 1200 px), dans une
-     colonne de 29rem ; le film prend le reste, jusqu'au bord de l'écran.
-     29rem et 48px : le meilleur réglage mesuré (site9-travail\outils\zones-heros.cjs). */
-  .heros-colle > .conteneur {
-    max-width: none;
-    padding-left: calc((100vw - 1200px) / 2 + 32px);
-    padding-right: 0;
-    grid-template-columns: 29rem minmax(0, 1fr);
-    column-gap: 48px;
-  }
-}
-
 /* ── FILM ─────────────────────────────────────────────────────────────────
    Le cadre réserve sa place avant tout chargement : aucun décalage (CLS 0). */
 .film { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: var(--table); }
@@ -453,20 +418,283 @@ button:focus-visible,
   font: inherit; font-size: 0.9375rem; font-weight: 500; white-space: nowrap; cursor: pointer;
 }
 .metiers-onglet[aria-selected="true"] { background: var(--encre); border-color: var(--encre); color: #fff; }
+/* Passe 10 (DIRECTION_IMMERSIVE_NBHC.md §3, scène 5) : à toutes les tailles,
+   les onglets en rail horizontal défilable, puis le film en grand, à la
+   largeur du contenu. */
 @media (min-width: 900px) {
-  .metiers-exemples { grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: 48px; align-items: start; }
-  .metiers-onglets { flex-direction: column; gap: 0; overflow: visible; margin: 0; padding: 0; }
-  .metiers-onglet {
-    display: flex; align-items: center; gap: 10px; width: 100%; min-height: 56px; padding: 0;
-    border: 0; border-top: 1px solid var(--ligne-forte); border-radius: 0; background: transparent;
-    color: var(--doux); font-size: 1.0625rem; text-align: left;
-  }
-  .metiers-onglet::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: transparent; flex: none; }
-  .metiers-onglet[aria-selected="true"] { background: transparent; color: var(--encre); font-weight: 600; }
-  .metiers-onglet[aria-selected="true"]::before { background: var(--or); }
+  .metiers-onglets { margin: 0; padding: 2px 0 4px; flex-wrap: wrap; overflow: visible; }
 }
 
 /* Démonstration d'une page métier : la transcription du film, sous la légende. */
 .metier-demo-etapes { margin-top: 8px; }
 .metier-demo-etapes p { margin: 0; }
 .metier-demo-etapes ol { margin: 4px 0; padding-left: 1.4em; list-style: decimal; }
+
+/* ══ LES SCÈNES IMMERSIVES (passe 10, R1 ; DIRECTION_IMMERSIVE_NBHC.md) ══════
+   Trois modes, les mêmes que components/immersif/moteur.ts (à changer ensemble) :
+   - immersif : (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) ;
+   - fixe : ordinateur en mouvement réduit, ou écran plus bas que 600 px ;
+   - téléphone : moins de 900 px.
+   Sans JavaScript, le CSS du mode immersif laisse tout lisible : les scripts
+   ne font que cacher, puis montrer, ce qui est déjà posé. */
+:root {
+  /* La marge de gauche des scènes plein écran : alignée sur le contenu de la
+     barre (conteneur de 1200 px), jamais moins de 4 % de la largeur. */
+  --L: max(4vw, calc((100vw - 1200px) / 2 + 32px));
+  --voile-gauche: linear-gradient(90deg, rgba(251, 251, 250, 0.92) 0%, rgba(251, 251, 250, 0.78) 32%, rgba(251, 251, 250, 0) 55%);
+}
+.main-immersif { padding-top: 64px; }
+
+/* ── Brique 3 : la feuille qui monte ── */
+.feuille { position: relative; z-index: 2; background: var(--papier); }
+
+/* ── Brique 4 : le titre par lignes ── */
+.tl-ligne { display: block; overflow: clip; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.tl-int { display: inline-block; }
+[data-tl] .tl-int { transition: transform 600ms var(--ease-out); }
+[data-tl="attente"] .tl-int { transform: translateY(105%); }
+@media (max-width: 899px) {
+  .tl-ligne { overflow: visible; }
+  [data-tl] .tl-int { transform: none; transition: none; }
+  [data-tl] { transition: opacity 500ms var(--ease-out), transform 500ms var(--ease-out); }
+  [data-tl="attente"] { opacity: 0; transform: translateY(12px); }
+}
+
+/* ── Brique 7 : « Passer l'animation » ── */
+.passer { display: none; }
+
+/* ── Scène 1 : « L'atelier » — téléphone et version fixe ── */
+.atelier { position: relative; }
+.at-plateau { position: relative; }
+.at-respire { position: relative; }
+.at-affiche { display: block; width: 100%; height: auto; }
+.at-voile-gauche, .at-voile-haut, .at-papier, .fil, .at-invite { display: none; }
+.at-un { padding: 20px 16px 0; }
+.at-titre { margin-top: 14px; }
+.at-chapeau { margin-top: 18px; }
+.at-boutons { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-top: 26px; }
+.at-note { margin-top: 10px; }
+.at-legende { padding: 0 16px; margin-top: 14px; }
+.at-cartes { list-style: none; margin: 48px auto 0; padding: 0 16px; display: grid; gap: 48px; max-width: 1200px; }
+.at-carte { display: grid; gap: 16px; }
+.at-carte-n { font-size: 0.8125rem; font-weight: 600; color: var(--or-texte); }
+.at-carte-titre { margin-top: 6px; font-family: var(--font-titre), Georgia, serif; font-weight: 560; font-size: 1.625rem; line-height: 1.15; letter-spacing: -0.012em; }
+.at-ligne { display: block; }
+.at-carte-corps { margin-top: 10px; color: var(--doux); font-size: 1.0625rem; max-width: 34em; }
+.at-carte-image img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--ligne); background: var(--feuille); }
+@media (max-width: 899px) {
+  .at-affiche { height: min(36svh, 330px); object-fit: cover; object-position: 50% 62%; }
+  .at-titre { font-size: clamp(2.125rem, 9vw, 2.75rem); }
+  .at-carte[data-attente] { opacity: 0; transform: translateY(12px); }
+  .at-carte { transition: opacity 500ms var(--ease-out), transform 500ms var(--ease-out); }
+}
+@media (min-width: 900px) {
+  .at-ouverture { position: relative; height: calc(100vh - 64px); min-height: 560px; overflow: hidden; }
+  .at-plateau, .at-respire { position: absolute; inset: 0; }
+  .at-affiche { position: absolute; inset: 0; height: 100%; object-fit: cover; }
+  .at-voile-gauche { display: block; position: absolute; inset: 0; background: var(--voile-gauche); pointer-events: none; }
+  .at-un { position: absolute; left: var(--L); top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; width: min(34rem, calc(48vw - var(--L))); padding: 0; }
+  .at-titre { font-size: clamp(2.75rem, 4.6vw, 6rem); line-height: 1.02; }
+  .at-legende { padding: 0 var(--L); }
+  .at-cartes { padding: 0 32px; gap: 72px; margin-top: 72px; }
+  .at-carte { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr); gap: 48px; align-items: center; }
+}
+
+/* ── Scène 1, mode immersif : le film plein écran, collé ── */
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
+  .main-immersif { padding-top: 0; }
+  .passer { display: inline-flex; }
+  .passer-haut {
+    position: absolute; top: 76px; left: var(--L); z-index: 60;
+    padding: 10px 16px; border-radius: 8px; background: var(--encre); color: #fff;
+    font-size: 0.875rem; font-weight: 500; text-decoration: none;
+    transform: translateY(-300%);
+  }
+  .passer-haut:focus-visible { transform: none; }
+  .passer-bas {
+    position: absolute; right: var(--L); bottom: 18px; z-index: 6;
+    min-height: 44px; align-items: center;
+    font-size: 0.8125rem; color: var(--encre); text-decoration: underline; text-underline-offset: 3px;
+    text-decoration-color: var(--or);
+    padding: 0 14px; border-radius: 999px; background: rgba(251, 251, 250, 0.88);
+  }
+  .atelier { height: 450vh; }
+  .at-colle { position: sticky; top: 0; height: 100vh; overflow: hidden; }
+  .at-ouverture { position: absolute; inset: 0; height: auto; min-height: 0; overflow: visible; }
+  .at-plateau { z-index: 0; will-change: transform; }
+  .at-respire { animation: at-respire 14s ease-in-out infinite alternate; animation-play-state: paused; }
+  [data-respire] .at-respire { animation-play-state: running; }
+  .fp-affiche, .fp-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .fp-video { transition: opacity 150ms ease-out; }
+  .at-voile-gauche { z-index: 1; }
+  .at-voile-haut { display: block; position: absolute; left: 0; right: 0; top: 0; z-index: 1; height: calc(var(--b87-haut, 180px) + 24px); background: linear-gradient(rgba(251, 251, 250, 0.94), rgba(251, 251, 250, 0.86) 70%, rgba(251, 251, 250, 0)); opacity: 0; pointer-events: none; }
+  .at-un { z-index: 2; padding-top: 64px; }
+  .at-invite { display: block; width: 1px; height: 56px; margin-top: 28px; background: linear-gradient(var(--or), var(--or)) no-repeat 0 0 / 1px 0%; animation: at-invite 2.4s var(--ease-out) infinite; }
+  .at-legende { position: absolute; left: var(--L); bottom: 22px; z-index: 2; max-width: 52ch; padding: 0; margin: 0; color: var(--encre); }
+  .at-cartes { position: absolute; inset: 0; z-index: 2; margin: 0; padding: 0; display: block; max-width: none; pointer-events: none; }
+  .at-carte { position: absolute; opacity: 0; visibility: hidden; display: block; }
+  .at-carte-image { display: none; }
+  .at-carte-1, .at-carte-2 { left: var(--L); top: 0; bottom: 0; display: flex; align-items: center; width: min(26rem, calc(38vw - var(--L))); padding-top: 64px; }
+  .at-carte-titre { font-size: clamp(1.75rem, 2.6vw, 2.5rem); }
+  .at-carte-corps { color: var(--encre); }
+  .at-carte-3, .at-carte-4 { inset: 0; }
+  .at-carte-3 .at-carte-n, .at-carte-4 .at-carte-n { display: none; }
+  .at-carte-3 .at-carte-titre, .at-carte-4 .at-carte-titre {
+    position: absolute; left: 0; right: 0; top: 64px; margin: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+    font-size: clamp(1.75rem, 2.9vw, 2.75rem); line-height: 1.08;
+  }
+  .at-carte-3 .at-carte-titre { height: calc(var(--b87-haut, 180px) - 64px); }
+  .at-carte-4 .at-carte-titre { height: calc(var(--b10-haut, 180px) - 64px); font-size: clamp(1.5rem, 2.5vw, 2.5rem); line-height: 1.04; }
+  .at-carte-3 .at-carte-corps {
+    position: absolute; left: 0; right: 0; bottom: 0; margin: 0; max-width: none;
+    height: var(--b87-bas, 120px); display: flex; align-items: center; justify-content: center;
+    padding: 0 12vw; text-align: center; font-size: 0.9375rem;
+    background: linear-gradient(rgba(251, 251, 250, 0.82), rgba(251, 251, 250, 0.94));
+  }
+  .at-papier { display: block; position: absolute; inset: 0; z-index: 5; background: var(--papier); opacity: 0; pointer-events: none; }
+
+  /* Brique 5 : le fil d'or, en haut à gauche */
+  .fil { display: block; position: absolute; left: var(--L); top: 92px; z-index: 3; width: min(320px, 24vw); opacity: 0; }
+  .fil-rail { display: block; position: relative; height: 1px; background: rgba(196, 151, 58, 0.3); }
+  .fil-trace { position: absolute; inset: 0; background: var(--or); transform-origin: 0 50%; transform: scaleX(var(--fil, 0)); }
+  .fil-points { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; }
+  .fil-point { position: absolute; top: -3.5px; width: 8px; height: 8px; margin-left: -4px; border-radius: 2px; background: var(--papier); border: 1px solid var(--or); transition: background-color 150ms ease-out; }
+  .fil-nom { position: absolute; top: 16px; left: 50%; transform: translateX(-50%); white-space: nowrap; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.02em; color: var(--or-texte); opacity: 0; transition: opacity 200ms ease-out; }
+  .fil-point[data-i="0"] .fil-nom { left: 0; transform: none; }
+  .fil-point[data-i="3"] .fil-nom { left: auto; right: 0; transform: none; }
+  .fil[data-etape="0"] .fil-point[data-i="0"],
+  .fil[data-etape="1"] .fil-point:is([data-i="0"], [data-i="1"]),
+  .fil[data-etape="2"] .fil-point:not([data-i="3"]),
+  .fil[data-etape="3"] .fil-point { background: var(--or); }
+  .fil[data-etape="0"] .fil-point[data-i="0"] .fil-nom,
+  .fil[data-etape="1"] .fil-point[data-i="1"] .fil-nom,
+  .fil[data-etape="2"] .fil-point[data-i="2"] .fil-nom,
+  .fil[data-etape="3"] .fil-point[data-i="3"] .fil-nom { opacity: 1; }
+
+  /* Brique 3 : la feuille passe sur le film ; avec chevauche, une hauteur d'écran plus tôt */
+  .feuille { box-shadow: 0 -30px 50px -30px rgba(22, 23, 26, 0.3); }
+  .feuille-chevauche { margin-top: -100vh; }
+}
+@keyframes at-respire { from { transform: scale(1); } to { transform: scale(1.02); } }
+@keyframes at-invite {
+  0% { background-size: 1px 0%; background-position: 0 0; }
+  55% { background-size: 1px 100%; background-position: 0 0; }
+  100% { background-size: 1px 0%; background-position: 0 100%; }
+}
+
+/* ── Brique 2 : l'écran qui vient à vous ── */
+.ev-colle { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+.ev-liste { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 40px; }
+.ev-etape { display: grid; gap: 12px; }
+.ev-phrase { font-family: var(--font-titre), Georgia, serif; font-weight: 560; font-size: 1.5rem; line-height: 1.15; }
+.ev-item { position: relative; }
+.ev-phrase-repete { display: none; }
+.ev-ombre { display: none; }
+.ev-img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--ligne); background: var(--feuille); }
+.ev-legende { margin-top: 16px; }
+.ev-tete { margin-top: 32px; }
+.ev-nom { margin-top: 10px; font-family: var(--font-titre), Georgia, serif; font-weight: 560; font-size: clamp(1.75rem, 3.4vw, 2.5rem); line-height: 1.1; }
+.ev-nom-phrase { display: block; margin-top: 8px; font-family: var(--font-texte), system-ui, sans-serif; font-size: 1.125rem; font-weight: 500; color: var(--doux); }
+@media (min-width: 900px) {
+  .ev-colle { padding: 0 32px; }
+  .ev-etape { grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr); gap: 56px; align-items: center; }
+  .ev-phrase { font-size: clamp(1.75rem, 2.8vw, 2.5rem); }
+}
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
+  .ev { height: var(--ev-hauteur, 250vh); }
+  .ev-colle { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-top: 64px; }
+  .ev-tete { margin: 0 0 3vh; }
+  .ev-nom { font-size: clamp(1.5rem, 2.2vw, 2rem); }
+  .ev-liste { margin: 0; gap: 0; }
+  .ev-etape { grid-area: 1 / 1; }
+  .ev-phrase { opacity: 0; }
+  .ev-phrase-repete { display: block; }
+  .ev-scene { perspective: 1200px; display: flex; justify-content: center; }
+  .ev-item { opacity: 0; transform-origin: 50% 60%; will-change: transform, opacity; }
+  .ev-img { width: auto; max-width: 100%; max-height: 58vh; box-shadow: var(--ombre-papier); border: 0; }
+  .ev-ombre { display: block; position: absolute; left: 6%; right: 6%; bottom: -6%; height: 30%; z-index: -1; background: radial-gradient(closest-side, rgba(22, 23, 26, 0.32), rgba(22, 23, 26, 0)); opacity: var(--ombre, 0); transform: scaleX(calc(0.6 + 0.5 * var(--ombre, 0))); }
+}
+
+/* ── Scène 2 bis : l'emboîtement de F7 ── */
+.emb { position: relative; padding: 56px 0; }
+.emb-colle { max-width: 1200px; margin: 0 auto; padding: 0 16px; display: grid; gap: 20px; }
+.emb-affiche, .emb-fin-image img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.emb-voile { display: none; }
+.emb-titre { font-size: clamp(2.125rem, 6vw, 3.5rem); margin-top: 10px; }
+.emb-deux { display: grid; gap: 12px; margin-top: 24px; }
+.emb-texte { margin-top: 4px; }
+@media (min-width: 900px) {
+  .emb { padding: 112px 0; }
+  .emb-colle { padding: 0 32px; }
+}
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
+  .emb { z-index: 1; height: 360vh; margin-top: -60vh; padding: 0; }
+  .emb-colle { position: sticky; top: 0; height: 100vh; max-width: none; padding: 0; display: block; overflow: hidden; }
+  .emb-plateau { position: absolute; inset: 0; }
+  .emb-affiche { position: absolute; inset: 0; height: 100%; object-fit: cover; border-radius: 0; }
+  .emb-voile { display: block; position: absolute; inset: 0; background: var(--voile-gauche); opacity: 0; }
+  .emb-un, .emb-deux { position: absolute; left: var(--L); top: 0; bottom: 0; margin: 0; width: min(34rem, calc(48vw - var(--L))); display: flex; flex-direction: column; justify-content: center; opacity: 0; visibility: hidden; }
+  .emb-fin-image { display: none; }
+  .emb-titre { font-size: clamp(2.75rem, 4.4vw, 5rem); }
+}
+
+/* ── Scène 3 : la confiance ── */
+.confiance-phrases { list-style: none; padding: 0; margin: 32px 0 0; }
+.confiance-phrase { font-family: var(--font-titre), Georgia, serif; font-weight: 560; font-size: clamp(1.5rem, 3.4vw, 2.75rem); line-height: 1.12; letter-spacing: -0.012em; padding: 20px 0; border-top: 1px solid var(--ligne); }
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
+  .confiance-phrase { padding: 7vh 0; }
+}
+
+/* ── Scène 4 : la méthode, quatre documents en volume ── */
+.section-methode { padding: 56px 0; }
+.mv-bureau { list-style: none; margin: 28px auto 0; padding: 0 16px; max-width: 1200px; display: grid; gap: 16px; }
+.mv-feuille { background: var(--feuille); box-shadow: var(--ombre-papier); border-radius: 2px; padding: 22px 22px 24px; display: flex; flex-direction: column; }
+.mv-feuille-prix { box-shadow: inset 0 3px 0 var(--or), var(--ombre-papier); }
+.mv-n { font-size: 0.8125rem; font-weight: 600; color: var(--or-texte); }
+.mv-titre { margin-top: 8px; font-weight: 600; font-size: 1.0625rem; line-height: 1.3; }
+.mv-enmain { margin-top: 18px; font-size: 0.8125rem; color: var(--doux); }
+.mv-doc { margin-top: 2px; font-family: var(--font-titre), Georgia, serif; font-size: 1.1875rem; line-height: 1.25; }
+.mv-pied { margin-top: 12px; }
+@media (min-width: 900px) {
+  .section-methode { padding: 112px 0; }
+  .mv-bureau { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; padding: 0 32px; }
+}
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
+  .section-methode { padding: 0; }
+  .mv { height: 300vh; }
+  .mv-colle { position: sticky; top: 0; height: 100vh; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; padding: 104px 0 24px; overflow: hidden; }
+  .mv-bureau { position: relative; display: block; margin: 0; max-width: none; perspective: 1400px; perspective-origin: 50% 20%; }
+  .mv-feuille { position: absolute; left: 50%; top: 50%; width: min(19vw, 300px); aspect-ratio: 1 / 1.3; transform-origin: 50% 70%; translate: -50% -50%; opacity: 0; visibility: hidden; will-change: transform, opacity; box-shadow: 0 1px 0 var(--ligne), 0 30px 50px -28px rgba(22, 23, 26, 0.42); }
+  .mv-feuille-prix { box-shadow: inset 0 3px 0 var(--or), 0 1px 0 var(--ligne), 0 30px 50px -28px rgba(22, 23, 26, 0.42); }
+  .mv-doc { margin-top: auto; padding-top: 6px; }
+  .mv-enmain { margin-top: auto; }
+}
+
+/* ── Scène 6 : l'appel, sur le bureau du début ── */
+.appel-atelier { position: relative; background: var(--papier); }
+.aa-fond img { display: block; width: 100%; height: min(40svh, 360px); object-fit: cover; object-position: 50% 62%; }
+.aa-voile { display: none; }
+.aa-texte { padding: 32px 16px 24px; }
+.aa-legende { padding: 0 16px 32px; }
+@media (min-width: 900px) {
+  .appel-atelier { min-height: 100vh; display: flex; align-items: center; overflow: hidden; }
+  .aa-fond { position: absolute; inset: 0; }
+  .aa-fond img { height: 100%; object-position: 50% 50%; }
+  .aa-voile { display: block; position: absolute; inset: 0; background: var(--voile-gauche); }
+  .aa-texte { position: relative; margin-left: var(--L); width: min(34rem, calc(48vw - var(--L))); padding: 120px 0; }
+  .aa-legende { position: absolute; left: var(--L); bottom: 16px; padding: 0; color: var(--encre); }
+}
+
+/* H2 au téléphone (passe 10) : aucune image générée sous 900 px. Les <picture>
+   des scènes y pointent vers une image vide d'un pixel (components/immersif/moteur.ts,
+   RIEN), cachée ici avec la légende du décor qu'elle accompagnait. */
+@media (max-width: 899px) {
+  .at-plateau, .at-legende, .emb-plateau, .emb-fin-image, .aa-fond, .aa-legende { display: none; }
+}
+/* Écran bas (moins de 820 px de haut) : la bande au-dessus de l'écran du film
+   ne tient pas deux lignes ; « L'outil prépare. Vous validez. » sur une seule. */
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) and (max-height: 819px) {
+  /* le titre est une colonne flexible : ses lignes passent côte à côte */
+  .at-carte-4 .at-carte-titre { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 0.3em; font-size: clamp(1.375rem, 2.3vw, 2rem); }
+}

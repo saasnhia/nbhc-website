@@ -25,7 +25,7 @@ import { useEffect, useRef, useState } from "react";
      `exemple-*` (H12 : les cartes de l'exemple sont le sujet du film, le même
      texte est dans la description lue par les lecteurs d'écran et, sur les
      pages métier, en liste HTML), F1 et F5 (des écrans redessinés de Devizly
-     et de la maquette de l'outil de l'agence). F6 (H11) est abstrait, sans texte.
+     et de la maquette de l'outil de l'agence). F6 (H11) n'est plus servi depuis la passe 10.
    - `son` (F4 seulement, la vidéo d'introduction du guide, H10) : la lecture
      automatique reste muette, parce que les navigateurs bloquent le son sans
      geste. Le son passe par un bouton texte dans la légende HTML, sous le
@@ -35,7 +35,7 @@ import { useEffect, useRef, useState } from "react";
      composant rend aussi la légende (`legende`), pour y placer ce bouton.
    - `vertical` : 9:16 sous 900 px (cadrage pensé pour le téléphone), 16:9 au-delà. */
 type Props = {
-  nom: "F1" | "F2" | "F4" | "F5" | "F6" | `exemple-${string}`;
+  nom: "F1" | "F2" | "F4" | "F5" | `exemple-${string}`;
   description: string;
   pause: string;
   lire: string;

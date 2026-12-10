@@ -790,9 +790,6 @@
       "cta2": "Essayer Devizly sans compte",
       "heroLegende": "Démonstration. Devizly, de la description au devis : l'écran et le devis reprennent ceux de Devizly ; l'agence et son client sont inventés.",
       "heroFilm": "Film de démonstration : une prestation est décrite dans Devizly, on clique sur « Générer le devis », puis le devis se construit ligne par ligne jusqu'au total.",
-      "heroF6Film": "Animation abstraite : une pièce dorée descend et s'emboîte exactement dans le creux d'un bloc blanc, puis remonte.",
-      "heroF6Legende": "Illustration : elle ne montre ni un logiciel ni un client réels.",
-      "heroF6dFilm": "Animation abstraite : une pièce dorée suit un fil d'or à travers une maquette blanche, puis s'emboîte exactement dans le creux d'un bloc blanc.",
       "offresTitre": "Nos produits, et le vôtre",
       "devizlyEtat": "Ouvert, sur devizly.fr",
       "devizlyPhrase": "La facturation intelligente pour agences, freelances et entreprises.",
@@ -835,7 +832,17 @@
       "appelTexte": "30 minutes en visio. Si un outil peut le prendre en charge, on vous le dit. Sinon, on vous le dit aussi.",
       "d3Alt": "Un devis signé produit par Devizly, vu en volume, qui se tourne vers vous puis s'approche de l'encadré de signature.",
       "metiersOnglets": "Métiers",
-      "metiersVoir": "Voir la page {metier}"
+      "metiersVoir": "Voir la page {metier}",
+      "heroAtelierFilm": "Film : dans un bureau, le matin, la caméra s'approche d'un ordinateur portable. À l'écran, la maquette d'un outil de devis lit la demande d'une cliente inventée, remplit la fiche, chiffre la proposition avec la grille de prix, puis l'envoie une fois relue.",
+      "heroAtelierLegende": "Mise en scène : le bureau est un décor ; l'écran montre la maquette de l'outil visé, sur une demande inventée.",
+      "heroF7Film": "Animation abstraite : une pièce dorée descend dans le creux d'un bloc blanc et s'y emboîte exactement.",
+      "filEtapes": [
+        "La demande",
+        "La fiche",
+        "Le devis",
+        "L'envoi"
+      ],
+      "passer": "Passer l'animation"
     },
     "devizly": {
       "metaTitre": "Devizly : la facturation intelligente pour agences, freelances et entreprises",

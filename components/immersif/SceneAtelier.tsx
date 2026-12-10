@@ -1,0 +1,228 @@
+"use client";
+
+import { useEffect, useRef, useSyncExternalStore } from "react";
+import FilmPilote, { type FilmPiloteHandle } from "./FilmPilote";
+import FilOr from "./FilOr";
+import PasserAnimation from "./PasserAnimation";
+import { entreeEcran, boiteEcran, type Coins } from "./entreeEcran";
+import { abonnerMode, modeCourant, progression, segment, fenetre, doux, tempsDe, amortir, type Mode, type Palier, RIEN } from "./moteur";
+
+/* LA SCÈNE 1 DE L'ACCUEIL : « L'ATELIER » (DIRECTION_IMMERSIVE_NBHC.md §3, scène 1).
+   Le film atelier-1920.mp4 (immersif-v11) en plein écran, collé dans une
+   enveloppe d'environ 450 vh ; la progression va de 0 en haut de page à 1 à
+   la fin de l'entrée dans l'écran. Le tableau des parts de défilement est
+   celui de la direction ; les paliers du film tombent sur les images clés.
+   Les boîtes de l'écran viennent de immersif-v11\ecrans.json : aucune carte
+   ne les recouvre.
+   - Téléphone : les captures de la maquette (projet7-*), une carte par étape ;
+     aucune vidéo ni image générée (H2 : ordinateur seulement ; la direction §5
+     prévoyait des affiches portrait, retirées à la passe 10).
+   - Mouvement réduit (§6) : la version fixe complète, avec l'image de chaque
+     palier (atelier-1920-debut, -milieu, -devis, -fin). */
+
+const PALIERS: Palier[] = [[0.10, 0], [0.16, 0.6], [0.26, 0.6], [0.40, 5.0], [0.52, 5.0], [0.64, 8.7], [0.74, 8.7], [0.82, 10.0]];
+
+// immersif-v11\ecrans.json : les boîtes de l'écran à 8,7 s et 10,0 s, et ses coins sur la dernière image.
+const BOITE_87 = { gauche: 20.8, haut: 20.6, droite: 80.6, bas: 84.4 };
+const BOITE_10 = { gauche: 19.1, haut: 20.0, droite: 80.7, bas: 85.4 };
+const COINS_FIN: Coins = [[19.09, 20.03], [80.67, 20.03], [80.67, 85.39], [19.19, 85.38]];
+
+export type TextesAtelier = {
+  surtitre: string;
+  titre: string;
+  chapeau: string;
+  cta: { href: string; texte: string };
+  cta2?: { href: string; texte: string };
+  note: string;
+  cartes: { titre: string; texte: string; alt: string }[]; // la demande, la fiche, les prix
+  fin: string[];       // « Il prépare. » « Vous validez. »
+  finAlt: string;
+  etapes: string[];    // le fil d'or
+  legende: string;
+  description: string; // le film, pour les lecteurs d'écran
+  passer: string;
+  ouvertureAlt: string;
+};
+
+const serveur = (): Mode | null => null;
+
+/* Les images des cartes, hors du mode immersif : au téléphone, les captures de
+   la maquette ; sur ordinateur en mouvement réduit, l'image du palier. */
+const IMAGES = [
+  { tel: "/da/projet7-message.webp", tw: 780, th: 510, ord: "/da/atelier-1920-debut.webp" },
+  { tel: "/da/projet7-fiche.webp", tw: 780, th: 612, ord: "/da/atelier-1920-milieu.webp" },
+  { tel: "/da/projet7-devis.webp", tw: 780, th: 664, ord: "/da/atelier-1920-devis.webp" },
+  { tel: "/da/projet7-envoi.webp", tw: 780, th: 664, ord: "/da/atelier-1920-fin.webp" },
+];
+
+function ImageCarte({ i, alt }: { i: number; alt: string }) {
+  const m = IMAGES[i];
+  return (
+    <picture className="at-carte-image">
+      <source media="(max-width: 899px)" srcSet={m.tel} width={m.tw} height={m.th} />
+      {/* La première carte est dans le premier écran du téléphone : c'est son LCP. */}
+      <img src={m.ord} width={1920} height={1080} alt={alt} loading={i === 0 ? "eager" : "lazy"} decoding="async" />
+    </picture>
+  );
+}
+
+export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t: TextesAtelier; vers: string; titreId?: string }) {
+  const env = useRef<HTMLElement>(null);
+  const film = useRef<FilmPiloteHandle>(null);
+  const mode = useSyncExternalStore<Mode | null>(abonnerMode, modeCourant, serveur);
+  const actif = mode === "immersif";
+
+  useEffect(() => {
+    const e = env.current;
+    if (!e || !actif) return;
+    const scene = e.querySelector<HTMLElement>(".at-colle")!;
+    const plateau = e.querySelector<HTMLElement>(".at-plateau")!;
+    const un = e.querySelector<HTMLElement>(".at-un")!;
+    const cartes = [...e.querySelectorAll<HTMLElement>(".at-carte")];
+    const legende = e.querySelector<HTMLElement>(".at-legende")!;
+    const voileG = e.querySelector<HTMLElement>(".at-voile-gauche")!;
+    const voileH = e.querySelector<HTMLElement>(".at-voile-haut")!;
+    const papier = e.querySelector<HTMLElement>(".at-papier")!;
+    const fil = e.querySelector<HTMLElement>(".fil")!;
+    const bas = e.querySelector<HTMLElement>(".passer-bas");
+
+    let l = 0, h = 0;
+    const mesurer = () => {
+      l = scene.clientWidth; h = scene.clientHeight;
+      const b87 = boiteEcran(l, h, BOITE_87), b10 = boiteEcran(l, h, BOITE_10);
+      scene.style.setProperty("--b87-haut", `${b87.y1.toFixed(0)}px`);
+      scene.style.setProperty("--b87-bas", `${(h - b87.y2).toFixed(0)}px`);
+      scene.style.setProperty("--b10-haut", `${b10.y1.toFixed(0)}px`);
+    };
+
+    const opacite = (el: HTMLElement, o: number, dy = 0) => {
+      el.style.opacity = o.toFixed(3);
+      el.style.visibility = o < 0.01 ? "hidden" : "visible";
+      el.style.transform = dy ? `translate3d(0, ${dy.toFixed(1)}px, 0)` : "";
+    };
+
+    const poser = (p: number) => {
+      film.current?.aller(tempsDe(p, PALIERS));
+      const sortieUn = doux(segment(p, 0.10, 0.16));
+      opacite(un, 1 - sortieUn, -28 * sortieUn);
+      scene.toggleAttribute("data-respire", p < 0.10);
+      const o = [fenetre(p, 0.16, 0.26), fenetre(p, 0.40, 0.52), fenetre(p, 0.64, 0.74), fenetre(p, 0.82, 0.90)];
+      cartes.forEach((c, i) => opacite(c, o[i], 10 * (1 - o[i])));
+      opacite(legende, fenetre(p, 0, 0.26));
+      voileG.style.opacity = Math.max(1 - sortieUn, o[0], o[1]).toFixed(3);
+      voileH.style.opacity = Math.max(o[2], o[3]).toFixed(3);
+      const of = fenetre(p, 0.12, 0.88);
+      fil.style.opacity = of.toFixed(3);
+      fil.style.setProperty("--fil", segment(p, 0.16, 0.82).toFixed(4));
+      fil.setAttribute("data-etape", String(p < 0.33 ? 0 : p < 0.58 ? 1 : p < 0.78 ? 2 : 3));
+      const z = doux(segment(p, 0.90, 1));
+      const en = entreeEcran(l, h, COINS_FIN, z);
+      plateau.style.transformOrigin = en.origine;
+      plateau.style.transform = z > 0 ? en.transform : "";
+      papier.style.opacity = doux(segment(z, 0.7, 1)).toFixed(3);
+      if (bas) bas.style.opacity = (1 - z).toFixed(3);
+    };
+
+    let cible = progression(e), courant = cible, raf = 0, avant = 0;
+    const pas = (ts: number) => {
+      const dt = avant ? Math.min(0.1, (ts - avant) / 1000) : 1 / 60;
+      avant = ts;
+      courant = amortir(courant, cible, dt);
+      poser(courant);
+      if (courant !== cible) raf = requestAnimationFrame(pas);
+      else { raf = 0; avant = 0; }
+    };
+    const demander = () => { cible = progression(e); if (!raf) raf = requestAnimationFrame(pas); };
+    const redimensionner = () => { mesurer(); poser(courant); demander(); };
+    mesurer();
+    poser(courant);
+    window.addEventListener("scroll", demander, { passive: true });
+    window.addEventListener("resize", redimensionner);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", demander);
+      window.removeEventListener("resize", redimensionner);
+      [un, legende, voileG, voileH, papier, fil, plateau, ...cartes, bas].forEach((el) => el?.removeAttribute("style"));
+      scene.removeAttribute("data-respire");
+    };
+  }, [actif]);
+
+  /* Au téléphone, le seul mouvement : l'entrée de chaque carte, en opacité et
+     12 px de montée, une fois (§5). Les cartes déjà à l'écran ne sont pas cachées. */
+  useEffect(() => {
+    const e = env.current;
+    if (!e || mode !== "telephone" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const cartes = [...e.querySelectorAll<HTMLElement>(".at-carte")].filter((c) => c.getBoundingClientRect().top > window.innerHeight);
+    cartes.forEach((c) => c.setAttribute("data-attente", ""));
+    const io = new IntersectionObserver((es) => es.forEach((x) => { if (x.isIntersecting) { x.target.removeAttribute("data-attente"); io.unobserve(x.target); } }), { rootMargin: "0px 0px -10% 0px" });
+    cartes.forEach((c) => io.observe(c));
+    return () => { io.disconnect(); cartes.forEach((c) => c.removeAttribute("data-attente")); };
+  }, [mode]);
+
+  return (
+    <section ref={env} className="atelier" aria-labelledby={titreId}>
+      <PasserAnimation vers={vers} texte={t.passer} position="haut" />
+      <div className="at-colle" data-respire="">
+        <div className="at-ouverture">
+          <figure className="at-plateau" style={{ margin: 0 }}>
+            <div className="at-respire">
+              <picture>
+                <source media="(max-width: 899px)" srcSet={RIEN} width={1} height={1} />
+                <img className="at-affiche" src="/da/atelier-1920-debut.webp" width={1920} height={1080} alt={t.ouvertureAlt} loading="eager" fetchPriority="high" decoding="async" />
+              </picture>
+              {actif && (
+                <FilmPilote
+                  ref={film}
+                  base="/da/atelier"
+                  actif={actif}
+                  affiches={[
+                    { src: "/da/atelier-1920-milieu.webp", t: 5.0 },
+                    { src: "/da/atelier-1920-devis.webp", t: 8.7 },
+                    { src: "/da/atelier-1920-fin.webp", t: 10.0 },
+                  ]}
+                />
+              )}
+            </div>
+            <figcaption className="sr-only">{t.description}</figcaption>
+          </figure>
+          <span className="at-voile-gauche" aria-hidden="true" />
+          <span className="at-voile-haut" aria-hidden="true" />
+          <div className="at-un">
+            <p className="surtitre">{t.surtitre}</p>
+            <h1 id={titreId} className="t-display at-titre">{t.titre}</h1>
+            <p className="t-chapeau at-chapeau">{t.chapeau}</p>
+            <div className="at-boutons">
+              <a href={t.cta.href} target="_blank" rel="noopener noreferrer" className="bouton">{t.cta.texte}</a>
+              {t.cta2 && <a href={t.cta2.href} target="_blank" rel="noopener noreferrer" className="lien-sec">{t.cta2.texte}</a>}
+            </div>
+            <p className="t-legende at-note">{t.note}</p>
+            <span className="at-invite" aria-hidden="true" />
+          </div>
+        </div>
+        <p className="t-legende at-legende">{t.legende}</p>
+        <FilOr etapes={t.etapes} />
+        <ol className="at-cartes">
+          {t.cartes.map((c, i) => (
+            <li key={c.titre} className={`at-carte at-carte-${i + 1}`}>
+              <div className="at-carte-texte">
+                <p className="at-carte-n" aria-hidden="true">{i + 1} / 4</p>
+                <h2 className="at-carte-titre">{c.titre}</h2>
+                <p className="at-carte-corps">{c.texte}</p>
+              </div>
+              <ImageCarte i={i} alt={c.alt} />
+            </li>
+          ))}
+          <li className="at-carte at-carte-4">
+            <div className="at-carte-texte">
+              <p className="at-carte-n" aria-hidden="true">4 / 4</p>
+              <h2 className="at-carte-titre">{t.fin.map((l, i) => <span key={l} className="at-ligne">{l}{i < t.fin.length - 1 ? " " : ""}</span>)}</h2>
+            </div>
+            <ImageCarte i={3} alt={t.finAlt} />
+          </li>
+        </ol>
+        <span className="at-papier" aria-hidden="true" />
+        <PasserAnimation vers={vers} texte={t.passer} position="bas" />
+      </div>
+    </section>
+  );
+}

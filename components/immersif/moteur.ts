@@ -102,3 +102,6 @@ export function apresChargement(f: () => void, delai = 600) {
   else window.addEventListener("load", go, { once: true });
   return () => { fini = true; window.removeEventListener("load", go); window.clearTimeout(t); };
 }
+
+/* H2 : aucune image générée au téléphone ; une image vide d'un pixel, que le CSS cache, et rien n'est téléchargé. */
+export const RIEN = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";

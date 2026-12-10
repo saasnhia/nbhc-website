@@ -57,8 +57,9 @@ export default function Nav() {
       <header
         className="fixed inset-x-0 top-0 z-50"
         style={{
-          background: "rgba(251, 251, 250, 0.94)",
-          borderBottom: `1px solid ${defile ? "var(--ligne)" : "transparent"}`,
+          /* Sur un film plein écran : papier à 85 %, filet bas (passe 10). */
+          background: "rgba(251, 251, 250, 0.85)",
+          borderBottom: `1px solid ${defile ? "var(--ligne)" : "rgba(220, 220, 214, 0.6)"}`,
           transition: "border-color 150ms ease-out",
         }}
       >
