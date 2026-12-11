@@ -51,6 +51,7 @@ export type TextesAtelier = {
   passer: string;
   ouvertureAlt: string;
   invente?: string;    // « Exemple inventé. », sous chaque gros plan du téléphone
+  intro?: string;      // passe téléphone : ce que montrent les cartes, dit avant elles (la légende du décor y est cachée)
 };
 
 const serveur = (): Mode | null => null;
@@ -60,12 +61,15 @@ const serveur = (): Mode | null => null;
    Passe téléphone (11/12/2026) : les captures projet7-* (780 px de large pour
    l'écran entier de la maquette) donnaient un texte de 6 à 8 px à 390, illisible
    (DA.md §5 : 11 px au moins). Les gros plans projet-tel-* sont les cartes de F5
-   au téléphone (F5-916.mp4, 3,9 s, 7,9 s, 12,2 s et 14,9 s), recadrées sur la
-   carte blanche : le même écran redessiné, à 13 px environ à 390. La quatrième
-   ne garde que le total, la relecture et l'envoi : le devis est déjà dans la troisième. */
+   au téléphone (F5-916, 3,9 s, 7,9 s, 12,2 s et 14,9 s), rendues depuis la source
+   du film et recadrées sur la carte blanche : le même écran redessiné, à 13 px
+   environ à 390. La fiche est celle de la source corrigée (la valeur des étapes
+   passait sous la pastille « cité », les citations étaient coupées ; F5-916.mp4
+   est refait avec elle). La quatrième ne garde que le total, la relecture et
+   l'envoi : le devis est déjà dans la troisième. */
 const IMAGES = [
   { tel: "/da/projet-tel-message.webp", tw: 672, th: 736, ord: "/da/atelier-1920-debut.webp" },
-  { tel: "/da/projet-tel-fiche.webp", tw: 672, th: 819, ord: "/da/atelier-1920-milieu.webp" },
+  { tel: "/da/projet-tel-fiche.webp", tw: 672, th: 936, ord: "/da/atelier-1920-milieu.webp" },
   { tel: "/da/projet-tel-devis.webp", tw: 672, th: 760, ord: "/da/atelier-1920-devis.webp" },
   { tel: "/da/projet-tel-envoi.webp", tw: 672, th: 292, ord: "/da/atelier-1920-fin.webp" },
 ];
@@ -238,6 +242,7 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre", carte
         </div>
         <p className="t-legende at-legende">{t.legende}</p>
         <FilOr etapes={t.etapes} />
+        {t.intro && <p className="etat at-intro">{t.intro}</p>}
         <ol className="at-cartes">
           {t.cartes.map((c, i) => (
             <li key={c.titre} className={`at-carte at-carte-${i + 1}`}>

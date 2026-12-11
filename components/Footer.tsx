@@ -59,8 +59,10 @@ export default function Footer() {
   return (
     <footer style={{ borderTop: "1px solid var(--ligne)", background: "var(--papier)" }}>
       <div className="conteneur" style={{ paddingTop: 56, paddingBottom: 40 }}>
-        <div className="grid gap-10 min-[900px]:grid-cols-[1.3fr_1fr_1fr_1.2fr_1fr]">
-          <div>
+        {/* Passe téléphone (11/12/2026) : au téléphone, deux colonnes (le pied faisait près de deux écrans, onze métiers
+            en une colonne) ; à l'ordinateur, rien ne change. */}
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 min-[900px]:gap-x-10 min-[900px]:grid-cols-[1.3fr_1fr_1fr_1.2fr_1fr]">
+          <div className="col-span-2 min-[900px]:col-span-1">
             <Logo variant="footer" />
             <p className="t-legende" style={{ marginTop: 12, maxWidth: "24em" }}>{td("pied.tagline")}</p>
           </div>

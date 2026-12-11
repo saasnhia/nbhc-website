@@ -1,7 +1,7 @@
 {
   "faq": {
     "title": "Les questions qu’on nous pose",
-    "subtitle": "Pour les autres, le premier échange est fait pour ça.",
+    "subtitle": "Pour toute autre question, le premier échange est fait pour ça.",
     "q1": "NBHC est une agence ou un éditeur de logiciels ?",
     "a1": "Les deux. On développe nos propres produits : Devizly, déjà en production, et Vlogyz, pas encore ouvert. Et on construit des outils sur mesure pour des entreprises. Ce qu’on apprend sur nos produits sert aux outils sur mesure.",
     "q2": "Qu’est-ce qu’un outil sur mesure, concrètement ?",
@@ -818,8 +818,8 @@
       "e3Titre": "Les prix resteront les vôtres",
       "e3Texte": "Les montants viendront de votre grille. Quand une valeur manquera pour chiffrer, l'outil est prévu pour le dire au lieu de l'inventer.",
       "e3Alt": "Le devis calculé ligne par ligne avec la grille de l'agence, chaque montant marqué « grille »",
-      "recitLegende": "Maquette de l'outil tel qu'il est visé, sur une agence, une demande et des prix inventés.",
-      "recitLien": "Voir où en est le projet",
+      "recitLegende": "Maquette de l'outil tel qu'il est prévu, sur une agence, une demande et des prix inventés.",
+      "recitLien": "Voir notre projet en cours",
       "projetConfidentiel": "Le nom de l'agence reste confidentiel.",
       "projetLien": "Voir le projet",
       "confianceTitre": "Où nous en sommes, sans détour.",
@@ -927,7 +927,7 @@
       "fService": "Mise en service",
       "fServiceEtat": "Pas encore",
       "frise": "Où en est le projet",
-      "filmLegende": "Maquette de l'outil tel qu'il est visé, rejouée sur une agence, des circuits, des prix et des voyageurs inventés. L'agence réelle n'est pas nommée.",
+      "filmLegende": "Maquette de l'outil tel qu'il est prévu, sur une agence, des circuits, des prix et des voyageurs inventés. L'agence réelle n'est pas nommée.",
       "film": "Film de démonstration : le message d'une cliente inventée est lu, la fiche de demande se remplit avec ses phrases, un circuit de l'agence est retenu, le devis se calcule avec la grille de l'agence, puis le conseiller relit et envoie la proposition.",
       "montrerTitre": "Ce que l'outil doit faire, sur une demande inventée",
       "m1Titre": "Le message, lu",
@@ -945,7 +945,7 @@
       "m3Alt": "La proposition relue par le conseiller, envoyée en PDF"
     },
     "methode": {
-      "metaTitre": "La méthode NBHC : quatre étapes, un document à chacune",
+      "metaTitre": "La méthode NBHC, en quatre étapes",
       "metaDescription": "Du premier échange à la mise en service : à chaque étape, vous savez ce que vous avez en main. Le périmètre et le prix sont écrits avant de commencer.",
       "titre": "Quatre étapes. À chacune, vous savez ce que vous avez en main.",
       "chapeau": "On regarde votre quotidien, on écrit ce qui sera construit et à quel prix, on construit et on essaie sur vos vrais dossiers, puis vous décidez de la suite.",

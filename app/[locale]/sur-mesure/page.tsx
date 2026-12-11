@@ -33,7 +33,7 @@ export default async function PageSurMesure({ params }: { params: Promise<{ loca
   // ce sont les gros plans lisibles de F5 (voir components/immersif/SceneAtelier.tsx, IMAGES).
   const montrer = [
     { titre: t("m1Titre"), texte: t("m1Texte"), img: "/da/projet-tel-message.webp", alt: ta("e1Alt"), w: 672, h: 736 },
-    { titre: t("m2bTitre"), texte: t("m2bTexte"), img: "/da/projet-tel-fiche.webp", alt: ta("e2Alt"), w: 672, h: 819 },
+    { titre: t("m2bTitre"), texte: t("m2bTexte"), img: "/da/projet-tel-fiche.webp", alt: ta("e2Alt"), w: 672, h: 936 },
     { titre: t("m2Titre"), texte: t("m2Texte"), img: "/da/projet-tel-devis.webp", alt: t("m2Alt"), w: 672, h: 760 },
     { titre: t("m3Titre"), texte: t("m3Texte"), img: "/da/projet-tel-envoi.webp", alt: t("m3Alt"), w: 672, h: 292 },
   ];

@@ -81,6 +81,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             passer: t("passer"),
             ouvertureAlt: "",
             invente: tc("invente"),
+            // Passe téléphone : le juge client lisait « 1 / 4 » sans savoir que c'était l'exemple d'une agence de voyage.
+            intro: t("surMesureTexte"),
           }}
         />
 

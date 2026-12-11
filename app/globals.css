@@ -440,6 +440,15 @@ button:focus-visible,
 @media (min-width: 1280px) {
   .metiers-onglets { flex-wrap: wrap; overflow: visible; }
 }
+/* Passe téléphone (11/12/2026) : deux juges clients n'ont pas vu que le rail défile (le troisième onglet était coupé net
+   au bord). Le bord droit s'efface, et la fin du rail a la place de sortir du fondu. */
+@media (max-width: 1279px) {
+  .metiers-onglets {
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent);
+    padding-right: 48px;
+  }
+}
 
 /* Démonstration d'une page métier : la transcription du film, sous la légende. */
 .metier-demo-etapes { margin-top: 8px; }
@@ -520,6 +529,9 @@ button:focus-visible,
 .at-carte-corps { margin-top: 10px; color: var(--doux); font-size: 1.0625rem; max-width: 34em; }
 .at-carte-image img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--ligne); background: var(--feuille); }
 .at-carte-invente { margin-top: 8px; }
+/* Passe téléphone : la phrase qui dit, avant les cartes, de quel projet elles sont l'exemple. */
+.at-intro { display: flex; margin: 48px 16px 0; }
+.at-intro + .at-cartes { margin-top: 20px; }
 @media (max-width: 899px) {
   .at-affiche { height: min(36svh, 330px); object-fit: cover; object-position: 50% 62%; }
   .at-titre { font-size: clamp(2.125rem, 9vw, 2.75rem); }
@@ -538,7 +550,7 @@ button:focus-visible,
   .devizly-ecrans { display: none; }
 }
 @media (min-width: 900px) {
-  .at-carte-invente { display: none; }
+  .at-carte-invente, .at-intro { display: none; }
 }
 @media (min-width: 900px) {
   .at-ouverture { position: relative; height: calc(100vh - 64px); min-height: 560px; overflow: hidden; }
