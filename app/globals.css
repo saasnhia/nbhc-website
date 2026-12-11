@@ -444,9 +444,9 @@ button:focus-visible,
    au bord). Le bord droit s'efface, et la fin du rail a la place de sortir du fondu. */
 @media (max-width: 1279px) {
   .metiers-onglets {
-    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent);
-    mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent);
-    padding-right: 48px;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 72px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 72px), transparent);
+    padding-right: 80px;
   }
 }
 
