@@ -74,12 +74,13 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               { titre: t("e3Titre") + ".", texte: t("e3Texte"), alt: t("e3Alt") },
             ],
             fin,
-            finAlt: "",
+            finAlt: ts("m3Alt"), // passe téléphone : le gros plan de la relecture et de l'envoi dit quelque chose
             etapes: t.raw("filEtapes") as string[],
             legende: t("heroAtelierLegende"),
             description: t("heroAtelierFilm"),
             passer: t("passer"),
             ouvertureAlt: "",
+            invente: tc("invente"),
           }}
         />
 

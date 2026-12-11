@@ -827,7 +827,7 @@
       "c2": "Notre projet sur mesure en cours, pour une agence de voyage : démonstration présentée, cadrage en cours, construction à partir de février 2027.",
       "c3": "Vous parlez directement à celui qui construit.",
       "c4": "Si un outil ne vaut pas ce qu'il coûte chez vous, on vous le dit.",
-      "methodeTitre": "Quatre étapes. À chacune, un document.",
+      "methodeTitre": "Quatre étapes. À chacune, vous savez ce que vous avez en main.",
       "methodeLien": "Voir la méthode",
       "metiersTitre": "Ce qu'un outil pourrait faire dans votre métier",
       "metiersChapeau": "Choisissez votre métier : un exemple en trois étapes, et c'est vous qui validez.",
@@ -947,7 +947,7 @@
     "methode": {
       "metaTitre": "La méthode NBHC : quatre étapes, un document à chacune",
       "metaDescription": "Du premier échange à la mise en service : à chaque étape, vous savez ce que vous avez en main. Le périmètre et le prix sont écrits avant de commencer.",
-      "titre": "Quatre étapes. À chacune, vous savez ce que vous avez en main.",
+      "titre": "Quatre étapes. À chacune, vous savez ce que vous avez en main.",
       "chapeau": "On regarde votre quotidien, on écrit ce qui sera construit et à quel prix, on construit et on essaie sur vos vrais dossiers, puis vous décidez de la suite.",
       "etape": "Étape {n}",
       "enMain": "Ce que vous avez en main",

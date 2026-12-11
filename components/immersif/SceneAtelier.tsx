@@ -50,31 +50,43 @@ export type TextesAtelier = {
   description: string; // le film, pour les lecteurs d'écran
   passer: string;
   ouvertureAlt: string;
+  invente?: string;    // « Exemple inventé. », sous chaque gros plan du téléphone
 };
 
 const serveur = (): Mode | null => null;
 
-/* Les images des cartes, hors du mode immersif : au téléphone, les captures de
-   la maquette ; sur ordinateur en mouvement réduit, l'image du palier. */
+/* Les images des cartes, hors du mode immersif : au téléphone, un gros plan de
+   la maquette ; sur ordinateur en mouvement réduit, l'image du palier.
+   Passe téléphone (11/12/2026) : les captures projet7-* (780 px de large pour
+   l'écran entier de la maquette) donnaient un texte de 6 à 8 px à 390, illisible
+   (DA.md §5 : 11 px au moins). Les gros plans projet-tel-* sont les cartes de F5
+   au téléphone (F5-916.mp4, 3,9 s, 7,9 s, 12,2 s et 14,9 s), recadrées sur la
+   carte blanche : le même écran redessiné, à 13 px environ à 390. La quatrième
+   ne garde que le total, la relecture et l'envoi : le devis est déjà dans la troisième. */
 const IMAGES = [
-  { tel: "/da/projet7-message.webp", tw: 780, th: 510, ord: "/da/atelier-1920-debut.webp" },
-  { tel: "/da/projet7-fiche.webp", tw: 780, th: 612, ord: "/da/atelier-1920-milieu.webp" },
-  { tel: "/da/projet7-devis.webp", tw: 780, th: 664, ord: "/da/atelier-1920-devis.webp" },
-  { tel: "/da/projet7-envoi.webp", tw: 780, th: 664, ord: "/da/atelier-1920-fin.webp" },
+  { tel: "/da/projet-tel-message.webp", tw: 672, th: 736, ord: "/da/atelier-1920-debut.webp" },
+  { tel: "/da/projet-tel-fiche.webp", tw: 672, th: 819, ord: "/da/atelier-1920-milieu.webp" },
+  { tel: "/da/projet-tel-devis.webp", tw: 672, th: 760, ord: "/da/atelier-1920-devis.webp" },
+  { tel: "/da/projet-tel-envoi.webp", tw: 672, th: 292, ord: "/da/atelier-1920-fin.webp" },
 ];
 
-function ImageCarte({ i, alt }: { i: number; alt: string }) {
+function ImageCarte({ i, alt, invente }: { i: number; alt: string; invente?: string }) {
   const m = IMAGES[i];
   return (
-    <picture className="at-carte-image">
-      <source media="(max-width: 899px)" srcSet={m.tel} width={m.tw} height={m.th} />
-      {/* La première carte est dans le premier écran du téléphone : c'est son LCP. */}
-      <img src={m.ord} width={1920} height={1080} alt={alt} loading={i === 0 ? "eager" : "lazy"} decoding="async" />
-    </picture>
+    <div className="at-carte-visuel">
+      <picture className="at-carte-image">
+        <source media="(max-width: 899px)" srcSet={m.tel} width={m.tw} height={m.th} />
+        {/* La première carte est dans le premier écran du téléphone : c'est son LCP. */}
+        <img src={m.ord} width={1920} height={1080} alt={alt} loading={i === 0 ? "eager" : "lazy"} decoding="async" />
+      </picture>
+      {/* Au téléphone, la légende du décor (« Mise en scène… ») est cachée avec le décor :
+          chaque gros plan dit lui-même que la demande est inventée (comme sur /sur-mesure). */}
+      {invente && <p className="t-legende at-carte-invente">{invente}</p>}
+    </div>
   );
 }
 
-export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t: TextesAtelier; vers: string; titreId?: string }) {
+export default function SceneAtelier({ t, vers, titreId = "accueil-titre", cartesTelephone = true }: { t: TextesAtelier; vers: string; titreId?: string; cartesTelephone?: boolean }) {
   const env = useRef<HTMLElement>(null);
   const film = useRef<FilmPiloteHandle>(null);
   const mode = useSyncExternalStore<Mode | null>(abonnerMode, modeCourant, serveur);
@@ -182,7 +194,7 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
   }, [mode]);
 
   return (
-    <section ref={env} className="atelier" aria-labelledby={titreId}>
+    <section ref={env} className={cartesTelephone ? "atelier" : "atelier at-sans-cartes-tel"} aria-labelledby={titreId}>
       <PasserAnimation vers={vers} texte={t.passer} position="haut" />
       <div className="at-colle" data-respire="">
         <div className="at-ouverture">
@@ -234,7 +246,7 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
                 <h2 className="at-carte-titre">{c.titre}</h2>
                 <p className="at-carte-corps">{c.texte}</p>
               </div>
-              <ImageCarte i={i} alt={c.alt} />
+              <ImageCarte i={i} alt={c.alt} invente={t.invente} />
             </li>
           ))}
           <li className="at-carte at-carte-4">
@@ -242,7 +254,7 @@ export default function SceneAtelier({ t, vers, titreId = "accueil-titre" }: { t
               <p className="at-carte-n" aria-hidden="true">4 / 4</p>
               <h2 className="at-carte-titre">{t.fin.map((l, i) => <span key={l} className="at-ligne">{l}{i < t.fin.length - 1 ? " " : ""}</span>)}</h2>
             </div>
-            <ImageCarte i={3} alt={t.finAlt} />
+            <ImageCarte i={3} alt={t.finAlt} invente={t.invente} />
           </li>
         </ol>
         <span className="at-papier" aria-hidden="true" />

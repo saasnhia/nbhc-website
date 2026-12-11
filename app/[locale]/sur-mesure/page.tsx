@@ -29,11 +29,13 @@ export default async function PageSurMesure({ params }: { params: Promise<{ loca
   const tc = await getTranslations({ locale, namespace: "da.commun" });
 
   // H4 (03/12/2026) : le storyboard du projet en volume, quatre étapes.
+  // Passe téléphone (11/12/2026) : les images de cette liste ne se voient qu'au téléphone (.d3-mobile) ;
+  // ce sont les gros plans lisibles de F5 (voir components/immersif/SceneAtelier.tsx, IMAGES).
   const montrer = [
-    { titre: t("m1Titre"), texte: t("m1Texte"), img: "/da/projet7-message.webp", alt: ta("e1Alt"), w: 780, h: 510 },
-    { titre: t("m2bTitre"), texte: t("m2bTexte"), img: "/da/projet7-fiche.webp", alt: ta("e2Alt"), w: 780, h: 612 },
-    { titre: t("m2Titre"), texte: t("m2Texte"), img: "/da/projet7-devis.webp", alt: t("m2Alt"), w: 780, h: 664 },
-    { titre: t("m3Titre"), texte: t("m3Texte"), img: "/da/projet7-envoi.webp", alt: t("m3Alt"), w: 780, h: 664 },
+    { titre: t("m1Titre"), texte: t("m1Texte"), img: "/da/projet-tel-message.webp", alt: ta("e1Alt"), w: 672, h: 736 },
+    { titre: t("m2bTitre"), texte: t("m2bTexte"), img: "/da/projet-tel-fiche.webp", alt: ta("e2Alt"), w: 672, h: 819 },
+    { titre: t("m2Titre"), texte: t("m2Texte"), img: "/da/projet-tel-devis.webp", alt: t("m2Alt"), w: 672, h: 760 },
+    { titre: t("m3Titre"), texte: t("m3Texte"), img: "/da/projet-tel-envoi.webp", alt: t("m3Alt"), w: 672, h: 292 },
   ];
 
   /* « L'outil prépare. Vous validez. » : les deux dernières phrases de recitTitre, comme à l'accueil. */
@@ -44,9 +46,12 @@ export default async function PageSurMesure({ params }: { params: Promise<{ loca
       <Nav />
       <main className="main-immersif">
         {/* Direction immersive §4 : le haut est « L'atelier » (le même film que l'accueil, déjà en cache), puis l'emboîtement F7 et l'état du projet. */}
+        {/* Passe téléphone (11/12/2026) : au téléphone, les quatre cartes de la scène sortent de cette page ;
+            le film F5 et les quatre étapes de « Ce que l'outil doit faire » les montrent juste après (trois fois la même suite sinon). */}
         <SceneAtelier
           vers="projet"
           titreId="sur-mesure-titre"
+          cartesTelephone={false}
           t={{
             surtitre: t("etat"),
             titre: t("titre"),

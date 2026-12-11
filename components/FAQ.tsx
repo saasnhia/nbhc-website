@@ -9,7 +9,10 @@ import { QUESTIONS } from "@/lib/faq";
    la section est lisible telle qu'elle est servie. Une réponse s'ouvre et se
    ferme sans animer de hauteur. */
 export default function FAQ() {
-  const [openIndex, setOpenIndex] = useState<number | null>(QUESTIONS.indexOf(3));
+  /* Passe téléphone (11/12/2026) : plus aucune réponse ouverte d'office. « Combien ça coûte ? » (q3) l'était
+     depuis la passe 11 ; le bloc « Combien ça coûte ? » est désormais deux écrans plus haut sur l'accueil,
+     et le téléphone lisait deux fois le même paragraphe. */
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
   const t = useTranslations("faq");
 
   return (

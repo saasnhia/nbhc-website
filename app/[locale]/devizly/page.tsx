@@ -10,6 +10,20 @@ import EcranVient, { type Ecran } from "@/components/immersif/EcranVient";
 import FeuilleMonte from "@/components/immersif/FeuilleMonte";
 import { breadcrumbSchema } from "@/lib/schema";
 import { metaPage } from "@/lib/meta";
+import type { ReactNode } from "react";
+
+/* Passe téléphone (11/12/2026). Réponse du fondateur à la passe 10 : « PAYEE » et « signe electroniquement » se
+   corrigent dans le dépôt de Devizly, et d'ici là le site ne montre plus ces fragments. Les trois textures du devis en
+   volume (public/da/3d : facture-payee, devis-signe, devis-envoye) sont le vrai PDF de Devizly (G4) ; elles portent
+   « PAYEE », « SIGNE », « Devis signe electroniquement », « ENVOYE », « Echeance » et « Qte », à l'ordinateur et en
+   mouvement réduit (le téléphone ne les montrait déjà pas). Le devis en volume revient (true) quand ces textures sont
+   refaites depuis le PDF corrigé (PIPELINE_3D.md du chantier DA) ; les fichiers restent dans public/da/3d. */
+const DEVIS_3D = false;
+
+/** Le devis en volume autour des étapes, ou les étapes seules (leur mise en page : .devizly-etapes, globals.css). */
+function EnVolume({ actif, alt, legende, children }: { actif: boolean; alt: string; legende: string; children: ReactNode }) {
+  return actif ? <Devis3D alt={alt} legende={legende}>{children}</Devis3D> : <>{children}</>;
+}
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -77,8 +91,9 @@ export default async function PageDevizly({ params }: { params: Promise<{ locale
           <div className="conteneur">
             <h2 id="parcours" className="t-titre">{t("parcoursTitre")}</h2>
             <div style={{ marginTop: 40 }}>
-              <Devis3D alt={t("d3Alt")} legende={t("parcoursLegende")}>
-                <ol style={{ listStyle: "none", padding: 0, margin: 0 }}>
+              {/* DEVIS_3D : en tête du fichier. */}
+              <EnVolume actif={DEVIS_3D} alt={t("d3Alt")} legende={t("parcoursLegende")}>
+                <ol className={DEVIS_3D ? undefined : "devizly-etapes"} style={{ listStyle: "none", padding: 0, margin: 0 }}>
                   {etapes.map((e, i) => (
                     <li key={e.titre} className="d3-etape">
                       <p className="t-legende" style={{ fontWeight: 600, color: "var(--or-texte)" }}>{i + 1} / 4</p>
@@ -93,7 +108,7 @@ export default async function PageDevizly({ params }: { params: Promise<{ locale
                     </li>
                   ))}
                 </ol>
-              </Devis3D>
+              </EnVolume>
             </div>
           </div>
         </section>
@@ -108,18 +123,11 @@ export default async function PageDevizly({ params }: { params: Promise<{ locale
           </div>
         </section>
 
-        <section className="section" aria-labelledby="signe">
-          <div className="conteneur grid items-center gap-8 min-[900px]:grid-cols-[1fr_1.2fr] min-[900px]:gap-14">
-            <div>
-              <h2 id="signe" className="t-titre">{t("p3Titre")}</h2>
-              <p className="t-chapeau" style={{ marginTop: 14 }}>{t("p3Texte")}</p>
-            </div>
-            <figure style={{ margin: 0 }}>
-              <Film nom="F2" description={t("film2")} pause={tc("pause")} lire={tc("lire")} />
-              <figcaption className="t-legende" style={{ marginTop: 10 }}>{t("filmLegende")}</figcaption>
-            </figure>
-          </div>
-        </section>
+        {/* Passe téléphone (11/12/2026) : la section « Le client signe en ligne » et son film F2 sortent.
+            F2 (16:9 comme 9:16) montre « Devis signe electroniquement », « PAYEE », « Echeance » et « Qte » :
+            les fragments sans accents que le site ne montre plus tant que Devizly ne les corrige pas
+            (réponse du fondateur aux questions de la passe 10). La signature et la facture restent dites
+            dans « De la demande au paiement » (étapes 3 et 4). Les fichiers F2-* restent dans public/da. */}
 
         <section className="section section-table" aria-labelledby="fonctions">
           <div className="conteneur grid gap-10 min-[900px]:grid-cols-[1.2fr_1fr] min-[900px]:gap-16">

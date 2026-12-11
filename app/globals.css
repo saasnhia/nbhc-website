@@ -384,6 +384,17 @@ button:focus-visible,
   .d3-apercu { display: none; }
   .d3:not(.d3-apercu) .d3-figure { position: static; }
 }
+/* Passe téléphone (11/12/2026) : sans le devis en volume (DEVIS_3D à false, /devizly), les quatre étapes seules.
+   À l'ordinateur, en grille ; leurs captures ne restent qu'au téléphone, puisque les vrais écrans sont juste
+   au-dessus (EcranVient), et que le téléphone, lui, ne montre pas EcranVient. */
+@media (min-width: 900px) {
+  .devizly-etapes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 48px; }
+  .devizly-etapes .d3-etape { min-height: 0; display: block; padding: 0; }
+  .devizly-etapes .d3-mobile { display: none; }
+}
+@media (min-width: 1200px) {
+  .devizly-etapes { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
 
 /* Le guide : chaque pièce de la méthode, à la largeur de sa capture. */
 .guide-piece { max-width: 361px; }
@@ -508,11 +519,26 @@ button:focus-visible,
 .at-ligne { display: block; }
 .at-carte-corps { margin-top: 10px; color: var(--doux); font-size: 1.0625rem; max-width: 34em; }
 .at-carte-image img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--ligne); background: var(--feuille); }
+.at-carte-invente { margin-top: 8px; }
 @media (max-width: 899px) {
   .at-affiche { height: min(36svh, 330px); object-fit: cover; object-position: 50% 62%; }
   .at-titre { font-size: clamp(2.125rem, 9vw, 2.75rem); }
   .at-carte[data-attente] { opacity: 0; transform: translateY(12px); }
   .at-carte { transition: opacity 500ms var(--ease-out), transform 500ms var(--ease-out); }
+  /* Passe téléphone (11/12/2026) : une suite qu'une page montre juste après ne se répète pas au téléphone.
+     /sur-mesure : les cartes de la scène (le film F5 et « Ce que l'outil doit faire » suivent) ;
+     /methode : les quatre feuilles du haut (les quatre étapes détaillées suivent, mêmes titres). */
+  .at-sans-cartes-tel .at-cartes { display: none; }
+  .methode-haut .mv-bureau { display: none; }
+  /* /sur-mesure : au téléphone, l'emboîtement F7 n'a pas d'image (H2) ; il ne restait que « Projet en cours.
+     Votre logiciel… » juste au-dessus de la section du projet qui dit la même chose, avec la frise. */
+  .emb { display: none; }
+  /* /devizly : les trois écrans d'EcranVient deviennent au téléphone trois captures avec leurs phrases,
+     que « De la demande au paiement » répète juste après (mêmes titres, mêmes captures), puis F1. */
+  .devizly-ecrans { display: none; }
+}
+@media (min-width: 900px) {
+  .at-carte-invente { display: none; }
 }
 @media (min-width: 900px) {
   .at-ouverture { position: relative; height: calc(100vh - 64px); min-height: 560px; overflow: hidden; }
@@ -563,7 +589,7 @@ button:focus-visible,
   .at-legende { position: absolute; left: var(--L); bottom: 22px; z-index: 2; max-width: 52ch; padding: 0; margin: 0; color: var(--encre); }
   .at-cartes { position: absolute; inset: 0; z-index: 2; margin: 0; padding: 0; display: block; max-width: none; pointer-events: none; }
   .at-carte { position: absolute; opacity: 0; visibility: hidden; display: block; }
-  .at-carte-image { display: none; }
+  .at-carte-image, .at-carte-visuel { display: none; }
   .at-carte-1, .at-carte-2 { left: var(--L); top: 0; bottom: 0; display: flex; align-items: center; width: min(26rem, calc(38vw - var(--L))); padding-top: 64px; }
   .at-carte-titre { font-size: clamp(1.75rem, 2.6vw, 2.5rem); }
   .at-carte-corps { color: var(--encre); }

@@ -768,7 +768,7 @@
       "pause": "Pause the film",
       "lire": "Play the film",
       "demo": "Demonstration.",
-      "invente": "Made-up example.",
+      "invente": "Made-up example, in French.",
       "nonLivre": "NBHC has not yet delivered a custom tool to a client."
     },
     "nav": {
@@ -827,7 +827,7 @@
       "c2": "Our custom project in progress, for a travel agency: demo presented, scoping under way, build from February 2027.",
       "c3": "You talk directly to the person who builds.",
       "c4": "If a tool is not worth its cost for you, we tell you.",
-      "methodeTitre": "Four steps. A document at each one.",
+      "methodeTitre": "Four steps. At each one, you know what you have in hand.",
       "methodeLien": "See the method",
       "metiersTitre": "What a tool could do in your trade",
       "metiersChapeau": "Pick your trade: an example in three steps, and you sign off.",
