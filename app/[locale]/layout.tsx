@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import "../globals.css";
+import "@/components/rendu/rendu.css";
 import AppShell from "../../components/AppShell";
 import JsonLd from "../../components/JsonLd";
 import { routing } from "../../i18n/routing";

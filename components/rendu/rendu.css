@@ -1,0 +1,204 @@
+/* ══ LE SYSTÈME DE RENDU (passe 12, R5) ══════════════════════════════════════
+   Une seule façon de faire la 3D pour tout le site : components/rendu/.
+   - La matière : la palette D2, rien d'autre (papier, table, feuille, encre,
+     or). Des feuilles avec leur épaisseur (deux tranches, en bas à droite), une
+     ombre de contact douce, une seule lumière venue d'en haut à gauche (la même
+     partout : volume.eclairage). Aucun dégradé, aucun verre, aucune lueur,
+     aucune particule.
+   - La lecture : à chaque palier, la pièce lue est de face, sans rotation ni
+     échelle, et son texte fait 16 px au moins.
+   - Le mouvement : transform et opacity seulement ; une ombre ne bouge qu'avec
+     sa couche. Courbe --ease-out (emil-design-eng : entrée, ease-out fort),
+     160 à 420 ms pour ce qui se remplit. */
+
+/* ── La matière ── */
+.ro-feuille {
+  position: relative;
+  background: var(--feuille);
+  color: var(--encre);
+  border-radius: 10px;
+  font-family: var(--font-texte), system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: left;
+  /* l'épaisseur (deux tranches), le contact, puis l'ombre portée, à l'opposé de la lumière */
+  box-shadow:
+    1px 1px 0 var(--table),
+    2px 2px 0 var(--ligne),
+    0 1px 2px rgba(22, 23, 26, 0.06),
+    14px 26px 46px -26px rgba(22, 23, 26, 0.32);
+}
+.ro-ombrage { position: absolute; inset: 0; border-radius: inherit; background: var(--encre); opacity: 0; pointer-events: none; }
+.ro-feuille p, .ro-feuille dl, .ro-feuille dd { margin: 0; }
+.ro-coche { width: 16px; height: 16px; flex: none; }
+
+/* ── Les pièces de F5 ── */
+.ro-message { padding: 22px 26px 24px; }
+.ro-msg-tete { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; }
+.ro-avatar { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: color-mix(in srgb, var(--or) 24%, var(--feuille)); color: var(--or-texte); font-weight: 600; font-size: 17px; }
+.ro-msg-qui { display: flex; flex-direction: column; line-height: 1.3; min-width: 0; }
+.ro-msg-nom { font-weight: 600; }
+.ro-msg-adresse, .ro-msg-heure { color: var(--doux); }
+.ro-msg-adresse { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ro-msg-heure { align-self: start; white-space: nowrap; }
+.ro-msg-objet { margin-top: 16px !important; padding-bottom: 14px; border-bottom: 1px solid var(--table); font-weight: 600; font-size: 19px; line-height: 1.3; }
+.ro-msg-corps { margin-top: 14px; font-size: 17px; line-height: 1.6; }
+.ro-msg-corps p + p { margin-top: 10px; }
+/* Le surlignage : mot par mot, de gauche à droite, par transformation (un fond qui s'étend serait repeint). */
+.ro-mot { position: relative; z-index: 0; }
+.ro-mot::before {
+  content: ""; position: absolute; z-index: -1; left: -2px; right: -0.32em; top: 0.1em; bottom: 0.02em;
+  border-radius: 2px; background: color-mix(in srgb, var(--or) 34%, var(--feuille));
+  transform-origin: 0 50%;
+  transition: transform 160ms var(--ease-out) calc(var(--i, 0) * 45ms);
+}
+.ro-mot-fin::before { right: -2px; }
+.ro-passage[data-off] .ro-mot::before { transform: scaleX(0); transition-delay: 0ms; }
+
+.ro-fiche, .ro-devis { padding: 22px 26px 20px; }
+.ro-panneau-tete { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; }
+.ro-panneau-titre { font-family: var(--font-titre), Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.15; letter-spacing: -0.01em; }
+.ro-panneau-sous { font-weight: 500; color: var(--or-texte); }
+.ro-pastille { flex: none; padding: 0 9px; border-radius: 999px; font-weight: 500; line-height: 1.5; background: color-mix(in srgb, var(--or) 26%, var(--feuille)); color: var(--or-texte); }
+.ro-pastille-vide { background: transparent; color: var(--doux); box-shadow: inset 0 0 0 1px var(--ligne-forte); }
+.ro-pastille-grille { background: var(--table); color: var(--doux); }
+
+.ro-champs { margin-top: 10px !important; }
+.ro-champ { display: grid; grid-template-columns: 7.4em minmax(0, 1fr); gap: 12px; padding: 9px 0 10px; border-top: 1px solid var(--table); }
+.ro-champ:first-child { border-top: 0; }
+.ro-champ-nom { color: var(--doux); padding-top: 1px; }
+.ro-champ-ligne { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.ro-champ-valeur { font-weight: 600; font-size: 17px; line-height: 1.35; }
+.ro-champ-vide .ro-champ-valeur { color: var(--doux); }
+.ro-champ-citation { display: block; margin-top: 4px; padding-left: 10px; border-left: 2px solid var(--or); color: var(--doux); line-height: 1.4; }
+.ro-champ-vide .ro-champ-citation { border-left-color: var(--ligne); }
+
+.ro-circuit { margin-top: 14px; padding: 11px 14px 12px; border: 2px solid var(--or); border-radius: 10px; background: color-mix(in srgb, var(--or) 7%, var(--feuille)); }
+.ro-circuit-tete { font-weight: 600; color: var(--or-texte); }
+.ro-circuit-nom { margin-top: 2px !important; font-weight: 600; font-size: 17px; line-height: 1.35; }
+.ro-criteres { list-style: none; display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 6px 0 0; padding: 0; color: var(--doux); }
+.ro-criteres li { display: inline-flex; align-items: center; gap: 4px; }
+.ro-criteres .ro-coche { color: var(--or-texte); }
+.ro-lignes { list-style: none; margin: 8px 0 0; padding: 0; }
+.ro-ligne { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: baseline; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--table); line-height: 1.4; }
+.ro-ligne-prix { min-width: 4.4em; text-align: right; font-weight: 600; font-size: 17px; font-variant-numeric: tabular-nums; }
+.ro-total { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 12px !important; font-weight: 600; font-size: 17px; }
+.ro-total-prix { font-family: var(--font-titre), Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1; font-variant-numeric: tabular-nums; }
+
+.ro-envoi { padding: 18px 22px 20px; }
+.ro-envoi-rang { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; }
+.ro-case { position: relative; width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; box-shadow: inset 0 0 0 2px var(--encre); overflow: hidden; }
+.ro-case::before { content: ""; position: absolute; inset: 0; background: var(--or); transition: opacity 200ms var(--ease-out); }
+.ro-case .ro-coche { position: relative; width: 18px; height: 18px; color: var(--encre); transition: opacity 200ms var(--ease-out), transform 260ms var(--ease-out); }
+.ro-case[data-off]::before { opacity: 0; }
+.ro-case[data-off] .ro-coche { opacity: 0; transform: scale(0.5); }
+.ro-envoi-relu { font-weight: 500; }
+.ro-bouton-outil { display: grid; }
+.ro-bouton-avant, .ro-bouton-apres { grid-area: 1 / 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 18px; border-radius: 10px; font-weight: 600; white-space: nowrap; transition: opacity 220ms var(--ease-out); }
+.ro-bouton-avant { background: var(--encre); color: #fff; }
+.ro-bouton-apres { background: var(--or); color: var(--encre); }
+.ro-bouton-outil:not([data-off]) .ro-bouton-avant, .ro-bouton-outil[data-off] .ro-bouton-apres { opacity: 0; }
+.ro-pdf { display: flex; align-items: center; gap: 14px; margin-top: 14px; padding: 10px 14px 10px 10px; border-radius: 10px; background: var(--table); }
+.ro-pdf-icone { flex: none; width: 44px; height: 52px; border-radius: 4px; display: grid; place-items: center; background: var(--encre); color: #fff; font-weight: 700; letter-spacing: 0.02em; }
+.ro-pdf-texte { display: flex; flex-direction: column; line-height: 1.35; min-width: 0; }
+.ro-pdf-titre { font-weight: 600; }
+.ro-pdf-sous { color: var(--doux); }
+
+/* Ce qui se remplit (dans la scène seulement : ailleurs, rien ne porte data-off). */
+.ro-plan [data-pas] { transition: opacity 320ms var(--ease-out), transform 320ms var(--ease-out); }
+.ro-plan :is(.ro-champ, .ro-circuit, .ro-ligne, .ro-total, .ro-pdf)[data-off] { opacity: 0; transform: translateY(8px); }
+
+/* ── La scène de l'accueil (SceneOutil) ── */
+.ro-scene { display: none; }
+.ro-legende { margin: 40px 16px 0; max-width: 60ch; }
+.ro-legende + .at-cartes { margin-top: 20px; }
+.ro-atelier .at-carte-visuel .ro-feuille { box-shadow: 1px 1px 0 var(--table), 2px 2px 0 var(--ligne), 0 1px 2px rgba(22, 23, 26, 0.06), 10px 18px 34px -24px rgba(22, 23, 26, 0.3); }
+@media (max-width: 899px) {
+  /* au téléphone, les pièces à plat : la mise en page de F5 sur une colonne étroite */
+  :is(.ro-atelier, .ro-a-plat) .ro-feuille { font-size: 15px; }
+  .ro-message, .ro-fiche, .ro-devis { padding: 18px 16px 18px; }
+  .ro-msg-corps { font-size: 16px; }
+  .ro-champ { grid-template-columns: 1fr; gap: 2px; }
+  .ro-champ-nom { font-size: 14px; }
+  .ro-msg-tete { grid-template-columns: auto minmax(0, 1fr); }
+  .ro-msg-heure { grid-column: 2; margin-top: -4px; }
+  .ro-envoi-rang { grid-template-columns: auto minmax(0, 1fr); }
+  .ro-bouton-outil { grid-column: 1 / -1; }
+  .ro-ligne { grid-template-columns: minmax(0, 1fr) auto; }
+  .ro-ligne .ro-pastille-grille { grid-row: 2; justify-self: start; }
+}
+@media (min-width: 900px) {
+  .ro-legende { margin: 32px auto 0; padding: 0 32px; max-width: 1200px; }
+  .ro-atelier .at-carte-visuel { max-width: 580px; }
+  /* Sans mouvement (mouvement réduit, écran bas) : le premier écran garde la table, immobile, puis les
+     quatre pièces à plat sous leurs titres. */
+  .ro-haut { position: relative; height: 100vh; min-height: 640px; }
+  .ro-atelier .at-un { padding-top: 64px; }
+  .ro-scene {
+    display: block; position: absolute; z-index: 1; top: 64px; bottom: 0;
+    left: 51vw; right: var(--L);
+    --ro-l: min(580px, calc(49vw - var(--L)));
+  }
+  .ro-plan { position: absolute; inset: 0; perspective: 1600px; perspective-origin: 50% 50%; }
+  .ro-p { position: absolute; left: 50%; top: 50%; width: var(--ro-l); backface-visibility: hidden; transform-origin: 50% 50%; }
+}
+
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
+  .ro-atelier { height: 300vh; }
+  .ro-haut { position: static; height: auto; min-height: 0; }
+  .ro-atelier .at-un { position: absolute; max-width: none; width: min(34rem, calc(48vw - var(--L))); padding: 64px 0 0; }
+  .ro-fils { position: absolute; inset: 0; z-index: 10; pointer-events: none; }
+  .ro-fil { position: absolute; left: 0; top: -0.75px; width: 1px; height: 1.5px; background: var(--or); transform-origin: 0 50%; opacity: 0; }
+  .ro-fil-bout { position: absolute; left: 0; top: 0; width: 8px; height: 8px; border-radius: 2px; background: var(--or); opacity: 0; }
+  .ro-atelier .passer-bas { left: var(--L); right: auto; }
+  .ro-atelier + .feuille-chevauche, .ro-atelier ~ .feuille-chevauche { margin-top: -50vh; }
+  .ro-legende { position: absolute; left: 51vw; bottom: 18px; z-index: 2; margin: 0; padding: 0 14px; max-width: min(52ch, calc(49vw - var(--L))); color: var(--doux); }
+  .ro-atelier .at-carte-1, .ro-atelier .at-carte-2, .ro-atelier .at-carte-3, .ro-atelier .at-carte-4 {
+    left: var(--L); top: 0; bottom: 0; right: auto; display: flex; align-items: center;
+    width: min(26rem, calc(46vw - var(--L))); padding-top: 64px;
+  }
+  .ro-atelier .at-carte-3 .at-carte-n, .ro-atelier .at-carte-4 .at-carte-n { display: block; }
+  .ro-atelier .at-carte-3 .at-carte-titre, .ro-atelier .at-carte-4 .at-carte-titre {
+    position: static; height: auto; display: block; text-align: left;
+    font-size: clamp(1.75rem, 2.6vw, 2.5rem); line-height: 1.15; margin-top: 6px;
+  }
+  .ro-atelier .at-carte-3 .at-carte-corps { position: static; height: auto; display: block; padding: 0; margin-top: 10px; background: none; text-align: left; font-size: inherit; }
+  .ro-atelier .at-carte-4 .at-ligne { display: block; }
+}
+
+/* ── L'exemple d'un métier (ExempleScene) ── */
+.ro-exemple { margin-top: 24px; padding: 22px 18px 24px; border-radius: 20px; background: var(--table); }
+.section-table .ro-exemple { background: transparent; padding: 0; }
+.ro-ex-tete { display: flex; flex-direction: column; gap: 4px; }
+.ro-ex-etiquette { margin: 0; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--or-texte); }
+.ro-ex-titre { margin: 0; font-family: var(--font-titre), Georgia, serif; font-weight: 560; font-size: clamp(1.375rem, 2vw, 1.75rem); line-height: 1.2; letter-spacing: -0.01em; color: var(--encre); }
+.ro-ex-rang { position: relative; margin-top: 18px; }
+.ro-ex-pieces { position: relative; z-index: 1; list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.ro-ex-piece { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 14px; align-items: center; padding: 14px 16px; }
+.ro-ex-dessin { display: block; width: 84px; height: auto; color: var(--encre); }
+.ro-ex-texte { font-size: 1.0625rem; line-height: 1.45; }
+.ro-ex-valider { grid-template-columns: 28px minmax(0, 1fr); box-shadow: inset 0 3px 0 var(--or), 1px 1px 0 var(--table), 2px 2px 0 var(--ligne), 0 1px 2px rgba(22, 23, 26, 0.06), 14px 26px 46px -26px rgba(22, 23, 26, 0.32); }
+.ro-ex-valider .ro-ex-texte { font-weight: 600; }
+.ro-ex-case { width: 28px; height: 28px; border-radius: 7px; display: grid; place-items: center; background: var(--or); color: var(--encre); }
+.ro-ex-case .ro-coche { width: 18px; height: 18px; }
+.ro-ex-fil { position: absolute; z-index: 0; left: 57px; top: 24px; bottom: 24px; width: 2px; background: var(--or); transform-origin: 50% 0; }
+@media (min-width: 900px) {
+  .ro-exemple { padding: 28px 28px 32px; }
+  .ro-ex-rang { margin-top: 22px; }
+  .ro-ex-pieces { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+  .ro-ex-piece { grid-template-columns: 1fr; align-content: start; gap: 14px; padding: 20px 20px 22px; }
+  .ro-ex-dessin { width: 120px; }
+  .ro-ex-valider { align-content: start; justify-items: start; }
+  .ro-ex-valider .ro-ex-case { width: 40px; height: 40px; border-radius: 9px; margin: 16px 0; }
+  .ro-ex-valider .ro-ex-case .ro-coche { width: 24px; height: 24px; }
+  .ro-ex-fil { left: 0; right: 0; top: 56px; bottom: auto; width: auto; height: 2px; transform-origin: 0 50%; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-ex] .ro-ex-piece { transition: opacity 420ms var(--ease-out), transform 420ms var(--ease-out); transition-delay: calc(var(--k, 0) * 120ms); }
+  [data-ex="attente"] .ro-ex-piece { opacity: 0; transform: translateY(-14px); transition: none; }
+  [data-ex] .ro-ex-fil { transition: transform 640ms var(--ease-out) 80ms; }
+  [data-ex="attente"] .ro-ex-fil { transform: scaleY(0); transition: none; }
+}
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) {
+  [data-ex="attente"] .ro-ex-fil { transform: scaleX(0); }
+}
