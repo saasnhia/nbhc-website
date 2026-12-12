@@ -740,27 +740,15 @@ button:focus-visible,
 }
 
 /* ── Scène 6 : l'appel, sur le bureau du début ── */
-.appel-atelier { position: relative; background: var(--papier); }
-.aa-fond img { display: block; width: 100%; height: min(40svh, 360px); object-fit: cover; object-position: 50% 62%; }
-.aa-voile { display: none; }
-.aa-texte { padding: 32px 16px 24px; }
-.aa-legende { padding: 0 16px 32px; }
+.appel-atelier { position: relative; background: var(--papier); border-top: 1px solid var(--ligne); }
+.aa-texte { padding: 72px 16px 80px; }
 @media (min-width: 900px) {
-  .appel-atelier { min-height: 100vh; display: flex; align-items: center; overflow: hidden; }
-  .aa-fond { position: absolute; inset: 0; }
-  .aa-fond img { height: 100%; object-position: 50% 50%; }
-  .aa-voile { display: block; position: absolute; inset: 0; background: var(--voile-gauche); }
-  .aa-texte { position: relative; margin-left: var(--L); width: min(34rem, calc(48vw - var(--L))); padding: 120px 0; }
-  .aa-legende { position: absolute; left: var(--L); bottom: 16px; padding: 0; color: var(--encre); }
+  .aa-texte { margin-left: var(--L); width: min(40rem, calc(60vw - var(--L))); padding: 136px 0 144px; }
 }
 
-/* ══ LES PAGES MÉTIER (passe 10, DIRECTION_IMMERSIVE_NBHC.md §4, adaptée) ══
-   La direction voulait le film en plein écran, collé une hauteur d'écran, le
-   titre par-dessus. Les films d'exemple occupent toute leur image (le titre
-   incrusté en haut à gauche, « Exemple · <métier> », les panneaux en bas) :
-   un titre posé dessus les cache, et H12 veut qu'on les lise. Donc : le titre,
-   puis le film d'un bord à l'autre de l'écran à partir de 900 px, sans collage
-   (un écran collé où rien ne change fige la page). Écart écrit au rapport. */
+/* ══ LES PAGES MÉTIER (passe 10 ; passe 12, R5) ══
+   Le titre, puis l'exemple du métier fait en code (components/rendu/ExempleScene),
+   à la place du film généré ; sans collage. */
 .metier-haut { padding-top: 64px; }
 .mh-colle { display: flex; flex-direction: column; gap: 8px; max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; }
 .mh-texte { order: -1; }
@@ -770,16 +758,12 @@ button:focus-visible,
   .mh-colle { padding: 40px 20px 0; }
   .mh-legende { padding: 0 20px; }
 }
-@media (min-width: 900px) {
-  .mh-film { width: 100vw; margin-left: calc(50% - 50vw); }
-  .mh-film .film { border-radius: 0; }
-}
 
 /* H2 au téléphone (passe 10) : aucune image générée sous 900 px. Les <picture>
    des scènes y pointent vers une image vide d'un pixel (components/immersif/moteur.ts,
    RIEN), cachée ici avec la légende du décor qu'elle accompagnait. */
 @media (max-width: 899px) {
-  .at-plateau, .at-legende, .emb-plateau, .emb-fin-image, .aa-fond, .aa-legende { display: none; }
+  .at-plateau, .at-legende, .emb-plateau, .emb-fin-image { display: none; }
 }
 /* Écran bas (moins de 820 px de haut) : la bande au-dessus de l'écran du film
    ne tient pas deux lignes ; « L'outil prépare. Vous validez. » sur une seule. */

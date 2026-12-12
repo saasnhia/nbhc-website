@@ -3,7 +3,7 @@ import { useTranslations } from "next-intl";
 import Nav from "./Nav";
 import Footer from "./Footer";
 import AutomationFlow, { type FlowStep } from "./AutomationFlow";
-import Film from "./da/Film";
+import ExempleScene from "./rendu/ExempleScene";
 import type { DemoMetier } from "../lib/exemples";
 
 const CALENDLY_URL = "https://calendly.com/saasnhia/30min";
@@ -113,13 +113,19 @@ export default function SectorPageContent({
     <main style={{ background: "var(--bg)" }}>
       <Nav />
       {content.demo && (
-        /* Direction immersive §4, adaptée à H12 : le titre, puis le film de
-           l'exemple d'un bord à l'autre de l'écran (à partir de 900 px). Le film
-           se joue seul (H13). Raison de l'écart : app/globals.css, « LES PAGES MÉTIER ». */
+        /* Passe 12 (R5) : le titre, puis l'exemple du métier fait en code
+           (ExempleScene), à la place de son film. Ses pièces se posent à la
+           première entrée dans l'écran ; elles se lisent dans l'ordre. */
         <section className="metier-haut">
           <div className="mh-colle">
-            <div className="mh-film">
-              <Film nom={content.demo.film} description={content.demo.description} pause={content.demo.pause} lire={content.demo.lire} eager />
+            <div className="mh-exemple">
+              <ExempleScene
+                titre={content.demo.titre}
+                etapes={content.demo.etapes.map((texte, k) => ({ texte, type: content.demo!.pieces[k] }))}
+                fin={content.demo.fin}
+                etiquette={content.demo.etiquette}
+                surTitre="h2"
+              />
             </div>
             <div className="mh-texte">
               <Link href={`/${locale}`} className="mh-retour">&larr; {content.backLabel}</Link>
@@ -166,13 +172,6 @@ export default function SectorPageContent({
           </div>
           <div className="mh-legende max-w-[900px] lg:max-w-[1120px]">
             <p className="t-legende">{content.demo.legende}</p>
-            <div className="t-legende metier-demo-etapes">
-              <p style={{ fontWeight: 600 }}>{content.demo.titre}</p>
-              <ol>
-                {content.demo.etapes.map((e) => <li key={e}>{e}</li>)}
-              </ol>
-              <p>{content.demo.fin}</p>
-            </div>
           </div>
         </section>
       )}

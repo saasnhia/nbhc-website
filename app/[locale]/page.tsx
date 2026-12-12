@@ -5,7 +5,7 @@ import { QUESTIONS } from "@/lib/faq";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import { LienSec, Prix } from "@/components/da/Blocs";
-import SceneAtelier from "@/components/immersif/SceneAtelier";
+import SceneOutil from "@/components/rendu/SceneOutil";
 import MethodeVolume from "@/components/immersif/MethodeVolume";
 import FeuilleMonte from "@/components/immersif/FeuilleMonte";
 import TitreLignes from "@/components/immersif/TitreLignes";
@@ -31,7 +31,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const exemples: ExempleMetier[] = await Promise.all(
     METIERS.filter((m) => m.accueil).map(async (m) => {
       const d = await demoMetier(locale, m.slug);
-      return { slug: m.slug, nom: d.nom, film: d.film, description: d.description, lien: t("metiersVoir", { metier: d.nom }) };
+      return { slug: m.slug, nom: d.nom, demo: d, lien: t("metiersVoir", { metier: d.nom }) };
     })
   );
 
@@ -58,8 +58,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     <>
       <Nav />
       <main className="main-immersif">
-        {/* 1. « L'atelier » (R1, DIRECTION_IMMERSIVE_NBHC.md §3, scène 1). */}
-        <SceneAtelier
+        {/* 1. La maquette de l'outil, en volume (passe 12, R5 : à la place du film « L'atelier »). */}
+        <SceneOutil
           vers="projet"
           t={{
             surtitre: t("surtitre"),
@@ -69,20 +69,15 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             cta2: { href: "#projet", texte: t("recitLien") }, // passe 11 : le visiteur reste sur l'histoire qu'il vient de voir
             note: tc("ctaNote"),
             cartes: [
-              { titre: t("e1Titre"), texte: t("e1Texte"), alt: t("e1Alt") },
-              { titre: t("e2Titre"), texte: t("e2Texte"), alt: t("e2Alt") },
-              { titre: t("e3Titre") + ".", texte: t("e3Texte"), alt: t("e3Alt") },
+              { titre: t("e1Titre"), texte: t("e1Texte") },
+              { titre: t("e2Titre"), texte: t("e2Texte") },
+              { titre: t("e3Titre") + ".", texte: t("e3Texte") },
             ],
             fin,
-            finAlt: ts("m3Alt"), // passe téléphone : le gros plan de la relecture et de l'envoi dit quelque chose
-            etapes: t.raw("filEtapes") as string[],
-            legende: t("heroAtelierLegende"),
-            description: t("heroAtelierFilm"),
+            legende: t("outilLegende"),
+            description: t("outilDescription"),
             passer: t("passer"),
-            ouvertureAlt: "",
             invente: tc("invente"),
-            // Passe téléphone : le juge client lisait « 1 / 4 » sans savoir que c'était l'exemple d'une agence de voyage.
-            intro: t("surMesureTexte"),
           }}
         />
 
@@ -140,7 +135,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <div className="conteneur">
               <TitreLignes id="metiers-titre" className="t-titre" lignes={[t("metiersTitre")]} />
               <p className="t-chapeau" style={{ marginTop: 14 }}>{t("metiersChapeau")}</p>
-              <ExemplesMetiers metiers={exemples} legende={te("legende")} etiquette={t("metiersOnglets")} pause={tc("pause")} lire={tc("lire")} />
+              <ExemplesMetiers metiers={exemples} legende={te("legende")} etiquette={t("metiersOnglets")} />
             </div>
           </section>
         </FeuilleMonte>
@@ -175,7 +170,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         </FeuilleMonte>
 
         {/* 9. L'appel : la page se referme sur le bureau où elle a commencé. Ordre de la passe 11, §2.L. */}
-        <AppelAtelier titre={t("appelTitre")} texte={t("appelTexte")} cta={tc("cta")} note={tc("ctaNote")} legende={t("heroAtelierLegende")} />
+        <AppelAtelier titre={t("appelTitre")} texte={t("appelTexte")} cta={tc("cta")} note={tc("ctaNote")} />
       </main>
       <Footer />
       <JsonLd data={[webPageSchema, faqSchema, breadcrumbSchema([{ name: fr ? "Accueil" : "Home", url: homeUrl }])]} />

@@ -845,7 +845,9 @@
         "The quote",
         "Sending"
       ],
-      "passer": "Skip the animation"
+      "passer": "Skip the animation",
+      "outilLegende": "Mock-up of the quote tool from our project in progress, for a travel agency. The request, the tours and the prices are made up. The mock-up is in French.",
+      "outilDescription": "The tool's mock-up, in four pieces: a made-up customer's message, with its useful passages highlighted; the request form, filled in from those passages; the quote, worked out from one of the agency's tours and its price grid; then the advisor's review and the proposal being sent."
     },
     "devizly": {
       "metaTitre": "Devizly: smart invoicing for agencies, freelancers and businesses",
@@ -1052,7 +1054,8 @@
         "e2": "An alert lists the products affected.",
         "e3": "The replacement order is drafted.",
         "fin": "The pharmacist signs off."
-      }
+      },
+      "etiquette": "Example · {metier}"
     },
     "prix": {
       "titre": "How much does it cost?",

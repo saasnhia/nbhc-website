@@ -845,7 +845,9 @@
         "Le devis",
         "L'envoi"
       ],
-      "passer": "Passer l'animation"
+      "passer": "Passer l'animation",
+      "outilLegende": "Maquette de l'outil de devis de notre projet en cours, pour une agence de voyage. La demande, les circuits et les prix sont inventés.",
+      "outilDescription": "Maquette de l'outil, en quatre pièces : le message d'une cliente inventée, dont les passages utiles se surlignent ; la fiche de demande, remplie avec ces passages ; le devis, avec un circuit de l'agence et sa grille de prix ; puis la relecture par le conseiller et l'envoi de la proposition."
     },
     "devizly": {
       "metaTitre": "Devizly : la facturation intelligente pour agences, freelances et entreprises",
@@ -1052,7 +1054,8 @@
         "e2": "Une alerte liste les produits concernés.",
         "e3": "La commande de remplacement se prépare.",
         "fin": "Le pharmacien valide."
-      }
+      },
+      "etiquette": "Exemple · {metier}"
     },
     "prix": {
       "titre": "Combien ça coûte ?",
