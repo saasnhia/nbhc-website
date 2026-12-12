@@ -133,7 +133,6 @@
   /* Sans mouvement (mouvement réduit, écran bas) : le premier écran garde la table, immobile, puis les
      quatre pièces à plat sous leurs titres. */
   .ro-haut { position: relative; height: 100vh; min-height: 640px; }
-  .ro-atelier .at-un { padding-top: 64px; }
   .ro-scene {
     display: block; position: absolute; z-index: 1; top: 64px; bottom: 0;
     left: 51vw; right: var(--L);
@@ -146,24 +145,10 @@
 @media (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
   .ro-atelier { height: 300vh; }
   .ro-haut { position: static; height: auto; min-height: 0; }
-  .ro-atelier .at-un { position: absolute; max-width: none; width: min(34rem, calc(48vw - var(--L))); padding: 64px 0 0; }
   .ro-fils { position: absolute; inset: 0; z-index: 10; pointer-events: none; }
   .ro-fil { position: absolute; left: 0; top: -0.75px; width: 1px; height: 1.5px; background: var(--or); transform-origin: 0 50%; opacity: 0; }
   .ro-fil-bout { position: absolute; left: 0; top: 0; width: 8px; height: 8px; border-radius: 2px; background: var(--or); opacity: 0; }
-  .ro-atelier .passer-bas { left: var(--L); right: auto; }
-  .ro-atelier + .feuille-chevauche, .ro-atelier ~ .feuille-chevauche { margin-top: -50vh; }
   .ro-legende { position: absolute; left: 51vw; bottom: 18px; z-index: 2; margin: 0; padding: 0 14px; max-width: min(52ch, calc(49vw - var(--L))); color: var(--doux); }
-  .ro-atelier .at-carte-1, .ro-atelier .at-carte-2, .ro-atelier .at-carte-3, .ro-atelier .at-carte-4 {
-    left: var(--L); top: 0; bottom: 0; right: auto; display: flex; align-items: center;
-    width: min(26rem, calc(46vw - var(--L))); padding-top: 64px;
-  }
-  .ro-atelier .at-carte-3 .at-carte-n, .ro-atelier .at-carte-4 .at-carte-n { display: block; }
-  .ro-atelier .at-carte-3 .at-carte-titre, .ro-atelier .at-carte-4 .at-carte-titre {
-    position: static; height: auto; display: block; text-align: left;
-    font-size: clamp(1.75rem, 2.6vw, 2.5rem); line-height: 1.15; margin-top: 6px;
-  }
-  .ro-atelier .at-carte-3 .at-carte-corps { position: static; height: auto; display: block; padding: 0; margin-top: 10px; background: none; text-align: left; font-size: inherit; }
-  .ro-atelier .at-carte-4 .at-ligne { display: block; }
 }
 
 /* ── L'exemple d'un métier (ExempleScene) ── */

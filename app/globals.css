@@ -509,31 +509,23 @@ button:focus-visible,
 /* ── Brique 7 : « Passer l'animation » ── */
 .passer { display: none; }
 
-/* ── Scène 1 : « L'atelier » — téléphone et version fixe ── */
+/* ── Scène 1 : la maquette de l'outil en volume (components/rendu/SceneOutil ; passe 12, R5) ──
+   Ici, le texte de la scène : le premier écran et les quatre cartes. Les pièces, la table et le fil
+   sont dans components/rendu/rendu.css. Téléphone et version fixe d'abord. */
 .atelier { position: relative; }
-.at-plateau { position: relative; }
-.at-respire { position: relative; }
-.at-affiche { display: block; width: 100%; height: auto; }
-.at-voile-gauche, .at-voile-haut, .at-papier, .fil, .at-invite { display: none; }
 .at-un { padding: 20px 16px 0; }
 .at-titre { margin-top: 14px; }
 .at-chapeau { margin-top: 18px; }
 .at-boutons { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-top: 26px; }
 .at-note { margin-top: 10px; }
-.at-legende { padding: 0 16px; margin-top: 14px; }
 .at-cartes { list-style: none; margin: 48px auto 0; padding: 0 16px; display: grid; gap: 48px; max-width: 1200px; }
 .at-carte { display: grid; gap: 16px; }
 .at-carte-n { font-size: 0.8125rem; font-weight: 600; color: var(--or-texte); }
 .at-carte-titre { margin-top: 6px; font-family: var(--font-titre), Georgia, serif; font-weight: 560; font-size: 1.625rem; line-height: 1.15; letter-spacing: -0.012em; }
 .at-ligne { display: block; }
 .at-carte-corps { margin-top: 10px; color: var(--doux); font-size: 1.0625rem; max-width: 34em; }
-.at-carte-image img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--ligne); background: var(--feuille); }
 .at-carte-invente { margin-top: 8px; }
-/* Passe téléphone : la phrase qui dit, avant les cartes, de quel projet elles sont l'exemple. */
-.at-intro { display: flex; margin: 48px 16px 0; }
-.at-intro + .at-cartes { margin-top: 20px; }
 @media (max-width: 899px) {
-  .at-affiche { height: min(36svh, 330px); object-fit: cover; object-position: 50% 62%; }
   .at-titre { font-size: clamp(2.125rem, 9vw, 2.75rem); }
   .at-carte[data-attente] { opacity: 0; transform: translateY(12px); }
   .at-carte { transition: opacity 500ms var(--ease-out), transform 500ms var(--ease-out); }
@@ -542,29 +534,19 @@ button:focus-visible,
      /methode : les quatre feuilles du haut (les quatre étapes détaillées suivent, mêmes titres). */
   .at-sans-cartes-tel .at-cartes { display: none; }
   .methode-haut .mv-bureau { display: none; }
-  /* /sur-mesure : au téléphone, l'emboîtement F7 n'a pas d'image (H2) ; il ne restait que « Projet en cours.
-     Votre logiciel… » juste au-dessus de la section du projet qui dit la même chose, avec la frise. */
-  .emb { display: none; }
   /* /devizly : les trois écrans d'EcranVient deviennent au téléphone trois captures avec leurs phrases,
      que « De la demande au paiement » répète juste après (mêmes titres, mêmes captures), puis F1. */
   .devizly-ecrans { display: none; }
 }
 @media (min-width: 900px) {
-  .at-carte-invente, .at-intro { display: none; }
-}
-@media (min-width: 900px) {
-  .at-ouverture { position: relative; height: calc(100vh - 64px); min-height: 560px; overflow: hidden; }
-  .at-plateau, .at-respire { position: absolute; inset: 0; }
-  .at-affiche { position: absolute; inset: 0; height: 100%; object-fit: cover; }
-  .at-voile-gauche { display: block; position: absolute; inset: 0; background: var(--voile-gauche); pointer-events: none; }
-  .at-un { position: absolute; left: var(--L); top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; width: min(34rem, calc(48vw - var(--L))); padding: 0; }
+  .at-carte-invente { display: none; }
+  .at-un { position: absolute; left: var(--L); top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; width: min(34rem, calc(48vw - var(--L))); padding: 64px 0 0; }
   .at-titre { font-size: clamp(2.75rem, 4.6vw, 6rem); line-height: 1.02; }
-  .at-legende { padding: 0 var(--L); }
   .at-cartes { padding: 0 32px; gap: 72px; margin-top: 72px; }
   .at-carte { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr); gap: 48px; align-items: center; }
 }
 
-/* ── Scène 1, mode immersif : le film plein écran, collé ── */
+/* ── Scène 1, mode immersif : collée, les cartes à gauche l'une après l'autre ── */
 @media (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
   .main-immersif { padding-top: 0; }
   .passer { display: inline-flex; }
@@ -576,80 +558,23 @@ button:focus-visible,
   }
   .passer-haut:focus-visible { transform: none; }
   .passer-bas {
-    position: absolute; right: var(--L); bottom: 18px; z-index: 6;
+    position: absolute; left: var(--L); bottom: 18px; z-index: 6;
     min-height: 44px; align-items: center;
     font-size: 0.8125rem; color: var(--encre); text-decoration: underline; text-underline-offset: 3px;
     text-decoration-color: var(--or);
     padding: 0 14px; border-radius: 999px; background: rgba(251, 251, 250, 0.88);
   }
-  .atelier { height: 450vh; }
   .at-colle { position: sticky; top: 0; height: 100vh; overflow: hidden; }
-  .at-ouverture { position: absolute; inset: 0; height: auto; min-height: 0; overflow: visible; }
-  .at-plateau { z-index: 0; will-change: transform; }
-  /* La respiration se retire dès qu'on défile (relecture du mouvement : en pause, elle restait figée entre 1 et 1,02
-     et faussait l'ajustement final de l'écran) ; la transition ramène l'échelle à 1 en 250 ms. */
-  .at-respire { transition: transform 250ms var(--ease-out); }
-  [data-respire] .at-respire { animation: at-respire 5s ease-in-out 1; /* 5 s au plus, une fois : WCAG 2.2.2 */ }
-  .fp-affiche, .fp-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .fp-affiche { transition: opacity 250ms ease-out; } /* sans film prêt, d'une affiche à l'autre en fondu */
-  .fp-video { transition: opacity 150ms ease-out; }
-  .at-ecran-net { position: absolute; display: block; object-fit: fill; pointer-events: none; } /* passe 11 : la fin nette, posée en px par SceneAtelier */
-  .at-voile-gauche { z-index: 1; }
-  .at-voile-haut { display: block; position: absolute; left: 0; right: 0; top: 0; z-index: 1; height: calc(var(--b87-haut, 180px) + 24px); background: linear-gradient(rgba(251, 251, 250, 0.94), rgba(251, 251, 250, 0.86) 70%, rgba(251, 251, 250, 0)); opacity: 0; pointer-events: none; }
-  .at-un { z-index: 2; padding-top: 64px; }
-  .at-invite { display: block; width: 1px; height: 56px; margin-top: 28px; background: linear-gradient(var(--or), var(--or)) no-repeat 0 0 / 1px 0%; animation: at-invite 2.4s var(--ease-out) 2; /* deux fois, 4,8 s : WCAG 2.2.2 */ }
-  .at-legende { position: absolute; left: var(--L); bottom: 22px; z-index: 2; max-width: 52ch; padding: 0; margin: 0; color: var(--encre); }
+  .at-un { z-index: 2; }
   .at-cartes { position: absolute; inset: 0; z-index: 2; margin: 0; padding: 0; display: block; max-width: none; pointer-events: none; }
-  .at-carte { position: absolute; opacity: 0; visibility: hidden; display: block; }
-  .at-carte-image, .at-carte-visuel { display: none; }
-  .at-carte-1, .at-carte-2 { left: var(--L); top: 0; bottom: 0; display: flex; align-items: center; width: min(26rem, calc(38vw - var(--L))); padding-top: 64px; }
+  .at-carte { position: absolute; left: var(--L); top: 0; bottom: 0; display: flex; align-items: center; width: min(26rem, calc(46vw - var(--L))); padding-top: 64px; opacity: 0; visibility: hidden; }
+  .at-carte-visuel { display: none; }
   .at-carte-titre { font-size: clamp(1.75rem, 2.6vw, 2.5rem); }
   .at-carte-corps { color: var(--encre); }
-  .at-carte-3, .at-carte-4 { inset: 0; }
-  .at-carte-3 .at-carte-n, .at-carte-4 .at-carte-n { display: none; }
-  .at-carte-3 .at-carte-titre, .at-carte-4 .at-carte-titre {
-    position: absolute; left: 0; right: 0; top: 64px; margin: 0;
-    display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
-    font-size: clamp(1.75rem, 2.9vw, 2.75rem); line-height: 1.08;
-  }
-  .at-carte-3 .at-carte-titre { height: calc(var(--b87-haut, 180px) - 64px); }
-  /* Passe 11, relecture de finition : sur une ligne à toutes les hauteurs (sur deux, « Vous validez. » touchait l'ordinateur à 1440). */
-  .at-carte-4 .at-carte-titre { height: calc(var(--b10-haut, 180px) - 64px); flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 0.3em; font-size: clamp(1.375rem, 2.3vw, 2.25rem); line-height: 1.04; }
-  .at-carte-3 .at-carte-corps {
-    position: absolute; left: 0; right: 0; bottom: 0; margin: 0; max-width: none;
-    height: var(--b87-bas, 120px); display: flex; align-items: center; justify-content: center;
-    padding: 0 12vw; text-align: center; font-size: 0.9375rem;
-    background: linear-gradient(rgba(251, 251, 250, 0.82), rgba(251, 251, 250, 0.94));
-  }
-  .at-papier { display: block; position: absolute; inset: 0; z-index: 5; background: var(--papier); opacity: 0; pointer-events: none; }
 
-  /* Brique 5 : le fil d'or, en haut à gauche */
-  .fil { display: block; position: absolute; left: var(--L); top: 92px; z-index: 3; width: min(320px, 24vw); opacity: 0; }
-  .fil-rail { display: block; position: relative; height: 1px; background: rgba(196, 151, 58, 0.3); }
-  .fil-trace { position: absolute; inset: 0; background: var(--or); transform-origin: 0 50%; transform: scaleX(var(--fil, 0)); }
-  .fil-points { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; }
-  .fil-point { position: absolute; top: -3.5px; width: 8px; height: 8px; margin-left: -4px; border-radius: 2px; background: var(--papier); border: 1px solid var(--or); transition: background-color 150ms ease-out; }
-  .fil-nom { position: absolute; top: 16px; left: 50%; transform: translateX(-50%); white-space: nowrap; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.02em; color: var(--or-texte); opacity: 0; transition: opacity 200ms ease-out; }
-  .fil-point[data-i="0"] .fil-nom { left: 0; transform: none; }
-  .fil-point[data-i="3"] .fil-nom { left: auto; right: 0; transform: none; }
-  .fil[data-etape="0"] .fil-point[data-i="0"],
-  .fil[data-etape="1"] .fil-point:is([data-i="0"], [data-i="1"]),
-  .fil[data-etape="2"] .fil-point:not([data-i="3"]),
-  .fil[data-etape="3"] .fil-point { background: var(--or); }
-  .fil[data-etape="0"] .fil-point[data-i="0"] .fil-nom,
-  .fil[data-etape="1"] .fil-point[data-i="1"] .fil-nom,
-  .fil[data-etape="2"] .fil-point[data-i="2"] .fil-nom,
-  .fil[data-etape="3"] .fil-point[data-i="3"] .fil-nom { opacity: 1; }
-
-  /* Brique 3 : la feuille passe sur le film ; avec chevauche, une hauteur d'écran plus tôt */
-  /* passe 11 : l'ombre seulement sur la feuille qui chevauche un film ; entre deux feuilles de papier, elle faisait une bande grise */
-  .feuille-chevauche { margin-top: -100vh; border-radius: 20px 20px 0 0; box-shadow: 0 -18px 48px -20px rgba(22, 23, 26, 0.32), 0 -1px 0 rgba(22, 23, 26, 0.06); } /* passe 11, §2.K : une page passe sur une autre */
-}
-@keyframes at-respire { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.02); } }
-@keyframes at-invite {
-  0% { background-size: 1px 0%; background-position: 0 0; }
-  55% { background-size: 1px 100%; background-position: 0 0; }
-  100% { background-size: 1px 0%; background-position: 0 100%; }
+  /* Brique 3 : la feuille passe sur la scène ; avec chevauche, une demi-hauteur d'écran plus tôt
+     (passe 12 : la scène a 50 vh de tenue après son dernier palier, au lieu d'un écran) */
+  .feuille-chevauche { margin-top: -50vh; border-radius: 20px 20px 0 0; box-shadow: 0 -18px 48px -20px rgba(22, 23, 26, 0.32), 0 -1px 0 rgba(22, 23, 26, 0.06); } /* passe 11, §2.K : une page passe sur une autre */
 }
 
 /* ── Brique 2 : l'écran qui vient à vous ── */
@@ -683,29 +608,6 @@ button:focus-visible,
   .ev-item { opacity: 0; transform-origin: 50% 60%; will-change: transform, opacity; }
   .ev-img { width: auto; max-width: 100%; max-height: 58vh; box-shadow: var(--ombre-papier); border: 0; }
   .ev-ombre { display: block; position: absolute; left: 6%; right: 6%; bottom: -6%; height: 30%; z-index: -1; background: radial-gradient(closest-side, rgba(22, 23, 26, 0.32), rgba(22, 23, 26, 0)); opacity: var(--ombre, 0); transform: scaleX(calc(0.6 + 0.5 * var(--ombre, 0))); }
-}
-
-/* ── Scène 2 bis : l'emboîtement de F7 ── */
-.emb { position: relative; padding: 56px 0; }
-.emb-colle { max-width: 1200px; margin: 0 auto; padding: 0 16px; display: grid; gap: 20px; }
-.emb-affiche, .emb-fin-image img { display: block; width: 100%; height: auto; border-radius: 10px; }
-.emb-voile { display: none; }
-.emb-titre { font-size: clamp(2.125rem, 6vw, 3.5rem); margin-top: 10px; }
-.emb-deux { display: grid; gap: 12px; margin-top: 24px; }
-.emb-texte { margin-top: 4px; }
-@media (min-width: 900px) {
-  .emb { padding: 112px 0; }
-  .emb-colle { padding: 0 32px; }
-}
-@media (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) {
-  .emb { z-index: 1; height: 360vh; margin-top: -60vh; padding: 0; }
-  .emb-colle { position: sticky; top: 0; height: 100vh; max-width: none; padding: 0; display: block; overflow: hidden; }
-  .emb-plateau { position: absolute; inset: 0; }
-  .emb-affiche { position: absolute; inset: 0; height: 100%; object-fit: cover; border-radius: 0; }
-  .emb-voile { display: block; position: absolute; inset: 0; background: var(--voile-gauche); opacity: 0; }
-  .emb-un, .emb-deux { position: absolute; left: var(--L); top: 0; bottom: 0; margin: 0; width: min(34rem, calc(48vw - var(--L))); display: flex; flex-direction: column; justify-content: center; opacity: 0; visibility: hidden; }
-  .emb-fin-image { display: none; }
-  .emb-titre { font-size: clamp(2.75rem, 4.4vw, 5rem); }
 }
 
 /* ── Scène 3 : la confiance ── */
@@ -759,15 +661,3 @@ button:focus-visible,
   .mh-legende { padding: 0 20px; }
 }
 
-/* H2 au téléphone (passe 10) : aucune image générée sous 900 px. Les <picture>
-   des scènes y pointent vers une image vide d'un pixel (components/immersif/moteur.ts,
-   RIEN), cachée ici avec la légende du décor qu'elle accompagnait. */
-@media (max-width: 899px) {
-  .at-plateau, .at-legende, .emb-plateau, .emb-fin-image { display: none; }
-}
-/* Écran bas (moins de 820 px de haut) : la bande au-dessus de l'écran du film
-   ne tient pas deux lignes ; « L'outil prépare. Vous validez. » sur une seule. */
-@media (min-width: 900px) and (prefers-reduced-motion: no-preference) and (min-height: 600px) and (max-height: 819px) {
-  /* le titre est une colonne flexible : ses lignes passent côte à côte */
-  .at-carte-4 .at-carte-titre { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 0.3em; font-size: clamp(1.375rem, 2.3vw, 2rem); }
-}

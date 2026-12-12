@@ -51,23 +51,6 @@ export function progression(enveloppe: HTMLElement, reserve = 0) {
   return borne(-b.top / Math.max(1, b.height - window.innerHeight * (1 + reserve)));
 }
 
-/* Un palier : à la progression p, le film est au temps t (secondes).
-   Entre deux paliers, la caméra accélère puis ralentit (doux) : elle arrive
-   presque à l'arrêt sur chaque palier, où une carte se lit. */
-export type Palier = [p: number, t: number];
-
-export function tempsDe(p: number, paliers: Palier[]) {
-  if (p <= paliers[0][0]) return paliers[0][1];
-  for (let i = 1; i < paliers.length; i++) {
-    const [pb, tb] = paliers[i];
-    if (p <= pb) {
-      const [pa, ta] = paliers[i - 1];
-      return ta + (tb - ta) * doux(segment(p, pa, pb));
-    }
-  }
-  return paliers[paliers.length - 1][1];
-}
-
 /* L'amorti : la valeur suivie rattrape la cible en ~0,6 s (95 %), comme un
    `scrub` de 0,6 s. Rend la nouvelle valeur ; `fini` quand l'écart est négligeable. */
 export const AMORTI = 0.2;
@@ -76,34 +59,3 @@ export function amortir(courant: number, cible: number, dt: number) {
   const v = courant + (cible - courant) * k;
   return Math.abs(cible - v) < 0.0004 ? cible : v;
 }
-
-/* Le recadrage `object-fit: cover` d'une vidéo L × H dans une scène l × h :
-   rend la fonction qui passe d'un point en % de la vidéo à un point en px de la scène. */
-export function couvrir(l: number, h: number, L = 1920, H = 1080) {
-  const k = Math.max(l / L, h / H);
-  const dx = (l - L * k) / 2, dy = (h - H * k) / 2;
-  return (xPct: number, yPct: number) => [dx + (xPct / 100) * L * k, dy + (yPct / 100) * H * k] as const;
-}
-
-/* Le réseau : l'économiseur de données, quand le navigateur le dit. */
-export function economie() {
-  const c = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
-  return Boolean(c?.saveData);
-}
-
-/* Après le LCP : la page chargée, les polices posées (le titre, souvent
-   l'élément le plus grand, est repeint quand sa police arrive), puis un temps
-   calme. Rend une fonction d'annulation. */
-export function apresChargement(f: () => void, delai = 600) {
-  let t = 0, fini = false;
-  const go = () => {
-    const polices = (document as Document & { fonts?: { ready: Promise<unknown> } }).fonts?.ready ?? Promise.resolve();
-    polices.then(() => { if (!fini) t = window.setTimeout(f, delai); });
-  };
-  if (document.readyState === "complete") go();
-  else window.addEventListener("load", go, { once: true });
-  return () => { fini = true; window.removeEventListener("load", go); window.clearTimeout(t); };
-}
-
-/* H2 : aucune image générée au téléphone ; une image vide d'un pixel, que le CSS cache, et rien n'est téléchargé. */
-export const RIEN = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";

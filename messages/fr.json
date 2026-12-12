@@ -803,21 +803,16 @@
       "vlogyzTexte": "Vlogyz transcrira la vidéo, coupera les silences et posera les sous-titres dans le style choisi.",
       "vlogyzLien": "Voir Vlogyz",
       "surMesureEtat": "Projet en cours",
-      "surMesureNom": "Votre logiciel",
-      "surMesurePhrase": "Construit autour de vos règles. Il prépare, vous validez.",
-      "surMesureTexte": "Notre projet en cours : un outil de devis pour une agence de voyage.",
       "surMesureLien": "Voir le sur-mesure",
       "recitTitre": "Une demande arrive. L'outil prépare. Vous validez.",
       "recitChapeau": "Le principe du projet en cours, montré sur une demande inventée.",
       "e1Titre": "La demande arrive",
       "e1Texte": "Un client écrit comme il parle : deux adultes, fin mars ou en avril, dix jours sur place. Chaque passage utile sera repéré dans son message.",
-      "e1Alt": "Le message d'une cliente inventée, les passages utiles surlignés",
       "e2Titre": "Elle sera rangée dans vos champs",
       "e2Texte": "Voyageurs, période, durée : chaque valeur gardera la phrase qui la justifie. Ce que le client n'a pas dit restera vide.",
       "e2Alt": "Le formulaire de devis rempli : chaque valeur avec la phrase du client",
       "e3Titre": "Les prix resteront les vôtres",
       "e3Texte": "Les montants viendront de votre grille. Quand une valeur manquera pour chiffrer, l'outil est prévu pour le dire au lieu de l'inventer.",
-      "e3Alt": "Le devis calculé ligne par ligne avec la grille de l'agence, chaque montant marqué « grille »",
       "recitLegende": "Maquette de l'outil prévu, avec une agence, une demande et des prix inventés.",
       "recitLien": "Voir notre projet en cours",
       "projetConfidentiel": "Le nom de l'agence reste confidentiel.",
@@ -836,15 +831,6 @@
       "d3Alt": "Un devis signé produit par Devizly, vu en volume, qui se tourne vers vous puis s'approche de l'encadré de signature.",
       "metiersOnglets": "Métiers",
       "metiersVoir": "Voir la page {metier}",
-      "heroAtelierFilm": "Mise en scène : dans un bureau, le matin, la caméra s'approche d'un ordinateur portable. À l'écran, la maquette de l'outil de devis de notre projet en cours, pour une agence de voyage : il lit la demande d'une cliente inventée, remplit la fiche, chiffre la proposition avec la grille de prix, puis l'envoie une fois relue.",
-      "heroAtelierLegende": "Mise en scène. À l'écran, la maquette de l'outil de devis de notre projet en cours, pour une agence de voyage ; la demande est inventée.",
-      "heroF7Film": "Animation abstraite : une pièce dorée descend dans le creux d'un bloc blanc et s'y emboîte exactement.",
-      "filEtapes": [
-        "La demande",
-        "La fiche",
-        "Le devis",
-        "L'envoi"
-      ],
       "passer": "Passer l'animation",
       "outilLegende": "Maquette de l'outil de devis de notre projet en cours, pour une agence de voyage. La demande, les circuits et les prix sont inventés.",
       "outilDescription": "Maquette de l'outil, en quatre pièces : le message d'une cliente inventée, dont les passages utiles se surlignent ; la fiche de demande, remplie avec ces passages ; le devis, avec un circuit de l'agence et sa grille de prix ; puis la relecture par le conseiller et l'envoi de la proposition."
@@ -938,13 +924,11 @@
       "m2bTexte": "Voyageurs, période, durée : chaque valeur gardera la phrase qui la justifie. Ce que le client n'a pas dit restera vide.",
       "m2Titre": "Le devis, calculé avec votre grille",
       "m2Texte": "Le circuit viendra de vos circuits enregistrés, chaque montant de votre grille de prix. L'outil est prévu pour ne rien deviner : une valeur qui manque sera signalée.",
-      "m2Alt": "Le devis ligne par ligne, chaque montant marqué « grille »",
       "m3Titre": "Le conseiller relira, puis enverra",
       "m3Texte": "Rien ne partira sans le conseiller : il relira, ajustera si besoin, puis enverra la proposition en PDF.",
       "inventeNote": "L'exemple montré est inventé : ni l'agence, ni ses circuits, ni ses prix.",
       "appelTitre": "Montrez-nous ce qui se refait à la main chez vous.",
-      "appelTexte": "30 minutes en visio. Si un outil peut le prendre en charge, on vous le dit. Sinon, on vous le dit aussi.",
-      "m3Alt": "La proposition relue par le conseiller, envoyée en PDF"
+      "appelTexte": "30 minutes en visio. Si un outil peut le prendre en charge, on vous le dit. Sinon, on vous le dit aussi."
     },
     "methode": {
       "metaTitre": "La méthode NBHC, en quatre étapes",
@@ -977,7 +961,6 @@
     },
     "exemples": {
       "legende": "Exemple de ce qu'un outil sur mesure pourrait faire dans ce métier, sur des données inventées : ni client ni logiciel réels.",
-      "description": "Exemple pour {metier} : {titre}. 1. {e1} 2. {e2} 3. {e3} {fin}",
       "garage-automobile": {
         "titre": "De l'appel au rendez-vous",
         "e1": "Un client appelle pendant que vous êtes sous une voiture.",
