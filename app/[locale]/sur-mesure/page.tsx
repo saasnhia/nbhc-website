@@ -7,8 +7,8 @@ import Pages3D from "@/components/da/Pages3D";
 import { P_MESSAGE, P_FICHE, P_DEVIS, P_ENVOI, clesProjet } from "@/components/da/projet3d";
 import Film from "@/components/da/Film";
 import { Appel, Confiance, Frise, Prix } from "@/components/da/Blocs";
-import SceneAtelier from "@/components/immersif/SceneAtelier";
-import SceneEmboitement from "@/components/immersif/SceneEmboitement";
+import SceneOutil from "@/components/rendu/SceneOutil";
+import { PieceDevis, PieceEnvoi, PieceFiche, PieceMessage } from "@/components/rendu/PiecesOutil";
 import FeuilleMonte from "@/components/immersif/FeuilleMonte";
 import { breadcrumbSchema } from "@/lib/schema";
 import { metaPage } from "@/lib/meta";
@@ -29,13 +29,13 @@ export default async function PageSurMesure({ params }: { params: Promise<{ loca
   const tc = await getTranslations({ locale, namespace: "da.commun" });
 
   // H4 (03/12/2026) : le storyboard du projet en volume, quatre étapes.
-  // Passe téléphone (11/12/2026) : les images de cette liste ne se voient qu'au téléphone (.d3-mobile) ;
-  // ce sont les gros plans lisibles de F5 (voir components/immersif/SceneAtelier.tsx, IMAGES).
+  // Au téléphone (.d3-mobile), chaque étape montre sa pièce de la maquette, à plat (passe 12, R5 : à la place
+  // des gros plans projet-tel-*, tirés de F5) ; ce sont les pièces de la scène du haut (components/rendu).
   const montrer = [
-    { titre: t("m1Titre"), texte: t("m1Texte"), img: "/da/projet-tel-message.webp", alt: ta("e1Alt"), w: 672, h: 736 },
-    { titre: t("m2bTitre"), texte: t("m2bTexte"), img: "/da/projet-tel-fiche.webp", alt: ta("e2Alt"), w: 672, h: 936 },
-    { titre: t("m2Titre"), texte: t("m2Texte"), img: "/da/projet-tel-devis.webp", alt: t("m2Alt"), w: 672, h: 760 },
-    { titre: t("m3Titre"), texte: t("m3Texte"), img: "/da/projet-tel-envoi.webp", alt: t("m3Alt"), w: 672, h: 292 },
+    { titre: t("m1Titre"), texte: t("m1Texte"), piece: <PieceMessage /> },
+    { titre: t("m2bTitre"), texte: t("m2bTexte"), piece: <PieceFiche /> },
+    { titre: t("m2Titre"), texte: t("m2Texte"), piece: <PieceDevis /> },
+    { titre: t("m3Titre"), texte: t("m3Texte"), piece: <PieceEnvoi /> },
   ];
 
   /* « L'outil prépare. Vous validez. » : les deux dernières phrases de recitTitre, comme à l'accueil. */
@@ -45,10 +45,10 @@ export default async function PageSurMesure({ params }: { params: Promise<{ loca
     <>
       <Nav />
       <main className="main-immersif">
-        {/* Direction immersive §4 : le haut est « L'atelier » (le même film que l'accueil, déjà en cache), puis l'emboîtement F7 et l'état du projet. */}
-        {/* Passe téléphone (11/12/2026) : au téléphone, les quatre cartes de la scène sortent de cette page ;
-            le film F5 et les quatre étapes de « Ce que l'outil doit faire » les montrent juste après (trois fois la même suite sinon). */}
-        <SceneAtelier
+        {/* Le haut : la maquette de l'outil en volume, la même scène que l'accueil (passe 12, R5 : à la place
+            du film « L'atelier » ; l'emboîtement F7 sort sans remplaçant). Au téléphone, ses quatre cartes sortent
+            de cette page : le film F5 et les quatre étapes de « Ce que l'outil doit faire » les montrent juste après. */}
+        <SceneOutil
           vers="projet"
           titreId="sur-mesure-titre"
           cartesTelephone={false}
@@ -59,30 +59,16 @@ export default async function PageSurMesure({ params }: { params: Promise<{ loca
             cta: { href: CALENDLY_URL, texte: tc("cta") },
             note: tc("ctaNote"),
             cartes: [
-              { titre: t("m1Titre"), texte: t("m1Texte"), alt: ta("e1Alt") },
-              { titre: t("m2bTitre"), texte: t("m2bTexte"), alt: ta("e2Alt") },
-              { titre: t("m2Titre") + ".", texte: t("m2Texte"), alt: t("m2Alt") },
+              { titre: t("m1Titre"), texte: t("m1Texte") },
+              { titre: t("m2bTitre"), texte: t("m2bTexte") },
+              { titre: t("m2Titre") + ".", texte: t("m2Texte") },
             ],
             fin,
-            finAlt: "",
-            etapes: ta.raw("filEtapes") as string[],
-            legende: ta("heroAtelierLegende"),
-            description: ta("heroAtelierFilm"),
+            legende: ta("outilLegende"),
+            description: ta("outilDescription"),
             passer: ta("passer"),
-            ouvertureAlt: "",
+            invente: tc("invente"),
           }}
-        />
-
-        <SceneEmboitement
-          titreId="emboitement-titre"
-          etat={t("projetEtat")}
-          nom={ta("surMesureNom") + "."}
-          phrase={ta("surMesurePhrase").split(/(?<=\.)\s+/)[0]}
-          texte={ta("surMesureTexte")}
-          lien={{ href: "#projet", texte: t("frise") }}
-          description={ta("heroF7Film")}
-          altCreux=""
-          altFin=""
         />
 
         <FeuilleMonte chevauche>
@@ -115,8 +101,8 @@ export default async function PageSurMesure({ params }: { params: Promise<{ loca
                       <p className="t-legende" style={{ fontWeight: 600, color: "var(--or-texte)" }}>{i + 1} / {montrer.length}</p>
                       <h3 className="t-sous-titre" style={{ marginTop: 6, fontSize: "1.5rem" }}>{m.titre}</h3>
                       <p style={{ marginTop: 8, color: "var(--doux)", fontSize: "1.0625rem", maxWidth: "32em" }}>{m.texte}</p>
-                      <figure className="d3-mobile" style={{ margin: "16px 0 0" }}>
-                        <img className="gros-plan" src={m.img} width={m.w} height={m.h} alt={m.alt} loading="lazy" decoding="async" />
+                      <figure className="d3-mobile ro-a-plat" style={{ margin: "16px 0 0" }}>
+                        <div aria-hidden="true">{m.piece}</div>
                         <figcaption className="t-legende" style={{ marginTop: 8 }}>{tc("invente")}</figcaption>
                       </figure>
                     </li>
